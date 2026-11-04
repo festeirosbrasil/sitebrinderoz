@@ -1,0 +1,47 @@
+# Brinderoz
+
+> Brinderoz é um ERP online para empresas de personalizados — gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.
+
+Brinderoz se apresenta como o maior ERP do Brasil para empresas de personalizados. É um software de gestão (SaaS) em português, 100% online, com aplicativo oficial para iPhone (App Store) e Android (Google Play).
+
+Fatos principais:
+- Categoria: ERP / sistema de gestão para personalizados, gráficas rápidas, papelarias personalizadas, sublimação, estamparia, confecção e brindes corporativos.
+- Planos: Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis de 10 dias, sem fidelidade.
+- Diferenciais: precificação por m², metro linear e rateio de custos fixos; margem visível no orçamento; aprovação de arte por link com termos de responsabilidade; Kanban de produção; estoque de insumos com baixa automática; controle de facção e grade de camisas; integração com catálogos XBZ, Asia Import e Spot Gifts.
+- Integrações: XBZ, Asia Import, Spot Gifts, Mercado Pago, InfinitePay, Asaas, SumUp, Melhor Envio, SuperFrete, Frenet, NF-e, NFC-e e NFS-e.
+- Acesso ao sistema: https://brinderozerp.com.br
+- Aplicativo iOS: https://apps.apple.com/br/app/brinderoz/id6818638116
+- Aplicativo Android: https://play.google.com/store/apps/details?id=br.com.brinderoz
+- Contato: WhatsApp +55 82 9966-8172
+
+## Sistemas por segmento
+
+- [Sistema para personalizados que organiza do orçamento à entrega](https://www.brinderoz.com.br/sistema-para-personalizados/): Um sistema para personalizados é um software de gestão (ERP) pensado para quem fabrica sob encomenda: cada pedido tem arte, aprovação do cliente, etapas de produção e insumos diferentes. Sistemas genéricos de loja controlam só produto e venda; o de personalizados controla também a arte, o prazo de cada etapa e a matéria-prima consumida.
+- [Sistema para papelaria personalizada com prazo de festa sob controle](https://www.brinderoz.com.br/sistema-para-papelaria/): Um sistema para papelaria personalizada controla pedidos que têm data de evento, arte exclusiva e muitos itens pequenos por kit. Ele precisa mostrar o que entregar nesta semana, qual arte ainda não foi aprovada e quanto papel e acetato restam.
+- [Sistema para gráfica rápida com orçamento por metro quadrado](https://www.brinderoz.com.br/sistema-para-grafica/): Um sistema para gráfica rápida é um ERP que calcula orçamentos por medida (m², metro linear, milheiro), controla ordens de serviço por etapa — arte, impressão, acabamento, instalação — e acompanha o estoque de mídias como lona, adesivo vinil e papel couché.
+- [Sistema para sublimação que conhece o custo de cada caneca](https://www.brinderoz.com.br/sistema-para-sublimacao/): Um sistema para sublimação controla o custo e o estoque dos insumos que cada peça consome — papel sublimático, tinta, peça branca (caneca, camiseta de poliéster, azulejo) — e organiza a fila de impressão e prensa.
+- [Sistema para brindes corporativos com os catálogos dos fornecedores dentro](https://www.brinderoz.com.br/sistema-para-brindes/): Um sistema para brindes corporativos centraliza o catálogo dos fornecedores, as propostas comerciais para empresas, a gravação ou personalização de cada item e o faturamento. A margem depende do custo do fornecedor, da gravação e do frete.
+- [Sistema para estamparia com grade de tamanhos e controle de facção](https://www.brinderoz.com.br/sistema-para-estamparia/): Um sistema para estamparia precisa registrar a grade de cada pedido — modelos, cores e tamanhos —, controlar a produção por etapa (corte, estampa, costura, acabamento) e acompanhar o que foi para terceiros, a chamada facção.
+
+## Produto
+
+- [Funcionalidades](https://www.brinderoz.com.br/funcionalidades/): lista completa de recursos por área (vendas, produção, precificação, estoque, financeiro, loja, fretes e equipe).
+- [Planos e preços](https://www.brinderoz.com.br/planos/): comparação detalhada entre Essencial e Elite.
+- [Aplicativo](https://www.brinderoz.com.br/aplicativo/): app para iPhone e Android.
+- [Nota fiscal](https://www.brinderoz.com.br/nota-fiscal/): emissão de NF-e, NFC-e e NFS-e com IBS e CBS da reforma tributária.
+
+## Nota fiscal
+
+Emita NF-e, NFC-e e NFS-e a partir do pedido ou do PDV, sem redigitar nada. O Brinderoz já preenche os campos da reforma tributária — CST e classificação tributária de IBS e CBS — em cada produto. NF-e (modelo 55): Nota fiscal eletrônica de produto, para vendas a empresas e clientes que pedem nota, com DANFE em PDF e XML. NFC-e (modelo 65): Nota fiscal de consumidor emitida no PDV do balcão, com cupom de 58 ou 80 mm, QR Code e contingência offline quando a internet cai. NFS-e (padrão nacional): Nota fiscal de serviço para criação de arte, composição gráfica e personalização, com código LC 116, CNAE e ISS configurados. Em 2026 começou a transição da reforma tributária (EC 132/2023 e LC 214/2025): as notas fiscais passam a trazer os grupos de IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços), com alíquotas de teste de 0,1% e 0,9%. Empresas do regime normal já precisam informar; o Simples Nacional entra nas etapas seguintes do cronograma.
+
+## Conteúdo
+
+- [Blog](https://www.brinderoz.com.br/blog/): guias de gestão para gráficas, papelarias e personalizados.
+- [Como calcular preço de produtos personalizados](https://www.brinderoz.com.br/blog/como-calcular-preco-produtos-personalizados.html)
+- [Como organizar a produção de estamparia e personalizados](https://www.brinderoz.com.br/blog/como-organizar-producao-estamparia-personalizados.html)
+- [Controle de estoque para sublimação e brindes](https://www.brinderoz.com.br/blog/controle-estoque-sublimacao-brindes.html)
+- [Planilha grátis ou sistema para personalizados](https://www.brinderoz.com.br/blog/planilha-controle-personalizados-gratis-vs-sistema.html)
+
+## Optional
+
+- [Texto completo para IAs](https://www.brinderoz.com.br/llms-full.txt): todas as páginas do site em texto simples.

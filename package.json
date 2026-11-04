@@ -1,18 +1,13 @@
 {
   "name": "brinderoz-website",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Site institucional do Brinderoz - ERP para empresas de personalizados",
-  "main": "index.html",
+  "type": "module",
   "scripts": {
-    "build": "node gerar-sitemap.js"
+    "build": "node build/build.mjs",
+    "dev": "npx --yes http-server -p 8765 -c-1 ."
   },
-  "keywords": [
-    "brinderoz",
-    "erp",
-    "personalizados",
-    "sublimacao",
-    "estamparia"
-  ],
+  "keywords": ["brinderoz", "erp", "personalizados", "grafica", "papelaria", "sublimacao", "estamparia", "brindes"],
   "author": "Brinderoz",
   "license": "UNLICENSED",
   "private": true

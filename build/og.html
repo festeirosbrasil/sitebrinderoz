@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+body{width:1200px;height:630px;overflow:hidden;background:#002458;margin:0}
+.og{display:grid;grid-template-columns:560px 1fr;height:630px;padding:64px 0 0 72px;gap:40px}
+.og img{height:44px;filter:brightness(0) invert(1);margin-bottom:56px}
+.og h1{color:#fff;font-size:64px;line-height:1.02}
+.og p{color:#b9c7dc;font-size:24px;margin-top:24px;line-height:1.4}
+.og .ui{border-radius:16px 0 0 0;border:0}
+.og .kanban{min-height:560px}
+</style></head><body><div class="og"><div><img src="/assets/brand/logo-horizontal.png" alt=""><h1>O ERP de quem vive de personalizado</h1><p>Gráficas, papelarias, sublimação, estamparia e brindes. Web, iPhone e Android.</p></div><div id="k"></div></div>
+<script>fetch("/").then(r=>r.text()).then(h=>{const d=new DOMParser().parseFromString(h,"text/html");const f=d.querySelector(".hero-stage .ui");document.getElementById("k").appendChild(f);});</script>
+</body></html>

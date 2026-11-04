@@ -1,1029 +1,304 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sistema para Gráficas, Papelaria e Brindes Personalizados | Brinderoz</title>
-<meta name="description" content="Sistema de gestão completo para gráfica rápida, papelaria personalizada, sublimação e brindes. Controle orçamentos, catálogo online, vendas e estoque em um só lugar." />
-<meta name="keywords" content="sistema para gráficas, sistema para papelarias, brindes personalizados, sistema para grafica, sistema grafica, sistema para papelaria, sistema de grafica, sistema para grafica rapida, sistema para gráfica e comunicação visual, sistema papelaria, ERP personalizados, orçamentos automáticos, fábrica de brindes, catálogo online" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta property="og:title" content="Sistema para Gráficas, Papelaria e Brindes Personalizados | Brinderoz" />
-<meta property="og:description" content="Sistema de gestão completo para gráfica rápida, papelaria personalizada, sublimação e brindes. Controle orçamentos, catálogo online, vendas e estoque em um só lugar." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://www.brinderoz.com.br/" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:site_name" content="Brinderoz" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sistema para Gráficas, Papelaria e Brindes Personalizados | Brinderoz" />
-<meta name="twitter:description" content="Sistema de gestão completo para gráfica rápida, papelaria personalizada, sublimação e brindes. Controle orçamentos, catálogo online, vendas e estoque em um só lugar." />
-<meta name="twitter:image" content="https://www.brinderoz.com.br/assets/logo-512.png" />
-<link rel="canonical" href="https://www.brinderoz.com.br/" />
-<link rel="alternate" hreflang="pt-BR" href="https://www.brinderoz.com.br/" />
-
-<!-- Favicon -->
-<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-
-<!-- SCHEMA MARKUP: SEO & IA OPTIMIZATION FOR BRINDEROZ -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.brinderoz.com.br/#organization",
-      "name": "Brinderoz",
-      "url": "https://www.brinderoz.com.br/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.brinderoz.com.br/assets/logo-512.png"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.brinderoz.com.br/#website",
-      "url": "https://www.brinderoz.com.br/",
-      "name": "Brinderoz",
-      "description": "Sistema para gráficas, papelarias e brindes personalizados com orçamentos, estoque e produção Kanban.",
-      "publisher": { "@id": "https://www.brinderoz.com.br/#organization" },
-      "inLanguage": "pt-BR"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://www.brinderoz.com.br/#software",
-      "name": "Brinderoz",
-      "url": "https://www.brinderoz.com.br/",
-      "publisher": { "@id": "https://www.brinderoz.com.br/#organization" },
-      "operatingSystem": "All",
-      "applicationCategory": "BusinessApplication",
-      "browserRequirements": "Requires HTML5 compatible browser",
-      "description": "Sistema para gráficas, papelarias e brindes personalizados. ERP completo com precificação por m² e rateio inteligente, controle de estoque de insumos integrado com XBZ e Asia Import, e fluxo de produção Kanban para gráfica rápida, sublimação, papelaria, transfer, artesanato e comunicação visual.",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "BRL",
-        "lowPrice": "39.90",
-        "highPrice": "94.90",
-        "offerCount": "2",
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Plano Essencial",
-            "price": "39.90",
-            "priceCurrency": "BRL",
-            "description": "Controle de pedidos, orçamentos, fluxo de caixa e produção básica de personalizados para 1 usuário."
-          },
-          {
-            "@type": "Offer",
-            "name": "Plano Elite",
-            "price": "94.90",
-            "priceCurrency": "BRL",
-            "description": "Acesso para até 10 usuários, precificação avançada por m², estoque de insumos e integração com XBZ e Asia Import."
-          }
-        ]
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.brinderoz.com.br/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "O que é o Brinderoz e para quem ele serve?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "O Brinderoz é um sistema de gestão (ERP) feito exclusivamente para gráficas, papelarias e empresas de brindes personalizados. Se você trabalha com sublimação, papelaria personalizada, transfer laser, artesanato, costura criativa ou gráfica rápida, ele foi desenhado para o seu dia a dia operacional e financeiro."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Eu trabalho sozinho. O Brinderoz serve para mim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Com certeza! O plano Essencial foi desenvolvido pensando no profissional autônomo, ajudando a automatizar orçamentos no WhatsApp, controlar fluxo de caixa e gerenciar os prazos de pedidos de forma extremamente simples."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como funciona o cálculo de orçamentos e precificação?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No plano Elite do Brinderoz, você conta com precificação avançada especializada para o mercado de personalizados: cálculos dinâmicos por m² (metro quadrado), metro linear e rateio inteligente de custos fixos, garantindo a sua margem de lucro exata no orçamento em poucos cliques."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "O Brinderoz ajuda a controlar a produção e as artes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim. Você conta com um fluxo de produção visual (Kanban) e, no plano Elite, tem acesso à agenda de entregas integrada e a funcionalidade exclusiva de enviar um link de aprovação e termos de responsabilidade de arte para o cliente via WhatsApp."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "O sistema controla o estoque de insumos (matérias-primas)?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim. Diferente de sistemas genéricos, o Brinderoz controla as suas matérias-primas (papéis, tintas, vinil, canecas cruas). Além disso, o plano Elite possui integração nativa de estoque e catálogos com grandes parceiros do mercado, como XBZ e Asia Import."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Preciso instalar alguma coisa no meu computador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Não. O Brinderoz é um sistema 100% online (SaaS). Você pode acessá-lo com total segurança e de forma rápida de qualquer computador, celular ou tablet através do navegador de internet."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tem período de teste grátis? Como funciona o suporte?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim! Oferecemos um período de teste gratuito para você explorar a plataforma. No plano Essencial você conta com suporte humanizado por WhatsApp e, no plano Elite, você recebe suporte prioritário com onboarding guiado para te ajudar na implantação."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
-<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
-<meta property="og:image" content="https://www.brinderoz.com.br/assets/logo-512.png" />
-
-<!-- Tailwind CSS (CDN) -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          brand: {
-            50: '#eef3fa',
-            100: '#d7e3f3',
-            200: '#b0c7e6',
-            300: '#82a6d4',
-            400: '#4d78af',
-            500: '#1f4e79',
-            600: '#1a4066',
-            700: '#163554',
-            800: '#122a44',
-            900: '#0f2338',
-          },
-          ink: {
-            900: '#0b1220',
-            800: '#111827',
-            700: '#1f2937',
-          }
-        },
-        fontFamily: {
-          sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        },
-        boxShadow: {
-          soft: '0 2px 8px 0 rgba(16, 24, 40, 0.06)',
-        }
-      }
-    }
-  }
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brinderoz: ERP para Personalizados, Gráficas e Papelarias</title>
+<meta name="description" content="O maior ERP do Brasil para personalizados: orçamento com margem, aprovação de arte, Kanban de produção, estoque, PDV e financeiro. App iPhone e Android.">
+<meta name="keywords" content="ERP para personalizados, sistema para personalizados, sistema para gráfica, sistema para papelaria, sistema para sublimação, sistema para brindes, sistema para estamparia, Brinderoz">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://www.brinderoz.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.brinderoz.com.br/">
+<link rel="alternate" type="text/plain" title="Resumo para IAs" href="https://www.brinderoz.com.br/llms.txt">
+<meta name="theme-color" content="#002458">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Brinderoz">
+<meta property="og:title" content="Brinderoz: ERP para Personalizados, Gráficas e Papelarias">
+<meta property="og:description" content="O maior ERP do Brasil para personalizados: orçamento com margem, aprovação de arte, Kanban de produção, estoque, PDV e financeiro. App iPhone e Android.">
+<meta property="og:url" content="https://www.brinderoz.com.br/">
+<meta property="og:image" content="https://www.brinderoz.com.br/assets/og/brinderoz-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brinderoz: ERP para Personalizados, Gráficas e Papelarias">
+<meta name="twitter:description" content="O maior ERP do Brasil para personalizados: orçamento com margem, aprovação de arte, Kanban de produção, estoque, PDV e financeiro. App iPhone e Android.">
+<meta name="twitter:image" content="https://www.brinderoz.com.br/assets/og/brinderoz-og.png">
+<meta name="apple-itunes-app" content="app-id=6818638116">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-  html { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-  html, body { overflow-x: hidden; }
-  @media (max-width: 1023px) {
-    #plans-widget[data-active-plan="essencial"] .plan-col-elite { display: none !important; }
-    #plans-widget[data-active-plan="elite"] .plan-col-essencial { display: none !important; }
-  }
-
-  .reveal {
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1);
-    will-change: opacity, transform;
-  }
-  .reveal.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal { opacity: 1; transform: none; transition: none; }
-  }
-
-  .faq-panel {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: grid-template-rows 0.4s cubic-bezier(.16,1,.3,1);
-  }
-  .faq-panel.is-open { grid-template-rows: 1fr; }
-  .faq-panel-inner { overflow: hidden; }
-  .faq-chevron { transition: transform 0.35s cubic-bezier(.16,1,.3,1); }
-  .faq-item.is-open .faq-chevron { transform: rotate(180deg); }
-  .faq-item.is-open { background-color: #fff; box-shadow: 0 2px 8px 0 rgba(16, 24, 40, 0.06); }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261104">
+<script src="/assets/js/site.js?v=20261104" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.brinderoz.com.br/#website","url":"https://www.brinderoz.com.br/","name":"Brinderoz","inLanguage":"pt-BR","publisher":{"@id":"https://www.brinderoz.com.br/#organization"}},{"@type":"Organization","@id":"https://www.brinderoz.com.br/#organization","name":"Brinderoz","url":"https://www.brinderoz.com.br/","logo":{"@type":"ImageObject","url":"https://www.brinderoz.com.br/assets/logo-512.png","width":512,"height":512},"description":"Brinderoz é um ERP online para empresas de personalizados — gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.","slogan":"O maior ERP do Brasil para empresas de personalizados","areaServed":{"@type":"Country","name":"Brasil"},"knowsLanguage":"pt-BR","sameAs":["https://www.youtube.com/@brinderoz","https://apps.apple.com/br/app/brinderoz/id6818638116","https://play.google.com/store/apps/details?id=br.com.brinderoz"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","telephone":"+55-82-99668-172","availableLanguage":"Portuguese","url":"https://wa.me/558299668172?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20Brinderoz"}},{"@type":"WebPage","@id":"https://www.brinderoz.com.br/#webpage","url":"https://www.brinderoz.com.br/","name":"Brinderoz: ERP para Personalizados, Gráficas e Papelarias","description":"O maior ERP do Brasil para personalizados: orçamento com margem, aprovação de arte, Kanban de produção, estoque, PDV e financeiro. App iPhone e Android.","inLanguage":"pt-BR","isPartOf":{"@id":"https://www.brinderoz.com.br/#website"},"about":{"@id":"https://www.brinderoz.com.br/#software"},"dateModified":"2026-11-04"},{"@type":"SoftwareApplication","@id":"https://www.brinderoz.com.br/#software","name":"Brinderoz ERP","alternateName":["Brinderoz","Sistema Brinderoz"],"url":"https://www.brinderoz.com.br/","applicationCategory":"BusinessApplication","applicationSubCategory":"ERP para empresas de personalizados","operatingSystem":"Web, iOS, Android","inLanguage":"pt-BR","description":"Brinderoz é um ERP online para empresas de personalizados — gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.","publisher":{"@id":"https://www.brinderoz.com.br/#organization"},"installUrl":["https://apps.apple.com/br/app/brinderoz/id6818638116","https://play.google.com/store/apps/details?id=br.com.brinderoz"],"featureList":"Orçamento inteligente, Proposta comercial em PDF, Pedidos, PDV de balcão, Caixa, CRM de orçamentos, Clientes, Recibos, Relatório por vendedor, Kanban de produção, Calendário e agenda de entregas, Aprovação de arte por link, Briefing de arte, Arte avulsa, Grades de camisas, Controle de facção, Ficha do pedido, Dashboard de produção, Precificação por m² e metro linear, Rateio de custos fixos, Configuração de custos, Inteligência de produtos, Calculadora rápida, Produtos e variações, Cadastro em massa e importação, Estoque de insumos, Compras de insumos, Fornecedores, Catálogos XBZ, Asia Import e Spot, Contas a pagar e a receber, Fluxo de caixa, DRE gerencial, Conciliação bancária, Folha de pagamento, Metas, comissões e ponto de equilíbrio, Dashboard de vendas, Catálogo e loja em um link, Domínio próprio, Marketing da loja, Meus pedidos do cliente, Frete inteligente, Balcões de retirada, Pagamentos online, Nota fiscal eletrônica, Usuários e permissões, Chat interno, Aplicativo iPhone e Android, 100% online","audience":{"@type":"BusinessAudience","audienceType":"Gráficas rápidas, papelarias personalizadas, sublimação, estamparia, confecção e empresas de brindes"},"offers":[{"@type":"Offer","name":"Plano Essencial","price":"39.90","priceCurrency":"BRL","description":"1 usuário. Para quem produz sozinho ou está começando a sair da planilha.","url":"https://www.brinderoz.com.br/planos/","priceSpecification":{"@type":"UnitPriceSpecification","price":"39.90","priceCurrency":"BRL","unitText":"MONTH"}},{"@type":"Offer","name":"Plano Elite","price":"94.90","priceCurrency":"BRL","description":"até 10 usuários. Para operações com equipe, produção em etapas e várias formas de venda.","url":"https://www.brinderoz.com.br/planos/","priceSpecification":{"@type":"UnitPriceSpecification","price":"94.90","priceCurrency":"BRL","unitText":"MONTH"}}]},{"@type":"MobileApplication","name":"Brinderoz","operatingSystem":"iOS","applicationCategory":"BusinessApplication","installUrl":"https://apps.apple.com/br/app/brinderoz/id6818638116","publisher":{"@id":"https://www.brinderoz.com.br/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},{"@type":"MobileApplication","name":"Brinderoz","operatingSystem":"Android","applicationCategory":"BusinessApplication","installUrl":"https://play.google.com/store/apps/details?id=br.com.brinderoz","publisher":{"@id":"https://www.brinderoz.com.br/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},{"@type":"FAQPage","@id":"https://www.brinderoz.com.br/#faq","mainEntity":[{"@type":"Question","name":"O que é o Brinderoz?","acceptedAnswer":{"@type":"Answer","text":"O Brinderoz é um ERP online brasileiro para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Ele reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP."}},{"@type":"Question","name":"Quanto custa o Brinderoz?","acceptedAnswer":{"@type":"Answer","text":"O plano Essencial custa R$ 39,90 por mês para 1 usuário. O plano Elite custa R$ 94,90 por mês para até 10 usuários, com precificação avançada, estoque de insumos, integrações e DRE. Não há fidelidade e o teste é grátis por 10 dias."}},{"@type":"Question","name":"Tem aplicativo para celular?","acceptedAnswer":{"@type":"Answer","text":"Sim. O Brinderoz tem aplicativo oficial na App Store (iPhone e iPad) e no Google Play (Android), além do acesso pelo navegador em qualquer computador."}},{"@type":"Question","name":"Preciso instalar alguma coisa?","acceptedAnswer":{"@type":"Answer","text":"Não. O Brinderoz é 100% online. Você acessa pelo navegador ou pelo aplicativo, e os dados ficam salvos na nuvem."}},{"@type":"Question","name":"Consigo migrar da planilha ou de outro sistema?","acceptedAnswer":{"@type":"Answer","text":"Sim. É possível importar produtos por planilha, fazer cadastro em massa e migrar dados de outro ERP. No plano Elite o onboarding é guiado."}},{"@type":"Question","name":"Como funciona o suporte?","acceptedAnswer":{"@type":"Answer","text":"O suporte é feito por pessoas, pelo WhatsApp. No plano Elite o atendimento é prioritário e inclui onboarding guiado."}}]},{"@type":"ItemList","name":"Sistemas Brinderoz por segmento","itemListElement":[{"@type":"ListItem","position":1,"name":"Sistema para personalizados que organiza do orçamento à entrega","url":"https://www.brinderoz.com.br/sistema-para-personalizados/"},{"@type":"ListItem","position":2,"name":"Sistema para papelaria personalizada com prazo de festa sob controle","url":"https://www.brinderoz.com.br/sistema-para-papelaria/"},{"@type":"ListItem","position":3,"name":"Sistema para gráfica rápida com orçamento por metro quadrado","url":"https://www.brinderoz.com.br/sistema-para-grafica/"},{"@type":"ListItem","position":4,"name":"Sistema para sublimação que conhece o custo de cada caneca","url":"https://www.brinderoz.com.br/sistema-para-sublimacao/"},{"@type":"ListItem","position":5,"name":"Sistema para brindes corporativos com os catálogos dos fornecedores dentro","url":"https://www.brinderoz.com.br/sistema-para-brindes/"},{"@type":"ListItem","position":6,"name":"Sistema para estamparia com grade de tamanhos e controle de facção","url":"https://www.brinderoz.com.br/sistema-para-estamparia/"}]}]}</script>
 </head>
-<body class="bg-white text-ink-800 antialiased">
-
-<!-- ===================== NAVBAR ===================== -->
-<header class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-slate-100">
-  <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-8 h-16" aria-label="Navegação principal">
-    <a href="#" class="flex items-center gap-2.5 shrink-0" aria-label="Brinderoz - Página inicial">
-      <img src="assets/logo-brinderoz.png" alt="Brinderoz" width="32" height="32" class="h-8 w-auto" />
-      <span class="text-lg font-extrabold text-ink-900 tracking-tight">Brinderoz</span>
-    </a>
-
-    <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
-      <li><a href="#nichos" class="hover:text-ink-900 transition-colors">Segmentos</a></li>
-      <li><a href="#recursos" class="hover:text-ink-900 transition-colors">Recursos</a></li>
-      <li><a href="#planos" class="hover:text-ink-900 transition-colors">Planos</a></li>
-      <li><a href="#faq" class="hover:text-ink-900 transition-colors">Perguntas frequentes</a></li>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Principal">
+    <a class="brand" href="/" aria-label="Brinderoz, página inicial"><img src="/assets/brand/logo-horizontal.png" alt="Brinderoz" width="131" height="30"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="menu-segmentos">Segmentos <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nav-menu" id="menu-segmentos"><a href="/sistema-para-personalizados/"><strong>Personalizados</strong><span>Lojas e fábricas de produtos personalizados</span></a><a href="/sistema-para-papelaria/"><strong>Papelaria personalizada</strong><span>Agendas, festas, convites e lembrancinhas</span></a><a href="/sistema-para-grafica/"><strong>Gráfica rápida</strong><span>Comunicação visual, impressos e plotagem</span></a><a href="/sistema-para-sublimacao/"><strong>Sublimação</strong><span>Canecas, camisetas e produtos sublimados</span></a><a href="/sistema-para-brindes/"><strong>Brindes corporativos</strong><span>Brindes promocionais para empresas</span></a><a href="/sistema-para-estamparia/"><strong>Estamparia e confecção</strong><span>Camisetas, uniformes e facção</span></a></div></li>
+      <li><a href="/funcionalidades/">Funcionalidades</a></li><li><a href="/planos/">Planos</a></li><li><a href="/nota-fiscal/">Nota fiscal</a></li><li><a href="/aplicativo/">Aplicativo</a></li><li><a href="/blog/">Blog</a></li>
     </ul>
-
-    <div class="hidden md:flex items-center gap-3 shrink-0">
-      <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-slate-600 hover:text-ink-900 transition-colors px-3 py-2">Entrar</a>
-      <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white bg-brand-500 hover:bg-brand-600 transition-colors px-5 py-2.5 rounded-xl shadow-soft">Começar Agora Grátis</a>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="https://brinderozerp.com.br/Login">Entrar</a>
+      <a class="btn btn-primary" href="https://brinderozerp.com.br/Register">Testar grátis</a>
     </div>
-
-    <!-- Mobile menu button -->
-    <button id="menu-btn" type="button" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
-      <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
-      <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-    </button>
   </nav>
-
-  <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-3">
-    <a href="#nichos" class="block text-sm font-medium text-slate-600 hover:text-ink-900 py-2">Segmentos</a>
-    <a href="#recursos" class="block text-sm font-medium text-slate-600 hover:text-ink-900 py-2">Recursos</a>
-    <a href="#planos" class="block text-sm font-medium text-slate-600 hover:text-ink-900 py-2">Planos</a>
-    <a href="#faq" class="block text-sm font-medium text-slate-600 hover:text-ink-900 py-2">Perguntas frequentes</a>
-    <div class="flex flex-col gap-3 pt-3 border-t border-slate-100">
-      <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="text-center text-sm font-semibold text-slate-600 hover:text-ink-900 px-4 py-2.5 rounded-xl border border-slate-200">Entrar</a>
-      <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="text-center text-sm font-semibold text-white bg-brand-500 hover:bg-brand-600 px-4 py-2.5 rounded-xl shadow-soft">Começar Agora Grátis</a>
-    </div>
-  </div>
 </header>
-
-<main>
-
-  <!-- ===================== HERO ===================== -->
-  <section class="relative overflow-hidden bg-white" aria-labelledby="hero-heading">
-    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-50/70 via-white to-white" aria-hidden="true"></div>
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-20 lg:pt-24 lg:pb-28">
-      <div class="grid lg:grid-cols-2 gap-16 items-center">
-
-        <!-- Coluna de texto -->
-        <div>
-          <span class="inline-flex items-center gap-2 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold px-4 py-1.5 mb-6 ring-1 ring-brand-100">
-            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
-            Feito sob medida para gráficas, papelarias e brindes personalizados
-          </span>
-
-          <h1 id="hero-heading" class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-ink-900 leading-[1.1] tracking-tight">
-            O sistema para <span class="text-brand-600">gráficas, papelarias e brindes personalizados</span> que organiza sua produção.
-          </h1>
-
-          <p class="mt-6 text-lg text-slate-600 leading-relaxed max-w-xl">
-            Chega de planilhas soltas, pedidos perdidos no WhatsApp e prazos estourados. O Brinderoz é o sistema de gestão completo para gráficas, papelarias e brindes personalizados: centraliza orçamentos, catálogo online, vendas, estoque de insumos e produção Kanban — ideal para gráfica rápida, papelaria personalizada, sublimação e comunicação visual.
-          </p>
-
-          <div class="mt-8 flex flex-col sm:flex-row gap-4">
-            <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-base font-semibold text-white bg-brand-500 hover:bg-brand-600 transition-colors px-7 py-3.5 rounded-xl shadow-soft">
-              Começar Agora Grátis
-              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
-            </a>
-            <a href="https://wa.me/558299668172?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20Brinderoz%21" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-base font-semibold text-ink-800 bg-white hover:bg-slate-50 transition-colors px-7 py-3.5 rounded-xl ring-1 ring-slate-200">
-              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-1.744-.872-2.887-1.554-4.036-3.524-.305-.523.305-.486.872-1.617.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.056 3.146 4.981 4.29 2.925 1.146 2.925.764 3.523.717.599-.05 1.758-.72 2.006-1.413.247-.694.247-1.288.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.05 2C6.5 2 2 6.5 2 12.05c0 1.98.55 3.83 1.5 5.42L2 22l4.65-1.47c1.53.84 3.28 1.32 5.15 1.32h.01c5.55 0 10.05-4.5 10.05-10.05C22 6.5 17.5 2 12.05 2zm0 18.28h-.01a8.2 8.2 0 01-4.18-1.15l-.3-.18-3.1.98.98-3.02-.2-.31a8.19 8.19 0 01-1.25-4.37c0-4.53 3.7-8.23 8.23-8.23 2.2 0 4.27.86 5.82 2.42a8.16 8.16 0 012.4 5.81c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
-              Falar no WhatsApp
-            </a>
-          </div>
-
-          <div class="mt-10 flex items-center gap-6 text-sm text-slate-500">
-            <div class="flex items-center gap-2">
-              <svg class="w-5 h-5 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
-              10 dias de teste grátis
-            </div>
-            <div class="flex items-center gap-2">
-              <svg class="w-5 h-5 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
-              Suporte em português
-            </div>
-          </div>
-        </div>
-
-        <!-- Coluna visual: painel simulado -->
-        <div class="relative" aria-hidden="true">
-          <div class="rounded-2xl bg-white ring-1 ring-slate-200 shadow-md p-6 lg:p-8">
-            <div class="flex items-center justify-between mb-6">
-              <div>
-                <p class="text-xs font-medium text-slate-400">Painel de pedidos</p>
-                <p class="text-lg font-bold text-ink-900">Fluxo de Produção</p>
-              </div>
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold px-3 py-1">
-                <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Em tempo real
-              </span>
-            </div>
-
-            <div class="grid grid-cols-3 gap-3 mb-6">
-              <div class="rounded-xl bg-slate-50 p-3">
-                <p class="text-2xl font-extrabold text-ink-900">128</p>
-                <p class="text-xs text-slate-500 mt-1">Pedidos no mês</p>
-              </div>
-              <div class="rounded-xl bg-slate-50 p-3">
-                <p class="text-2xl font-extrabold text-ink-900">R$ 42k</p>
-                <p class="text-xs text-slate-500 mt-1">Faturado</p>
-              </div>
-              <div class="rounded-xl bg-brand-50 p-3">
-                <p class="text-2xl font-extrabold text-brand-700">97%</p>
-                <p class="text-xs text-brand-700/80 mt-1">No prazo</p>
-              </div>
-            </div>
-
-            <ul class="space-y-3">
-              <li class="flex items-center justify-between rounded-xl border border-slate-100 px-4 py-3">
-                <div class="flex items-center gap-3">
-                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
-                  <span class="text-sm font-medium text-ink-800">#0231 — Camisetas sublimadas</span>
-                </div>
-                <span class="text-xs font-semibold text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full">Em produção</span>
-              </li>
-              <li class="flex items-center justify-between rounded-xl border border-slate-100 px-4 py-3">
-                <div class="flex items-center gap-3">
-                  <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
-                  <span class="text-sm font-medium text-ink-800">#0230 — Convites personalizados</span>
-                </div>
-                <span class="text-xs font-semibold text-brand-700 bg-brand-50 px-2.5 py-1 rounded-full">Pronto</span>
-              </li>
-              <li class="flex items-center justify-between rounded-xl border border-slate-100 px-4 py-3">
-                <div class="flex items-center gap-3">
-                  <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
-                  <span class="text-sm font-medium text-ink-800">#0229 — Chaveiros em MDF</span>
-                </div>
-                <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">Orçamento</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Card flutuante -->
-          <div class="hidden sm:flex absolute -bottom-6 -left-6 items-center gap-3 rounded-xl bg-white ring-1 ring-slate-200 shadow-md px-5 py-4">
-            <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-brand-500/10 text-brand-600">
-              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-            </span>
-            <div>
-              <p class="text-sm font-bold text-ink-900">Estoque de insumos</p>
-              <p class="text-xs text-slate-500">Atualizado automaticamente</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== NÚMEROS / PROVA SOCIAL ===================== -->
-  <section class="bg-ink-900 py-14 lg:py-16" aria-labelledby="numeros-heading">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <h2 id="numeros-heading" class="sr-only">Resultados do Brinderoz</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-10 sm:gap-6 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
-
-        <div class="reveal text-center pt-0 sm:pt-0 sm:px-6" style="transition-delay:0ms">
-          <p class="flex items-baseline justify-center gap-1 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
-            <span>+</span><span class="counter" data-target="32">0</span><span>mil</span>
-          </p>
-          <p class="mt-3 text-sm sm:text-base text-slate-300">Pedidos registrados e organizados</p>
-        </div>
-
-        <div class="reveal text-center pt-10 sm:pt-0 sm:px-6" style="transition-delay:120ms">
-          <p class="flex items-baseline justify-center gap-1 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
-            <span>+R$</span><span class="counter" data-target="2">0</span><span>milhões</span>
-          </p>
-          <p class="mt-3 text-sm sm:text-base text-slate-300">Em faturamento de vendas registradas</p>
-        </div>
-
-        <div class="reveal text-center pt-10 sm:pt-0 sm:px-6" style="transition-delay:240ms">
-          <p class="flex items-baseline justify-center gap-1 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
-            <span>+</span><span class="counter" data-target="100">0</span>
-          </p>
-          <p class="mt-3 text-sm sm:text-base text-slate-300">Empresas espalhadas pelo Brasil</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== NICHOS ATENDIDOS ===================== -->
-  <section id="nichos" class="bg-slate-50 py-20 lg:py-24" aria-labelledby="nichos-heading">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="reveal max-w-2xl mx-auto text-center mb-14">
-        <span class="inline-block text-xs font-bold tracking-wide text-brand-600 uppercase mb-3">O grande diferencial</span>
-        <h2 id="nichos-heading" class="text-3xl sm:text-4xl font-extrabold text-ink-900 tracking-tight">Sistema para gráficas, papelarias e brindes personalizados</h2>
-        <p class="mt-4 text-slate-600 text-lg">Nada de sistema genérico. O Brinderoz atende gráficas, papelarias e fábricas de brindes personalizados — comunicação visual, papelaria personalizada, estamparia têxtil, sublimação e gráfica rápida, com as particularidades de cada negócio.</p>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
-
-        <article class="reveal bg-white rounded-2xl shadow-sm ring-1 ring-slate-100 p-6 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:0ms">
-          <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-50 text-brand-600 mb-5">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4l16 16M20 4L4 20M12 2v2m0 16v2m10-10h-2M4 12H2" /></svg>
-          </div>
-          <h3 class="font-bold text-ink-900 text-base mb-2">Sublimação</h3>
-          <p class="text-sm text-slate-500 leading-relaxed">Sistema para controle de sublimação com gestão de matéria-prima por lote, orçamentos inteligentes e fluxo de trabalho de impressão sublimática sem gargalos.</p>
-        </article>
-
-        <article class="reveal bg-white rounded-2xl shadow-sm ring-1 ring-slate-100 p-6 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:80ms">
-          <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-50 text-brand-600 mb-5">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m0-16l4 4m-4-4L8 8m-4 8h16m-16 0l4 4m-4-4l4-4" /></svg>
-          </div>
-          <h3 class="font-bold text-ink-900 text-base mb-2">Papelaria Personalizada</h3>
-          <p class="text-sm text-slate-500 leading-relaxed">Sistema para papelaria com controle de convites, cartões e kits — gestão de arte, revisão e data de entrega em um só lugar.</p>
-        </article>
-
-        <article class="reveal bg-white rounded-2xl shadow-sm ring-1 ring-slate-100 p-6 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:160ms">
-          <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-50 text-brand-600 mb-5">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-          </div>
-          <h3 class="font-bold text-ink-900 text-base mb-2">Transfer Laser</h3>
-          <p class="text-sm text-slate-500 leading-relaxed">Precificação por metro quadrado de transfer laser, cálculo de custo por metro linear e controle de rendimento de chapas em tempo real.</p>
-        </article>
-
-        <article class="reveal bg-white rounded-2xl shadow-sm ring-1 ring-slate-100 p-6 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:240ms">
-          <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-50 text-brand-600 mb-5">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
-          </div>
-          <h3 class="font-bold text-ink-900 text-base mb-2">Artesanato</h3>
-          <p class="text-sm text-slate-500 leading-relaxed">Fichas técnicas, custo de mão de obra e materiais para peças únicas ou em série.</p>
-        </article>
-
-        <article class="reveal bg-white rounded-2xl shadow-sm ring-1 ring-slate-100 p-6 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:320ms">
-          <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-50 text-brand-600 mb-5">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m8 0v3a1 1 0 01-1 1H10a1 1 0 01-1-1v-3m8 0H7m10-8V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4" /></svg>
-          </div>
-          <h3 class="font-bold text-ink-900 text-base mb-2">Gráfica</h3>
-          <p class="text-sm text-slate-500 leading-relaxed">Sistema para gráfica rápida: controle de tiragens, ordens de serviço, prazos de entrega e precificação automática de serviços gráficos.</p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== SEO: GRÁFICAS, PAPELARIAS E BRINDES ===================== -->
-  <section id="sistema-grafica-papelaria" class="bg-white py-20 lg:py-24 border-t border-slate-100" aria-labelledby="seo-grafica-heading">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="reveal max-w-3xl mx-auto text-center mb-12">
-        <span class="inline-block text-xs font-bold tracking-wide text-brand-600 uppercase mb-3">Por que o Brinderoz?</span>
-        <h2 id="seo-grafica-heading" class="text-3xl sm:text-4xl font-extrabold text-ink-900 tracking-tight">Sistema para gráficas, papelarias e brindes personalizados</h2>
-        <p class="mt-4 text-slate-600 text-lg leading-relaxed">Se você busca um <strong class="font-semibold text-ink-800">sistema para gráfica</strong>, um <strong class="font-semibold text-ink-800">sistema para papelaria</strong> ou um ERP para <strong class="font-semibold text-ink-800">brindes personalizados</strong>, o Brinderoz une tudo em um só lugar: orçamentos, catálogo online, vendas, estoque e produção — para gráficas rápidas, papelarias personalizadas e fábricas de brinde.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
-        <article class="reveal rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-100">
-          <h3 class="text-xl font-bold text-ink-900 mb-3">Sistema para gráficas</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">Controle ordens de serviço, tiragens, prazos e orçamentos por m² em um <strong class="font-semibold text-ink-800">sistema para gráfica rápida</strong> e comunicação visual — sem a complexidade de ERPs genéricos.</p>
-          <ul class="space-y-2 text-sm text-slate-600">
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Orçamentos automáticos por m² e metro linear</li>
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Kanban de produção para cada OS em tempo real</li>
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Estoque de papéis, tintas, vinil e insumos gráficos</li>
-          </ul>
-        </article>
-
-        <article class="reveal rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-100" style="transition-delay:80ms">
-          <h3 class="text-xl font-bold text-ink-900 mb-3">Sistema para papelarias</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">Organize convites, cartões, kits e lembrancinhas com um <strong class="font-semibold text-ink-800">sistema para papelaria personalizada</strong> que centraliza pedidos, artes e prazos — sem planilhas e sem pedidos perdidos.</p>
-          <ul class="space-y-2 text-sm text-slate-600">
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Gestão de artes com aprovação pelo WhatsApp</li>
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Agenda de entregas e status por pedido</li>
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Orçamentos em PDF profissional em segundos</li>
-          </ul>
-        </article>
-
-        <article class="reveal rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-100" style="transition-delay:160ms">
-          <h3 class="text-xl font-bold text-ink-900 mb-3">Sistema para brindes personalizados</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">Gerencie canecas, camisetas, chaveiros e itens personalizados com um ERP pensado para <strong class="font-semibold text-ink-800">fábricas de brindes</strong>: produção, insumos, catálogo e margem em cada pedido.</p>
-          <ul class="space-y-2 text-sm text-slate-600">
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Kanban e prazos para pedidos de sublimação e estamparia</li>
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Estoque de matéria-prima e integrações XBZ / Asia Import</li>
-            <li class="flex items-start gap-2"><svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>Catálogo online, vendas e controle de margem</li>
-          </ul>
-        </article>
-      </div>
-
-      <div class="reveal mt-10 text-center">
-        <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-base font-semibold text-white bg-brand-500 hover:bg-brand-600 transition-colors px-7 py-3.5 rounded-xl shadow-soft">
-          Testar o sistema grátis por 10 dias
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== RECURSOS (CHÃO DE FÁBRICA) ===================== -->
-  <section id="recursos" class="bg-white py-20 lg:py-24" aria-labelledby="recursos-heading">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="reveal max-w-2xl mx-auto text-center mb-14">
-        <span class="inline-block text-xs font-bold tracking-wide text-brand-600 uppercase mb-3">Recursos de chão de fábrica</span>
-        <h2 id="recursos-heading" class="text-3xl sm:text-4xl font-extrabold text-ink-900 tracking-tight">Recursos do sistema para gráficas, papelarias e brindes</h2>
-        <p class="mt-4 text-slate-600 text-lg">Ferramentas de chão de fábrica para quem produz em gráfica, papelaria personalizada ou fábrica de brindes — orçamentos, catálogo, vendas, estoque e produção em um só sistema.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-
-        <div class="reveal rounded-2xl bg-slate-50 p-8 shadow-sm ring-1 ring-slate-100 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:0ms">
-          <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500 text-white mb-6">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m-6 4h6m-6 4h4M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2z" /></svg>
-          </div>
-          <h3 class="text-lg font-bold text-ink-900 mb-3">Orçamentos automáticos para personalizados</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">Sistema de orçamentos para gráficas, papelarias e brindes personalizados com precificação por m², rateio de custos e margem garantida — gere PDF profissional em 10 segundos e envie direto pelo WhatsApp.</p>
-        </div>
-
-        <div class="reveal rounded-2xl bg-slate-50 p-8 shadow-sm ring-1 ring-slate-100 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:120ms">
-          <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500 text-white mb-6">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4M16 17H4m0 0l4 4m-4-4l4-4" /></svg>
-          </div>
-          <h3 class="text-lg font-bold text-ink-900 mb-3">Controle de prazos e status de pedidos</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">Kanban visual para controle de brindes e estamparia: acompanhe cada pedido do orçamento à entrega, gerencie filas de produção e evite atrasos com alertas automáticos de prazo.</p>
-        </div>
-
-        <div class="reveal rounded-2xl bg-slate-50 p-8 shadow-sm ring-1 ring-slate-100 hover:shadow-md hover:-translate-y-1 transition-all" style="transition-delay:240ms">
-          <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500 text-white mb-6">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" /></svg>
-          </div>
-          <h3 class="text-lg font-bold text-ink-900 mb-3">Controle de estoque de matéria-prima</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">Controle de insumos de sublimação, papelaria e brindes com baixa automática por pedido, alertas de estoque mínimo e integração direta com fornecedores XBZ e Asia Import.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== PLANOS ===================== -->
-  <section id="planos" class="bg-slate-50 py-20 lg:py-24" aria-labelledby="planos-heading">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="reveal max-w-2xl mx-auto text-center mb-14">
-        <span class="inline-block text-xs font-bold tracking-wide text-brand-600 uppercase mb-3">Planos e preços</span>
-        <h2 id="planos-heading" class="text-3xl sm:text-4xl font-extrabold text-ink-900 tracking-tight">Escolha o plano ideal para o tamanho da sua produção</h2>
-        <p class="mt-4 text-slate-600 text-lg">Teste grátis por 10 dias — para gráficas, papelarias e negócios de brindes personalizados. Evolua conforme o seu negócio cresce, sem fidelidade.</p>
-      </div>
-
-      <div class="reveal mt-4 max-w-5xl mx-auto rounded-2xl ring-1 ring-slate-200 bg-white shadow-sm overflow-hidden lg:flex" id="plans-widget" data-active-plan="essencial">
-
-        <!-- Seletor de plano (estilo app nativo, só mobile/tablet) -->
-        <div class="lg:hidden flex items-center gap-1.5 p-3 border-b border-slate-200 bg-slate-50/60">
-          <button type="button" data-plan="essencial" aria-pressed="true" class="plan-switch-btn flex-1 text-center text-sm font-bold px-4 py-2.5 rounded-lg transition-colors bg-white text-brand-700 shadow-sm ring-1 ring-slate-200">Essencial</button>
-          <button type="button" data-plan="elite" aria-pressed="false" class="plan-switch-btn flex-1 text-center text-sm font-bold px-4 py-2.5 rounded-lg transition-colors text-slate-600">Elite</button>
-        </div>
-
-        <!-- Categorias (menu clicável, estilo Bling) -->
-        <nav class="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-visible p-3 lg:w-60 lg:shrink-0 border-b lg:border-b-0 lg:border-r border-slate-200 bg-slate-50/60" aria-label="Categorias de recursos">
-          <button type="button" data-tab="vendas" aria-selected="true" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors bg-white text-brand-700 shadow-sm ring-1 ring-slate-200">Vendas &amp; Pedidos</button>
-          <button type="button" data-tab="producao" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Produção</button>
-          <button type="button" data-tab="financeiro" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Financeiro</button>
-          <button type="button" data-tab="precificacao" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Precificação &amp; Inteligência</button>
-          <button type="button" data-tab="produtos" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Produtos, Estoque &amp; Compras</button>
-          <button type="button" data-tab="logistica" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Logística &amp; Fretes</button>
-          <button type="button" data-tab="integracoes" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Integrações &amp; Pagamentos</button>
-          <button type="button" data-tab="loja" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Loja &amp; Fiscal</button>
-          <button type="button" data-tab="equipe" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Equipe &amp; Segurança</button>
-          <button type="button" data-tab="suporte" aria-selected="false" class="plan-tab-btn shrink-0 whitespace-nowrap lg:whitespace-normal text-left text-sm font-semibold px-4 py-2.5 rounded-full lg:rounded-lg transition-colors text-slate-600 hover:bg-white/70">Suporte</button>
-        </nav>
-
-        <!-- Cabeçalho de planos + conteúdo -->
-        <div class="flex-1 min-w-0 lg:overflow-x-auto">
-          <div class="lg:min-w-[460px]">
-
-            <div class="flex items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 py-5 border-b border-slate-200 bg-slate-50/50">
-              <div class="min-w-0 pr-2 hidden lg:block">
-                <p class="text-xs font-bold uppercase tracking-wide text-slate-400">Escolha seu plano</p>
-                <p class="text-sm text-slate-500 mt-1">Compare os recursos por categoria ao lado</p>
-              </div>
-              <div class="flex items-center justify-center lg:justify-start gap-4 sm:gap-6 w-full lg:w-auto shrink-0">
-                <div class="plan-col-essencial w-24 sm:w-28 text-center shrink-0">
-                  <p class="text-sm font-extrabold text-ink-900">Essencial</p>
-                  <p class="mt-1 text-sm sm:text-base font-extrabold text-ink-900">R$ 39,90</p>
-                  <p class="text-[10px] text-slate-500">/mês · 1 usuário</p>
-                  <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex w-full items-center justify-center text-center text-[11px] sm:text-xs font-semibold text-ink-800 bg-white hover:bg-slate-50 transition-colors px-2 py-1.5 rounded-lg ring-1 ring-slate-200">Começar</a>
-                </div>
-                <div class="plan-col-elite relative w-24 sm:w-28 text-center shrink-0">
-                  <span class="absolute -top-2 left-1/2 -translate-x-1/2 inline-flex items-center rounded-full bg-brand-500 text-white text-[8px] font-bold px-2 py-0.5 whitespace-nowrap shadow-soft">Mais Escolhido</span>
-                  <p class="mt-2 text-sm font-extrabold text-ink-900">Elite</p>
-                  <p class="mt-1 text-sm sm:text-base font-extrabold text-ink-900">R$ 94,90</p>
-                  <p class="text-[10px] text-slate-500">/mês · até 10 usuários</p>
-                  <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex w-full items-center justify-center text-center text-[11px] sm:text-xs font-semibold text-white bg-brand-500 hover:bg-brand-600 transition-colors px-2 py-1.5 rounded-lg shadow-soft">Começar</a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Vendas & Pedidos -->
-            <div id="tab-vendas" class="plan-tab-panel px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Pedidos, orçamentos e clientes</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Orçamento em PDF pelo WhatsApp</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">PDV no balcão</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">PIX, parcelas e link de aprovação</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Catálogo digital compartilhável</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Balcão de retirada</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Margem visível antes de aprovar</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Link de aprovação e solicitação de arte</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Disparo de WhatsApp de contato</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Margem/CPV/outros custos no pedido</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Produção -->
-            <div id="tab-producao" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Kanban simples</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Prazo, status e responsável por pedido</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Kanban avançado</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Controle de facção</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Arte avulsa</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Termos de aprovação de arte</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Agenda de entregas e eventos</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Financeiro -->
-            <div id="tab-financeiro" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Contas a pagar/receber</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Fluxo de caixa</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Lucro bruto</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Lucro líquido</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">DRE automática completa</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Ponto de equilíbrio</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Metas e comissões</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Dashboard executivo em tempo real</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Precificação & Inteligência -->
-            <div id="tab-precificacao" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Precificação básica por produto</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Precificação avançada (m², linear, rateio)</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Margem no orçamento inteligente</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Ranking de rentabilidade</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Inteligência de produtos</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Produtos, Estoque & Compras -->
-            <div id="tab-produtos" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Cadastro de produtos/insumos</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Controle de estoque de produtos</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Compras e fornecedores</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Controle de estoque de insumos</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Integração XBZ</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Integração Asia Import</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Logística & Fretes -->
-            <div id="tab-logistica" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Melhor Envio</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Super Frete</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Frenet</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Integrações & Pagamentos -->
-            <div id="tab-integracoes" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Mercado Pago</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">InfinityPay</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Demais integrações</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Loja & Fiscal -->
-            <div id="tab-loja" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Brinderoz Shop <span class="text-xs text-slate-400">(adicional)</span></span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Emissão de NF-e <span class="text-xs text-slate-400">(à parte, a partir de R$ 13/mês)</span></span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Equipe & Segurança -->
-            <div id="tab-equipe" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Usuários inclusos</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-xs font-semibold text-ink-800">1</span><span class="w-24 sm:w-28 text-center plan-col-elite text-xs font-semibold text-brand-600">Até 10</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Permissões por função</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Chat interno entre usuários</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-            <!-- Suporte -->
-            <div id="tab-suporte" class="plan-tab-panel hidden px-4 sm:px-6 py-2">
-              <div class="divide-y divide-slate-100">
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Suporte por WhatsApp</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-ink-700">✔</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Suporte prioritário</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-                <div class="flex items-center justify-between gap-4 py-2.5"><span class="text-sm text-slate-700">Onboarding guiado</span><div class="flex items-center gap-4 sm:gap-6 shrink-0"><span class="w-24 sm:w-28 text-center plan-col-essencial text-slate-300">—</span><span class="w-24 sm:w-28 text-center plan-col-elite text-brand-600 font-semibold">✔</span></div></div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <p class="text-center text-sm text-slate-500 mt-8">
-        Brinderoz Shop é adicional em ambos os planos. Emissão de NF-e disponível nos dois planos, contratada à parte a partir de <span class="font-semibold text-ink-800">R$ 13/mês</span>.
-      </p>
-
-    </div>
-  </section>
-
-  <!-- ===================== FAQ ===================== -->
-  <section id="faq" class="bg-white py-20 lg:py-24" aria-labelledby="faq-heading">
-    <div class="max-w-3xl mx-auto px-6 lg:px-8">
-      <div class="reveal text-center mb-12">
-        <span class="inline-block text-xs font-bold tracking-wide text-brand-600 uppercase mb-3">Tire suas dúvidas</span>
-        <h2 id="faq-heading" class="text-3xl sm:text-4xl font-extrabold text-ink-900 tracking-tight">Perguntas frequentes</h2>
-        <p class="mt-4 text-slate-600 text-lg">Tudo o que você precisa saber antes de começar — com <span class="font-semibold text-brand-600">10 dias de teste grátis</span>.</p>
-      </div>
-
-      <div class="reveal space-y-3" id="faq-list">
-
-        <article class="faq-item rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 overflow-hidden transition-shadow hover:shadow-sm">
-          <button type="button" class="faq-toggle w-full flex items-start justify-between gap-4 text-left px-5 sm:px-6 py-5" aria-expanded="false">
-            <span class="text-sm sm:text-base font-bold text-ink-900 pr-2">O que é o Brinderoz e para quem ele serve?</span>
-            <svg class="faq-chevron w-5 h-5 shrink-0 text-brand-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-          </button>
-          <div class="faq-panel">
-            <div class="faq-panel-inner">
-              <p class="px-5 sm:px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">O Brinderoz é o sistema de gestão para gráficas, papelarias e brindes personalizados — e também para estamparia e sublimação. Se você trabalha com gráfica rápida, papelaria personalizada, transfer laser, fábricas de brinde, artesanato ou comunicação visual, ele foi desenhado para o seu dia a dia. Substitui planilhas confusas por orçamentos automáticos, catálogo online, controle de estoque de matéria-prima, fluxo de produção visual e gestão financeira integrada.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="faq-item rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 overflow-hidden transition-shadow hover:shadow-sm">
-          <button type="button" class="faq-toggle w-full flex items-start justify-between gap-4 text-left px-5 sm:px-6 py-5" aria-expanded="false">
-            <span class="text-sm sm:text-base font-bold text-ink-900 pr-2">Eu trabalho sozinho. O Brinderoz serve para mim?</span>
-            <svg class="faq-chevron w-5 h-5 shrink-0 text-brand-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-          </button>
-          <div class="faq-panel">
-            <div class="faq-panel-inner">
-              <p class="px-5 sm:px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">Com certeza! O plano Essencial é o melhor sistema de gestão para pequenos negócios de brindes e personalizados. Ele automatiza envio de orçamentos pelo WhatsApp, organiza seus pedidos em um Kanban para controle de prazos e entregas, e calcula automaticamente margem de lucro e CPV para você saber exatamente quanto lucrou no mês.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="faq-item rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 overflow-hidden transition-shadow hover:shadow-sm">
-          <button type="button" class="faq-toggle w-full flex items-start justify-between gap-4 text-left px-5 sm:px-6 py-5" aria-expanded="false">
-            <span class="text-sm sm:text-base font-bold text-ink-900 pr-2">Como funciona o cálculo de orçamentos e precificação?</span>
-            <svg class="faq-chevron w-5 h-5 shrink-0 text-brand-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-          </button>
-          <div class="faq-panel">
-            <div class="faq-panel-inner">
-              <p class="px-5 sm:px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">Essa é a maior dor do nosso mercado e onde o Brinderoz se destaca. No plano Elite, você tem acesso à precificação avançada por metro quadrado (m²), precificação por metro linear e rateio automático de custos fixos. O sistema calcula custo de matéria-prima, tempo de máquina, energia e mão de obra, gerando orçamentos inteligentes com margem de lucro garantida em segundos — ideal para calcular preço de personalizados sem erro.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="faq-item rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 overflow-hidden transition-shadow hover:shadow-sm">
-          <button type="button" class="faq-toggle w-full flex items-start justify-between gap-4 text-left px-5 sm:px-6 py-5" aria-expanded="false">
-            <span class="text-sm sm:text-base font-bold text-ink-900 pr-2">O Brinderoz ajuda a controlar a produção e as artes?</span>
-            <svg class="faq-chevron w-5 h-5 shrink-0 text-brand-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-          </button>
-          <div class="faq-panel">
-            <div class="faq-panel-inner">
-              <p class="px-5 sm:px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">Sim. Você organiza a produção de personalizados com Kanban visual para controle de status de pedidos desde o orçamento até a entrega final. No plano Elite, você tem link de aprovação de arte por WhatsApp com termo de responsabilidade digital, controle de facção na estamparia, gestão de prazos de entrega e agenda de eventos para brindes corporativos.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="faq-item rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 overflow-hidden transition-shadow hover:shadow-sm">
-          <button type="button" class="faq-toggle w-full flex items-start justify-between gap-4 text-left px-5 sm:px-6 py-5" aria-expanded="false">
-            <span class="text-sm sm:text-base font-bold text-ink-900 pr-2">O sistema controla o estoque de insumos (matérias-primas)?</span>
-            <svg class="faq-chevron w-5 h-5 shrink-0 text-brand-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-          </button>
-          <div class="faq-panel">
-            <div class="faq-panel-inner">
-              <p class="px-5 sm:px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">Sim! Enquanto sistemas genéricos só controlam produto acabado, o Brinderoz faz controle de estoque de matéria-prima sublimação, canecas para estampar, papéis, tintas, fitas e tecidos. No plano Elite, você tem integração automática com estoque XBZ e integração automática com estoque Asia Import, permitindo compras com 1 clique e atualização automática de catálogo de fornecedores de brindes.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="faq-item rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 overflow-hidden transition-shadow hover:shadow-sm">
-          <button type="button" class="faq-toggle w-full flex items-start justify-between gap-4 text-left px-5 sm:px-6 py-5" aria-expanded="false">
-            <span class="text-sm sm:text-base font-bold text-ink-900 pr-2">Preciso instalar alguma coisa no meu computador?</span>
-            <svg class="faq-chevron w-5 h-5 shrink-0 text-brand-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-          </button>
-          <div class="faq-panel">
-            <div class="faq-panel-inner">
-              <p class="px-5 sm:px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">Não. O Brinderoz é um sistema 100% online. Você pode acessar de qualquer computador, tablet ou celular com internet, sem precisar instalar nenhum programa pesado. Suas informações ficam salvas em servidores seguros na nuvem.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="faq-item rounded-2xl bg-slate-50 ring-1 ring-slate-200/80 overflow-hidden transition-shadow hover:shadow-sm">
-          <button type="button" class="faq-toggle w-full flex items-start justify-between gap-4 text-left px-5 sm:px-6 py-5" aria-expanded="false">
-            <span class="text-sm sm:text-base font-bold text-ink-900 pr-2">Tem período de teste grátis? Como funciona o suporte?</span>
-            <svg class="faq-chevron w-5 h-5 shrink-0 text-brand-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
-          </button>
-          <div class="faq-panel">
-            <div class="faq-panel-inner">
-              <p class="px-5 sm:px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">Sim! Você tem <strong class="font-semibold text-ink-800">10 dias de teste grátis</strong> para experimentar o sistema com calma. Além disso, não te deixamos sozinho na implantação: no plano Essencial você conta com suporte humanizado via WhatsApp e, no plano Elite, você tem onboarding guiado com nosso time para te ajudar a configurar tudo passo a passo.</p>
-            </div>
-          </div>
-        </article>
-
-      </div>
-
-      <p class="reveal text-center mt-10">
-        <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-sm font-semibold text-white bg-brand-500 hover:bg-brand-600 transition-colors px-6 py-3 rounded-xl shadow-soft">
-          Começar meus 10 dias grátis
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
-        </a>
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== CTA FINAL ===================== -->
-  <section id="contato" class="bg-white py-20 lg:py-24" aria-labelledby="cta-heading">
-    <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-      <div class="reveal rounded-2xl bg-ink-900 px-8 py-14 lg:py-16 shadow-md">
-        <h2 id="cta-heading" class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Pronto para organizar sua gráfica, papelaria ou fábrica de brindes?</h2>
-        <p class="mt-4 text-slate-300 max-w-xl mx-auto">Teste grátis por 10 dias e veja como é simples ter orçamentos, catálogo, vendas, estoque e prazos em um só sistema.</p>
-        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-          <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-base font-semibold text-white bg-brand-500 hover:bg-brand-600 transition-colors px-7 py-3.5 rounded-xl shadow-soft">Começar Agora Grátis</a>
-          <a href="https://wa.me/558299668172?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20Brinderoz%21" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-base font-semibold text-white bg-white/10 hover:bg-white/20 transition-colors px-7 py-3.5 rounded-xl ring-1 ring-white/20">
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-1.744-.872-2.887-1.554-4.036-3.524-.305-.523.305-.486.872-1.617.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.056 3.146 4.981 4.29 2.925 1.146 2.925.764 3.523.717.599-.05 1.758-.72 2.006-1.413.247-.694.247-1.288.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.05 2C6.5 2 2 6.5 2 12.05c0 1.98.55 3.83 1.5 5.42L2 22l4.65-1.47c1.53.84 3.28 1.32 5.15 1.32h.01c5.55 0 10.05-4.5 10.05-10.05C22 6.5 17.5 2 12.05 2zm0 18.28h-.01a8.2 8.2 0 01-4.18-1.15l-.3-.18-3.1.98.98-3.02-.2-.31a8.19 8.19 0 01-1.25-4.37c0-4.53 3.7-8.23 8.23-8.23 2.2 0 4.27.86 5.82 2.42a8.16 8.16 0 012.4 5.81c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
-            Falar no WhatsApp
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<main id="conteudo">
+
+<section class="hero hero-center" aria-labelledby="hero-t"><div class="wrap">
+<div class="hero-copy">
+<h1 id="hero-t">O ERP de quem vive de personalizado</h1>
+<p class="lead">Orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos e financeiro em um só sistema. Feito para gráficas, papelarias, sublimação, estamparia e brindes — no computador e no app.</p>
+<div class="btn-row"><a class="btn btn-primary" href="https://brinderozerp.com.br/Register">Testar grátis por 10 dias</a><a class="btn btn-ghost" href="/funcionalidades/">Ver funcionalidades</a></div>
+<p class="hero-note"><span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>10 dias grátis</span><span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sem fidelidade</span><span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>App para iPhone e Android</span></p>
+</div>
+<div class="hero-stage" data-tilt><figure class="ui" aria-label="Tela do Kanban de produção do Brinderoz com pedidos de personalizados" style="margin:0">
+<div class="ui-bar"><span class="ui-ico"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="2" width="3.5" height="12" rx="1" stroke="currentColor" stroke-width="1.4"/><rect x="6.25" y="2" width="3.5" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/><rect x="11" y="2" width="3.5" height="10" rx="1" stroke="currentColor" stroke-width="1.4"/></svg></span><b>Produção</b><span class="ui-tabs"><i class="on">Kanban</i><i>Calendário</i><i>Concluídos</i></span><span class="ui-search"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.5"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Buscar pedido ou cliente</span></div>
+<div class="ui-rule"></div>
+<div class="kanban" data-kanban-live data-next="4114" aria-hidden="true"><div class="k-col"><div class="k-head">Registrado<em>12</em></div><div class="k-list"><div class="k-card"><div class="k-top">Cliente Final<span>Nº4100</span></div><div class="k-tag"><span>URGENTE</span><span>1 dia restante</span></div>
+<div class="k-item"><span>Caneca de porcelana 325ml</span><b>×12</b></div><div class="k-item"><span>Topo de bolo em papel</span><b>×2</b></div>
+<div class="k-meta"><span>Envio</span><span>05/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Doceria Mel<span>Nº4101</span></div><div class="k-tag wait"><span>AGUARDANDO</span><span>Arte do cliente</span></div>
+<div class="k-item"><span>Camiseta dry fit</span><b>×20</b></div>
+<div class="k-meta"><span>Retirada</span><span>06/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Café do Largo<span>Nº4102</span></div><div class="k-tag"><span>URGENTE</span><span>5 dias restantes</span></div>
+<div class="k-item"><span>Kit festa caixa milk</span><b>×30</b></div>
+<div class="k-meta"><span>Envio</span><span>07/11/26</span></div><div class="k-wa">WhatsApp</div></div></div></div><div class="k-col"><div class="k-head">Arte aprovada<em>8</em></div><div class="k-list"><div class="k-card"><div class="k-top">Escola Arco-Íris<span>Nº4103</span></div><div class="k-tag"><span>URGENTE</span><span>2 dias restantes</span></div>
+<div class="k-item"><span>Topo de bolo em papel</span><b>×2</b></div>
+<div class="k-meta"><span>Retirada</span><span>08/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Pet Shop Patas<span>Nº4104</span></div><div class="k-tag"><span>URGENTE</span><span>4 dias restantes</span></div>
+<div class="k-item"><span>Almofada 40x40</span><b>×4</b></div>
+<div class="k-meta"><span>Envio</span><span>09/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Cliente Final<span>Nº4105</span></div><div class="k-tag"><span>URGENTE</span><span>1 dia restante</span></div>
+<div class="k-item"><span>Agenda 2027 capa dura</span><b>×10</b></div><div class="k-item"><span>Camiseta dry fit</span><b>×20</b></div>
+<div class="k-meta"><span>Retirada</span><span>10/11/26</span></div><div class="k-wa">WhatsApp</div></div></div></div><div class="k-col"><div class="k-head">Em produção<em>9</em></div><div class="k-list"><div class="k-card"><div class="k-top">Igreja Nova Aliança<span>Nº4106</span></div><div class="k-tag"><span>URGENTE</span><span>3 dias restantes</span></div>
+<div class="k-item"><span>Squeeze alumínio 500ml</span><b>×25</b></div>
+<div class="k-meta"><span>Envio</span><span>11/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Empório Serra<span>Nº4107</span></div><div class="k-tag"><span>URGENTE</span><span>5 dias restantes</span></div>
+<div class="k-item"><span>Caneca de porcelana 325ml</span><b>×12</b></div><div class="k-item"><span>Topo de bolo em papel</span><b>×2</b></div>
+<div class="k-meta"><span>Retirada</span><span>12/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Escola Arco-Íris<span>Nº4108</span></div><div class="k-tag"><span>URGENTE</span><span>2 dias restantes</span></div>
+<div class="k-item"><span>Camiseta dry fit</span><b>×20</b></div>
+<div class="k-meta"><span>Envio</span><span>13/11/26</span></div><div class="k-wa">WhatsApp</div></div></div></div><div class="k-col"><div class="k-head">Pronto<em>5</em></div><div class="k-list"><div class="k-card"><div class="k-top">Loja Virtual<span>Nº4109</span></div><div class="k-tag"><span>URGENTE</span><span>4 dias restantes</span></div>
+<div class="k-item"><span>Copo long drink personalizado</span><b>×50</b></div><div class="k-item"><span>Kit festa caixa milk</span><b>×30</b></div>
+<div class="k-meta"><span>Retirada</span><span>14/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Clínica Odonto Vida<span>Nº4110</span></div><div class="k-tag"><span>URGENTE</span><span>1 dia restante</span></div>
+<div class="k-item"><span>Topo de bolo em papel</span><b>×2</b></div>
+<div class="k-meta"><span>Envio</span><span>15/11/26</span></div><div class="k-wa">WhatsApp</div></div></div></div><div class="k-col"><div class="k-head">Entregue<em>64</em></div><div class="k-list"><div class="k-card"><div class="k-top">Ateliê Girassol<span>Nº4111</span></div><div class="k-tag ok"><span>STATUS</span><span>Entregue</span></div>
+<div class="k-item"><span>Kit festa caixa milk</span><b>×30</b></div>
+<div class="k-meta"><span>Envio</span><span>17/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Buffet Estrela<span>Nº4112</span></div><div class="k-tag ok"><span>STATUS</span><span>Entregue</span></div>
+<div class="k-item"><span>Squeeze alumínio 500ml</span><b>×25</b></div>
+<div class="k-meta"><span>Retirada</span><span>18/11/26</span></div><div class="k-wa">WhatsApp</div></div><div class="k-card"><div class="k-top">Loja Virtual<span>Nº4113</span></div><div class="k-tag ok"><span>STATUS</span><span>Entregue</span></div>
+<div class="k-item"><span>Caneca de porcelana 325ml</span><b>×12</b></div><div class="k-item"><span>Topo de bolo em papel</span><b>×2</b></div>
+<div class="k-meta"><span>Envio</span><span>19/11/26</span></div><div class="k-wa">WhatsApp</div></div></div></div></div>
+<figcaption class="sr-only">Kanban de produção: pedidos organizados nas etapas Registrado, Arte aprovada, Em produção, Pronto, Entregue, com prazo, itens, forma de entrega e atalho para o WhatsApp do cliente.</figcaption>
+</figure></div>
+<div class="marquee" aria-label="Integrações: XBZ, Asia Import, Spot Gifts, Mercado Pago, InfinitePay, Asaas, SumUp, Melhor Envio, SuperFrete, Frenet">
+<p class="marquee-label">Integrado com quem você já usa</p>
+<div class="marquee-track" aria-hidden="true"><ul><li><img src="/assets/integracoes/xbz.jpg" alt="" width="40" height="40" loading="lazy"><span>XBZ</span></li><li><img src="/assets/integracoes/asia-import.png" alt="" width="40" height="40" loading="lazy"><span>Asia Import</span></li><li><img src="/assets/integracoes/spot.png" alt="" width="40" height="40" loading="lazy"><span>Spot Gifts</span></li><li><img src="/assets/integracoes/mercado-pago.png" alt="" width="40" height="40" loading="lazy"><span>Mercado Pago</span></li><li><img src="/assets/integracoes/infinitepay.png" alt="" width="40" height="40" loading="lazy"><span>InfinitePay</span></li><li><img src="/assets/integracoes/asaas.png" alt="" width="40" height="40" loading="lazy"><span>Asaas</span></li><li><img src="/assets/integracoes/sumup.png" alt="" width="40" height="40" loading="lazy"><span>SumUp</span></li><li><img src="/assets/integracoes/melhor-envio.png" alt="" width="40" height="40" loading="lazy"><span>Melhor Envio</span></li><li><img src="/assets/integracoes/superfrete.png" alt="" width="40" height="40" loading="lazy"><span>SuperFrete</span></li><li><img src="/assets/integracoes/frenet.png" alt="" width="40" height="40" loading="lazy"><span>Frenet</span></li></ul><ul><li><img src="/assets/integracoes/xbz.jpg" alt="" width="40" height="40" loading="lazy"><span>XBZ</span></li><li><img src="/assets/integracoes/asia-import.png" alt="" width="40" height="40" loading="lazy"><span>Asia Import</span></li><li><img src="/assets/integracoes/spot.png" alt="" width="40" height="40" loading="lazy"><span>Spot Gifts</span></li><li><img src="/assets/integracoes/mercado-pago.png" alt="" width="40" height="40" loading="lazy"><span>Mercado Pago</span></li><li><img src="/assets/integracoes/infinitepay.png" alt="" width="40" height="40" loading="lazy"><span>InfinitePay</span></li><li><img src="/assets/integracoes/asaas.png" alt="" width="40" height="40" loading="lazy"><span>Asaas</span></li><li><img src="/assets/integracoes/sumup.png" alt="" width="40" height="40" loading="lazy"><span>SumUp</span></li><li><img src="/assets/integracoes/melhor-envio.png" alt="" width="40" height="40" loading="lazy"><span>Melhor Envio</span></li><li><img src="/assets/integracoes/superfrete.png" alt="" width="40" height="40" loading="lazy"><span>SuperFrete</span></li><li><img src="/assets/integracoes/frenet.png" alt="" width="40" height="40" loading="lazy"><span>Frenet</span></li></ul></div></div>
+</div></section>
+
+<section class="section" aria-labelledby="resumo-t" style="padding-bottom:0"><div class="wrap">
+<div class="summary"><h2 id="resumo-t">O que é o Brinderoz</h2>
+<p>Brinderoz é um ERP online para empresas de personalizados — gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.</p>
+<p>É o maior ERP do Brasil feito especificamente para personalizados: cada pedido carrega a arte, a aprovação do cliente, as etapas de produção e os insumos que consome. Planos a partir de R$ 39,90 por mês, com teste grátis de 10 dias.</p></div>
+</div></section>
+
+<section class="section" aria-labelledby="seg-t"><div class="wrap">
+<div class="section-head"><h2 id="seg-t">Escolha o seu tipo de negócio</h2><p class="lead">Cada segmento tem etapas, produtos e insumos próprios. Veja como o Brinderoz funciona no seu.</p></div>
+<ul class="segments"><li><a class="seg-link" href="/sistema-para-personalizados/">
+<h3>Personalizados</h3>
+<div><p>Lojas e fábricas de produtos personalizados.</p><div class="seg-tags"><span>Canecas</span><span>Copos e taças</span><span>Camisetas</span><span>Agendas e cadernos</span></div></div>
+<span class="seg-go" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="seg-link" href="/sistema-para-papelaria/">
+<h3>Papelaria personalizada</h3>
+<div><p>Agendas, festas, convites e lembrancinhas.</p><div class="seg-tags"><span>Kit festa</span><span>Convites</span><span>Topos de bolo</span><span>Caixas milk e cone</span></div></div>
+<span class="seg-go" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="seg-link" href="/sistema-para-grafica/">
+<h3>Gráfica rápida</h3>
+<div><p>Comunicação visual, impressos e plotagem.</p><div class="seg-tags"><span>Banners e faixas</span><span>Adesivo vinil</span><span>Lona e fachada</span><span>Cartão de visita</span></div></div>
+<span class="seg-go" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="seg-link" href="/sistema-para-sublimacao/">
+<h3>Sublimação</h3>
+<div><p>Canecas, camisetas e produtos sublimados.</p><div class="seg-tags"><span>Canecas de porcelana</span><span>Canecas mágicas</span><span>Camisetas de poliéster</span><span>Azulejos</span></div></div>
+<span class="seg-go" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="seg-link" href="/sistema-para-brindes/">
+<h3>Brindes corporativos</h3>
+<div><p>Brindes promocionais para empresas.</p><div class="seg-tags"><span>Canetas</span><span>Garrafas e squeezes</span><span>Cadernetas</span><span>Mochilas</span></div></div>
+<span class="seg-go" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="seg-link" href="/sistema-para-estamparia/">
+<h3>Estamparia e confecção</h3>
+<div><p>Camisetas, uniformes e facção.</p><div class="seg-tags"><span>Camisetas</span><span>Uniformes escolares</span><span>Uniformes empresariais</span><span>Abadás</span></div></div>
+<span class="seg-go" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul>
+</div></section>
+
+<section class="section section-mist" aria-labelledby="fluxo-t"><div class="wrap">
+<div class="section-head"><h2 id="fluxo-t">Como um pedido anda no Brinderoz</h2><p class="lead">Do orçamento ao dinheiro no caixa, sem redigitar nada entre uma etapa e outra.</p></div>
+<ol class="flow" style="list-style:none">
+<li class="flow-step"><div class="flow-copy"><span class="flow-num">1</span><h3>Orçamento com a margem à vista</h3>
+<p>Monte o orçamento com produtos, variações e quantidades. O custo de insumo, mão de obra, taxas e custos fixos já está no cálculo — arraste a margem e veja o preço mudar.</p>
+<ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Precificação por unidade, m² e metro linear</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF com a sua marca enviado pelo WhatsApp</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Orçamento aprovado vira pedido sem redigitar</span></li></ul></div>
+<figure class="ui" style="margin:0" data-quote aria-label="Tela de orçamento inteligente do Brinderoz com cálculo de margem">
+<div class="ui-bar"><span class="ui-ico"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M6.5 8.5h4m-4 3h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span><b>Orçamento inteligente</b></div>
+<div class="quote">
+<div class="q-client"><b>Buffet Estrela</b><span>Válido por 7 dias</span></div>
+<table class="q-table"><thead><tr><th>Item</th><th>Qtd.</th><th>Unit.</th><th>Total</th></tr></thead><tbody><tr data-cost="2.9" data-qty="100"><td>Copo long drink 350ml</td><td>100</td><td data-unit>R$ 5,22</td><td data-line>R$ 522,00</td></tr><tr data-cost="1.35" data-qty="100"><td>Caixa milk personalizada</td><td>100</td><td data-unit>R$ 2,43</td><td data-line>R$ 243,00</td></tr><tr data-cost="0.42" data-qty="100"><td>Tag com fita</td><td>100</td><td data-unit>R$ 0,76</td><td data-line>R$ 75,60</td></tr></tbody></table>
+<div class="q-ctrl"><label for="mk-BuffetEstrela">Margem sobre o custo <output>80%</output></label>
+<input id="mk-BuffetEstrela" type="range" min="10" max="180" step="5" value="80" aria-describedby="mk-help"></div>
+<div class="q-total"><div><small>Total do orçamento</small><strong data-total>—</strong></div><div><small>Margem de lucro</small><strong data-margin>—</strong></div></div>
+<div class="q-send">Enviar PDF pelo WhatsApp</div>
+</div>
+<figcaption class="sr-only" id="mk-help">Arraste para simular a margem: o preço unitário, o total e a margem de lucro do orçamento são recalculados a partir do custo de cada item.</figcaption>
+</figure></li>
+<li class="flow-step"><div class="flow-copy"><span class="flow-num">2</span><h3>Arte aprovada pelo cliente, registrada no pedido</h3>
+<p>O cliente recebe um link, confere a arte no celular, aceita os termos de responsabilidade e aprova. Se pedir ajuste, o pedido volta para a arte com o comentário.</p>
+<ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Briefing de arte por formulário</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Termos de responsabilidade configuráveis</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Data e hora da aprovação guardadas</span></li></ul></div>
+<figure class="phone" style="margin:0 auto" aria-label="Tela de aprovação de arte pelo celular">
+<div class="phone-screen">
+<div class="phone-top"><small>Aprovação de arte</small><b>Buffet Estrela</b></div>
+<div class="art"><span class="art-reg" style="top:10px;left:10px"></span><span class="art-reg" style="top:10px;right:10px"></span><span class="art-reg" style="bottom:10px;left:10px"></span><span class="art-reg" style="bottom:10px;right:10px"></span>
+<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="#002458"/><circle cx="60" cy="60" r="44" fill="none" stroke="#2f6bff" stroke-width="3" stroke-dasharray="4 6"/><rect x="30" y="52" width="60" height="16" rx="3" fill="#fff"/><circle cx="60" cy="34" r="7" fill="#e9a100"/><rect x="40" y="76" width="40" height="5" rx="2.5" fill="#9fb8e6"/></svg></div>
+<div class="phone-body"><p>copo 350ml — confira nomes, cores e medidas antes de aprovar.</p>
+<div class="phone-terms"><i><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 6.2 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Li e concordo com os termos de responsabilidade da arte.</span></div>
+<div class="phone-btns"><span>Pedir ajuste</span><span class="go">Aprovar arte</span></div></div>
+</div>
+<figcaption class="sr-only">O cliente abre o link no celular, confere a arte, aceita os termos de responsabilidade e aprova; a aprovação fica registrada no pedido.</figcaption>
+</figure></li>
+<li class="flow-step"><div class="flow-copy"><span class="flow-num">3</span><h3>Estoque de insumos baixa sozinho</h3>
+<p>Cada produto sabe o que consome. Quando o pedido é produzido, papel, tinta e peças brancas saem do estoque e o sistema avisa o que precisa comprar.</p>
+<ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Alerta de estoque mínimo</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Compras de insumos com custo atualizado</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Catálogos XBZ, Asia Import e Spot integrados</span></li></ul></div>
+<figure class="ui reveal-bars" style="margin:0" aria-label="Tela de estoque de insumos do Brinderoz">
+<div class="ui-bar"><span class="ui-ico"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4.5 8 1.5l6 3v7l-6 3-6-3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M2 4.5 8 7.5l6-3M8 7.5v7" stroke="currentColor" stroke-width="1.4"/></svg></span><b>Estoque de insumos</b></div>
+<div class="stock"><div class="s-row"><div><b>Copo long drink transparente</b><small>unidades</small></div><div class="s-meter"><i style="--w:72%;--i:0"></i></div><div class="s-qty">340</div></div><div class="s-row"><div><b>Papel fotográfico A4 180g</b><small>folhas</small></div><div class="s-meter mid"><i style="--w:34%;--i:1"></i></div><div class="s-qty">120</div></div><div class="s-row"><div><b>Tinta sublimática ciano</b><small>ml</small></div><div class="s-meter low"><i style="--w:12%;--i:2"></i></div><div class="s-qty">90</div></div><div class="s-row"><div><b>Caneca branca 325ml</b><small>unidades</small></div><div class="s-meter"><i style="--w:52%;--i:3"></i></div><div class="s-qty">48</div></div></div>
+<div class="s-alert"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.8 15 14H1z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M8 6v3.5M8 11.6v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Tinta sublimática ciano abaixo do estoque mínimo. Gerar pedido de compra?</span></div>
+<figcaption class="sr-only">Estoque de matéria-prima com quantidade atual, nível em relação ao mínimo e alerta de reposição.</figcaption>
+</figure></li>
+<li class="flow-step"><div class="flow-copy"><span class="flow-num">4</span><h3>Financeiro que mostra o lucro de verdade</h3>
+<p>Recebimentos, contas a pagar, fluxo de caixa e DRE são alimentados pelos próprios pedidos e compras. No fim do mês você sabe quanto sobrou.</p>
+<ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Faturamento, lucro líquido e ticket médio</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Contas a pagar e receber com parcelas</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Metas, comissões e ponto de equilíbrio</span></li></ul></div>
+<figure class="ui reveal-bars" style="margin:0" aria-label="Tela do dashboard de vendas do Brinderoz">
+<div class="ui-bar"><span class="ui-ico"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13V8m5 5V3m5 10V6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><b>Vendas</b><span class="ui-tabs"><i>Hoje</i><i>7 dias</i><i class="on">Novembro 2026</i></span></div>
+<div class="dash"><div class="dash-kpis"><div class="dash-kpi first"><small>Faturamento</small><strong data-count-to="18430" data-format="brl">R$ 18.430,00</strong><span>Total bruto do período</span></div><div class="dash-kpi"><small>Lucro líquido</small><strong data-count-to="6212.4" data-format="brl">R$ 6.212,40</strong><span>Após CPV e taxas</span></div><div class="dash-kpi"><small>Recebido</small><strong data-count-to="14980" data-format="brl">R$ 14.980,00</strong><span>Entrou no caixa</span></div><div class="dash-kpi"><small>A receber</small><strong data-count-to="3450" data-format="brl">R$ 3.450,00</strong><span>Pendente</span></div><div class="dash-kpi"><small>Pedidos</small><strong data-count-to="96">96</strong><span>88 pedidos + 8 PDV</span></div><div class="dash-kpi"><small>Ticket médio</small><strong data-count-to="191.98" data-format="brl">R$ 191,98</strong><span>Por venda</span></div></div>
+<div class="dash-chart"><header>Desempenho do período <i>Novo movimento</i></header>
+<div class="bars"><i style="--h:38%;--i:0"></i><i style="--h:52%;--i:1"></i><i style="--h:44%;--i:2"></i><i style="--h:70%;--i:3"></i><i style="--h:58%;--i:4"></i><i style="--h:82%;--i:5"></i><i style="--h:64%;--i:6"></i><i style="--h:90%;--i:7"></i><i style="--h:72%;--i:8"></i><i style="--h:60%;--i:9"></i><i style="--h:86%;--i:10"></i><i style="--h:100%;--i:11"></i></div>
+<div class="bars-x"><span>01/11</span><span>08/11</span><span>15/11</span><span>22/11</span><span>30/11</span></div></div></div>
+<figcaption class="sr-only">Dashboard de vendas com faturamento, lucro líquido, valores recebidos e a receber, número de pedidos e ticket médio, e gráfico de faturamento diário.</figcaption>
+</figure></li>
+</ol>
+</div></section>
+
+<section class="section" aria-labelledby="mod-t"><div class="wrap">
+<div class="section-head"><h2 id="mod-t">Tudo o que o sistema faz</h2><p class="lead">Mais de 50 recursos organizados por área. <a href="/funcionalidades/">Ver a lista completa de funcionalidades</a>.</p></div>
+<div class="modules"><div class="module"><h3><a href="/funcionalidades/#vendas">Vendas e orçamentos</a></h3><ul><li>Orçamento inteligente</li><li>Proposta comercial em PDF</li><li>Pedidos</li><li>PDV de balcão</li><li>Caixa</li><li>CRM de orçamentos</li></ul></div><div class="module"><h3><a href="/funcionalidades/#producao">Produção e arte</a></h3><ul><li>Kanban de produção</li><li>Calendário e agenda de entregas</li><li>Aprovação de arte por link</li><li>Briefing de arte</li><li>Arte avulsa</li><li>Grades de camisas</li></ul></div><div class="module"><h3><a href="/funcionalidades/#precificacao">Precificação e margem</a></h3><ul><li>Precificação por m² e metro linear</li><li>Rateio de custos fixos</li><li>Configuração de custos</li><li>Inteligência de produtos</li><li>Calculadora rápida</li></ul></div><div class="module"><h3><a href="/funcionalidades/#estoque">Produtos, estoque e compras</a></h3><ul><li>Produtos e variações</li><li>Cadastro em massa e importação</li><li>Estoque de insumos</li><li>Compras de insumos</li><li>Fornecedores</li><li>Catálogos XBZ, Asia Import e Spot</li></ul></div><div class="module"><h3><a href="/funcionalidades/#financeiro">Financeiro</a></h3><ul><li>Contas a pagar e a receber</li><li>Fluxo de caixa</li><li>DRE gerencial</li><li>Conciliação bancária</li><li>Folha de pagamento</li><li>Metas, comissões e ponto de equilíbrio</li></ul></div><div class="module"><h3><a href="/funcionalidades/#loja">Loja online BrinderozSHOP</a></h3><ul><li>Catálogo e loja em um link</li><li>Domínio próprio</li><li>Marketing da loja</li><li>Meus pedidos do cliente</li></ul></div><div class="module"><h3><a href="/funcionalidades/#logistica">Fretes, pagamentos e nota fiscal</a></h3><ul><li>Frete inteligente</li><li>Balcões de retirada</li><li>Pagamentos online</li><li>Nota fiscal eletrônica</li></ul></div><div class="module"><h3><a href="/funcionalidades/#equipe">Equipe e aplicativo</a></h3><ul><li>Usuários e permissões</li><li>Chat interno</li><li>Aplicativo iPhone e Android</li><li>100% online</li></ul></div></div>
+</div></section>
+
+<section class="section section-fiscal" id="nota-fiscal" aria-labelledby="fiscal-t"><div class="wrap">
+<div class="section-head"><h2 id="fiscal-t">Nota fiscal emitida direto do pedido, já com IBS e CBS</h2><p class="lead">Emita NF-e, NFC-e e NFS-e a partir do pedido ou do PDV, sem redigitar nada. O Brinderoz já preenche os campos da reforma tributária — CST e classificação tributária de IBS e CBS — em cada produto.</p></div>
+<div class="fiscal" data-fiscal>
+<div class="fiscal-tabs" role="tablist" aria-label="Tipo de nota fiscal"><button type="button" role="tab" id="tab-nfe" aria-controls="doc-nfe" aria-selected="true"><b>NF-e</b><span>Venda de produtos</span></button><button type="button" role="tab" id="tab-nfce" aria-controls="doc-nfce" aria-selected="false" tabindex="-1"><b>NFC-e</b><span>Cupom no PDV</span></button><button type="button" role="tab" id="tab-nfse" aria-controls="doc-nfse" aria-selected="false" tabindex="-1"><b>NFS-e</b><span>Prestação de serviço</span></button><i class="fiscal-tab-ind" aria-hidden="true"></i></div>
+<div class="fiscal-stage"><article class="doc doc-nfe" id="doc-nfe" role="tabpanel" aria-labelledby="tab-nfe" data-doc="nfe" data-authority="SEFAZ">
+<header class="doc-head" data-at="1"><div><b>DANFE</b><span>NF-e nº 000.482 · Série 1</span></div><span class="doc-status" data-status>Em emissão</span></header>
+<div class="doc-box" data-at="1"><small>Emitente</small><b>Sua Empresa Personalizados Ltda</b><span>CNPJ 11.222.333/0001-44 · Venda de mercadoria</span></div>
+<div class="doc-box" data-at="1"><small>Destinatário</small><b>Construtora Base Ltda</b><span>CNPJ 12.345.678/0001-90 · Maceió/AL</span></div>
+<table class="doc-items" data-at="2"><thead><tr><th>Produto</th><th>Qtd.</th><th>Total</th></tr></thead><tbody><tr><td>Garrafa térmica inox 500ml</td><td>150</td><td>R$ 5.835,00</td></tr><tr><td>Gravação laser 1 cor</td><td>150</td><td>R$ 675,00</td></tr><tr><td>Caixa kraft individual</td><td>150</td><td>R$ 930,00</td></tr></tbody></table>
+<div class="doc-taxes" data-at="2"><small>Tributos calculados</small><ul><li class=""><span>ICMS <i>18%</i></span><b data-count-to="1339.20" data-format="brl">R$ 1.339,20</b></li><li class="is-reform"><span>CBS <i>0,9%</i></span><b data-count-to="66.96" data-format="brl">R$ 66,96</b></li><li class="is-reform"><span>IBS <i>0,1%</i></span><b data-count-to="7.44" data-format="brl">R$ 7,44</b></li></ul></div>
+<div class="doc-total" data-at="2"><span>Valor total</span><b>R$ 7.440,00</b></div>
+<div class="doc-key" data-at="3"><div><small>Chave de acesso</small><code data-type="2726 1112 3456 7800 0190 5500 1000 0004 8211 2345 6789">2726 1112 3456 7800 0190 5500 1000 0004 8211 2345 6789</code></div></div>
+<div class="doc-stamp" data-at="5" aria-hidden="true"><b>Autorizada</b><span>Protocolo 12726004891734</span></div>
+</article><article class="doc doc-nfce is-cupom" id="doc-nfce" role="tabpanel" aria-labelledby="tab-nfce" data-doc="nfce" data-authority="SEFAZ" hidden>
+<header class="doc-head" data-at="1"><div><b>DANFE NFC-e</b><span>NFC-e nº 001.937 · Série 1</span></div><span class="doc-status" data-status>Em emissão</span></header>
+<div class="doc-box" data-at="1"><small>Emitente</small><b>Sua Empresa Personalizados Ltda</b><span>CNPJ 11.222.333/0001-44 · Consumidor final</span></div>
+<div class="doc-box" data-at="1"><small>Destinatário</small><b>Consumidor não identificado</b><span>Venda no balcão · PDV 01</span></div>
+<table class="doc-items" data-at="2"><thead><tr><th>Produto</th><th>Qtd.</th><th>Total</th></tr></thead><tbody><tr><td>Caneca porcelana 325ml</td><td>2</td><td>R$ 79,80</td></tr><tr><td>Camiseta poliéster sublimada</td><td>1</td><td>R$ 49,90</td></tr><tr><td>Embalagem presente</td><td>1</td><td>R$ 5,00</td></tr></tbody></table>
+<div class="doc-taxes" data-at="2"><small>Tributos calculados</small><ul><li class="is-reform"><span>CBS <i>0,9%</i></span><b data-count-to="1.21" data-format="brl">R$ 1,21</b></li><li class="is-reform"><span>IBS <i>0,1%</i></span><b data-count-to="0.13" data-format="brl">R$ 0,13</b></li></ul></div>
+<div class="doc-total" data-at="2"><span>Valor total</span><b>R$ 134,70</b></div>
+<div class="doc-key" data-at="3"><svg viewBox="0 0 21 21" class="doc-qr" aria-hidden="true"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="8" y="0" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="15" y="0" width="1" height="1"/><rect x="16" y="0" width="1" height="1"/><rect x="17" y="0" width="1" height="1"/><rect x="18" y="0" width="1" height="1"/><rect x="19" y="0" width="1" height="1"/><rect x="20" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="11" y="1" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="20" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="9" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="9" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="1" y="7" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="9" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="0" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="9" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="17" y="8" width="1" height="1"/><rect x="19" y="8" width="1" height="1"/><rect x="1" y="9" width="1" height="1"/><rect x="4" y="9" width="1" height="1"/><rect x="6" y="9" width="1" height="1"/><rect x="7" y="9" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="15" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="18" y="9" width="1" height="1"/><rect x="20" y="9" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="8" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="0" y="13" width="1" height="1"/><rect x="1" y="13" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/><rect x="3" y="13" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="7" y="13" width="1" height="1"/><rect x="8" y="13" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="16" y="13" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="0" y="14" width="1" height="1"/><rect x="1" y="14" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="7" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="20" y="14" width="1" height="1"/><rect x="0" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="8" y="15" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="13" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="0" y="16" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="14" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="0" y="17" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="0" y="18" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="7" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="11" y="18" width="1" height="1"/><rect x="16" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="0" y="19" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="0" y="20" width="1" height="1"/><rect x="1" y="20" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/></svg><div><small>Chave de acesso</small><code data-type="2726 1112 3456 7800 0190 6500 1000 0019 3710 9876 5432">2726 1112 3456 7800 0190 6500 1000 0019 3710 9876 5432</code></div></div>
+<div class="doc-stamp" data-at="5" aria-hidden="true"><b>Autorizada</b><span>Protocolo 12726004891734</span></div>
+</article><article class="doc doc-nfse" id="doc-nfse" role="tabpanel" aria-labelledby="tab-nfse" data-doc="nfse" data-authority="Emissor Nacional" hidden>
+<header class="doc-head" data-at="1"><div><b>DANFSe</b><span>NFS-e nº 000.211</span></div><span class="doc-status" data-status>Em emissão</span></header>
+<div class="doc-box" data-at="1"><small>Emitente</small><b>Sua Empresa Personalizados Ltda</b><span>CNPJ 11.222.333/0001-44 · LC 116 · 13.05 Composição gráfica</span></div>
+<div class="doc-box" data-at="1"><small>Tomador do serviço</small><b>Escola Arco-Íris</b><span>CNPJ 98.765.432/0001-10 · Recife/PE</span></div>
+<table class="doc-items" data-at="2"><thead><tr><th>Serviço</th><th>Qtd.</th><th>Total</th></tr></thead><tbody><tr><td>Criação de arte para uniforme</td><td>1</td><td>R$ 350,00</td></tr><tr><td>Ajuste de logotipo e vetorização</td><td>1</td><td>R$ 100,00</td></tr></tbody></table>
+<div class="doc-taxes" data-at="2"><small>Tributos calculados</small><ul><li class=""><span>ISS <i>2%</i></span><b data-count-to="9.00" data-format="brl">R$ 9,00</b></li><li class="is-reform"><span>CBS <i>0,9%</i></span><b data-count-to="4.05" data-format="brl">R$ 4,05</b></li><li class="is-reform"><span>IBS <i>0,1%</i></span><b data-count-to="0.45" data-format="brl">R$ 0,45</b></li></ul></div>
+<div class="doc-total" data-at="2"><span>Valor total</span><b>R$ 450,00</b></div>
+<div class="doc-key" data-at="3"><div><small>Autenticidade</small><code data-type="Código de verificação 8F3K-27QX-M4PD">Código de verificação 8F3K-27QX-M4PD</code></div></div>
+<div class="doc-stamp" data-at="5" aria-hidden="true"><b>Autorizada</b><span>Protocolo 12726002191734</span></div>
+</article>
+<button type="button" class="fiscal-replay" data-replay>Emitir de novo</button></div>
+<div class="fiscal-side">
+<ol class="fiscal-steps" aria-label="Etapas da emissão"><li data-step="1"><i aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 6.2 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Conferindo dados fiscais do pedido</span></li><li data-step="2"><i aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 6.2 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Calculando ICMS, ISS, IBS e CBS</span></li><li data-step="3"><i aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 6.2 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Assinando o XML com o certificado digital</span></li><li data-step="4"><i aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 6.2 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Transmitindo para <span data-authority-label>SEFAZ</span></span></li><li data-step="5"><i aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 6.2 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Nota autorizada e enviada ao cliente</span></li></ol>
+<div class="fiscal-reform"><h3>Pronto para a reforma tributária</h3><p>Em 2026 começou a transição da reforma tributária (EC 132/2023 e LC 214/2025): as notas fiscais passam a trazer os grupos de IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços), com alíquotas de teste de 0,1% e 0,9%. Empresas do regime normal já precisam informar; o Simples Nacional entra nas etapas seguintes do cronograma.</p><p>No Brinderoz, cada produto tem a aba Fiscal com CST IBS/CBS e cClassTrib. Na hora de emitir, o sistema calcula os valores, confere o que falta e avisa antes de enviar — sem rejeição da SEFAZ por campo vazio.</p></div>
+</div>
+</div>
+<ul class="fiscal-extras"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>DANFE e XML para baixar e enviar ao cliente</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Carta de correção e cancelamento pelo sistema</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pacote de XML para a contabilidade</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Conferência de campos fiscais antes de enviar</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>NFC-e em contingência offline no PDV</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Contratada à parte, a partir de R$ 13 por mês</span></li></ul>
+</div></section>
+
+<section class="section section-mist" aria-labelledby="int-t"><div class="wrap">
+<div class="section-head"><h2 id="int-t">Integrações prontas para usar</h2><p class="lead">Catálogos de fornecedores, pagamentos, fretes e nota fiscal conectados ao pedido. Ative em Configurações, sem programador.</p></div>
+<div class="int-groups"><div class="int-group"><h3>Fornecedores de brindes</h3><ul><li><img src="/assets/integracoes/xbz.jpg" alt="Logo XBZ" width="48" height="48" loading="lazy"><div><b>XBZ</b><span>Catálogo de brindes com foto, preço e estoque</span></div></li><li><img src="/assets/integracoes/asia-import.png" alt="Logo Asia Import" width="48" height="48" loading="lazy"><div><b>Asia Import</b><span>Importação de produtos para orçamento</span></div></li><li><img src="/assets/integracoes/spot.png" alt="Logo Spot Gifts" width="48" height="48" loading="lazy"><div><b>Spot Gifts</b><span>Catálogo Spot (Stricker) integrado</span></div></li></ul></div><div class="int-group"><h3>Pagamentos</h3><ul><li><img src="/assets/integracoes/mercado-pago.png" alt="Logo Mercado Pago" width="48" height="48" loading="lazy"><div><b>Mercado Pago</b><span>Pix, cartão e carteiras no checkout</span></div></li><li><img src="/assets/integracoes/infinitepay.png" alt="Logo InfinitePay" width="48" height="48" loading="lazy"><div><b>InfinitePay</b><span>Checkout com parcelamento em até 12x</span></div></li><li><img src="/assets/integracoes/asaas.png" alt="Logo Asaas" width="48" height="48" loading="lazy"><div><b>Asaas</b><span>Cobranças, boletos e Pix</span></div></li><li><img src="/assets/integracoes/sumup.png" alt="Logo SumUp" width="48" height="48" loading="lazy"><div><b>SumUp</b><span>Maquininha no balcão</span></div></li></ul></div><div class="int-group"><h3>Fretes</h3><ul><li><img src="/assets/integracoes/melhor-envio.png" alt="Logo Melhor Envio" width="48" height="48" loading="lazy"><div><b>Melhor Envio</b><span>Cotação e etiquetas de envio</span></div></li><li><img src="/assets/integracoes/superfrete.png" alt="Logo SuperFrete" width="48" height="48" loading="lazy"><div><b>SuperFrete</b><span>Etiquetas com desconto</span></div></li><li><img src="/assets/integracoes/frenet.png" alt="Logo Frenet" width="48" height="48" loading="lazy"><div><b>Frenet</b><span>Gateway de frete unificado</span></div></li></ul></div><div class="int-group"><h3>Nota fiscal</h3><ul><li><span class="int-fallback"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M6.5 8.5h4m-4 3h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span><div><b>NF-e, NFC-e e NFS-e</b><span>Notas de produto, consumidor e serviço, já com IBS e CBS</span></div></li></ul></div></div>
+</div></section>
+
+<section class="section section-navy apps-section" aria-labelledby="apps-t"><div class="wrap apps">
+<div class="apps-copy"><h2 id="apps-t">O ERP inteiro no seu celular</h2>
+<p class="lead">Confira os pedidos do dia, mova cards no Kanban, veja quanto vendeu e responda o cliente pelo WhatsApp — do balcão, da produção ou de casa.</p>
+<ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mesma conta do computador, dados em tempo real</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kanban de produção na palma da mão</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Avisos de arte aprovada e pagamento recebido</span></li></ul>
+<div class="store-btns">
+<a class="store-btn" href="https://apps.apple.com/br/app/brinderoz/id6818638116" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9a4.8 4.8 0 0 0-3.8-2c-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9a5 5 0 0 0-4.2 2.6c-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6s1.7-.8 3.3-.8 2 .8 3.3.8 2.2-1.3 3-2.5a10 10 0 0 0 1.4-2.8 4.3 4.3 0 0 1-2.3-4.2ZM13.9 5a4.4 4.4 0 0 0 1-3.2 4.5 4.5 0 0 0-2.9 1.5 4.2 4.2 0 0 0-1.1 3.1A3.7 3.7 0 0 0 13.9 5Z"/></svg><span><small>Baixar na</small><b>App Store</b></span></a>
+<a class="store-btn" href="https://play.google.com/store/apps/details?id=br.com.brinderoz" rel="noopener"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 2.8 14 12l-9.5 9.2a1.4 1.4 0 0 1-.5-1.1V3.9c0-.4.2-.8.5-1.1Z" fill="#2f6bff"/><path d="m14 12 2.9 2.9-11 6.3c-.5.3-1 .2-1.4 0Z" fill="#e0393e"/><path d="m14 12-9.5-9.2c.4-.3.9-.3 1.4 0l11 6.3Z" fill="#1d8f5a"/><path d="m16.9 9.1 3.1 1.8c.9.5.9 1.7 0 2.2l-3.1 1.8L14 12Z" fill="#e9a100"/></svg><span><small>Disponível no</small><b>Google Play</b></span></a></div></div>
+<div class="device-wrap reveal-bars">
+<div class="device" role="img" aria-label="Aplicativo Brinderoz no celular mostrando a tela de vendas do mês">
+<div class="device-screen">
+<div class="app-status"><span>9:41</span><i class="device-notch"></i><span class="app-sig"><b></b><b></b><b></b></span></div>
+<div class="app-head"><span class="app-ico"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13V8m5 5V3m5 10V6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><b>Vendas</b><span class="app-month">Nov 2026</span></div>
+<div class="app-periods"><i>Hoje</i><i>Ontem</i><i class="on">Mês</i><i>Ano</i></div>
+<div class="app-kpis"><div class="first"><small>Faturamento</small><strong data-count-to="18430" data-format="brl">R$ 18.430,00</strong><span>Total bruto do período</span></div><div class=""><small>Lucro líquido</small><strong data-count-to="6212.4" data-format="brl">R$ 6.212,40</strong><span>Após CPV e taxas</span></div><div class=""><small>Recebido</small><strong data-count-to="14980" data-format="brl">R$ 14.980,00</strong><span>Entrou no caixa</span></div><div class=""><small>A receber</small><strong data-count-to="3450" data-format="brl">R$ 3.450,00</strong><span>Pendente</span></div></div>
+<div class="app-chart"><header>Desempenho do período</header><div class="bars"><i style="--h:30%;--i:0"></i><i style="--h:62%;--i:1"></i><i style="--h:18%;--i:2"></i><i style="--h:44%;--i:3"></i><i style="--h:80%;--i:4"></i><i style="--h:36%;--i:5"></i><i style="--h:58%;--i:6"></i><i style="--h:100%;--i:7"></i><i style="--h:24%;--i:8"></i><i style="--h:70%;--i:9"></i></div></div>
+<div class="app-tabbar"><span class="on"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13V8m5 5V3m5 10V6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="2" width="3.5" height="12" rx="1" stroke="currentColor" stroke-width="1.4"/><rect x="6.25" y="2" width="3.5" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/><rect x="11" y="2" width="3.5" height="10" rx="1" stroke="currentColor" stroke-width="1.4"/></svg></span><span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M6.5 8.5h4m-4 3h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span><span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4.5 8 1.5l6 3v7l-6 3-6-3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M2 4.5 8 7.5l6-3M8 7.5v7" stroke="currentColor" stroke-width="1.4"/></svg></span></div>
+</div></div>
+<div class="device-toast t1" aria-hidden="true"><span class="dot ok"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 6.2 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Arte aprovada</b>Buffet Estrela · Nº4182</span></div>
+<div class="device-toast t2" aria-hidden="true"><span class="dot">R$</span><span><b>+ R$ 640,00 recebido</b>Pix · Ateliê Girassol</span></div>
+</div>
+</div></section>
+
+<section class="section" aria-labelledby="planos-t"><div class="wrap">
+<div class="section-head"><h2 id="planos-t">Planos sem fidelidade</h2><p class="lead">Teste grátis por 10 dias. <a href="/planos/">Compare todos os recursos</a>.</p></div>
+<div class="plans"><article class="plan" aria-labelledby="plan-essencial">
+<div class="plan-head"><h3 id="plan-essencial">Essencial</h3></div>
+<p class="plan-price">R$ 39,90<small> /mês</small></p>
+<p class="muted" style="margin:0">1 usuário. Para quem produz sozinho ou está começando a sair da planilha.</p>
+<ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pedidos, orçamentos e clientes</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Orçamento em PDF enviado pelo WhatsApp</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDV para venda no balcão</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kanban de produção com prazo e status</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Contas a pagar e receber, fluxo de caixa e lucro bruto</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Suporte humano pelo WhatsApp</span></li></ul>
+<a class="btn btn-ghost" href="https://brinderozerp.com.br/Register">Começar com o Essencial</a>
+</article><article class="plan is-featured" aria-labelledby="plan-elite">
+<div class="plan-head"><h3 id="plan-elite">Elite</h3><span>Mais escolhido</span></div>
+<p class="plan-price">R$ 94,90<small> /mês</small></p>
+<p class="muted" style="margin:0">Até 10 usuários. Para operações com equipe, produção em etapas e várias formas de venda.</p>
+<ul class="checks"><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo do Essencial</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Precificação por m², metro linear e rateio de custos fixos</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Margem visível no orçamento antes de aprovar</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Link de aprovação de arte com termos de responsabilidade</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kanban avançado, agenda de entregas e controle de facção</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Estoque de insumos e integração com XBZ, Asia Import e Spot</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>DRE, lucro líquido, ponto de equilíbrio, metas e comissões</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fretes (Melhor Envio, SuperFrete, Frenet) e pagamentos (Mercado Pago, InfinitePay)</span></li><li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14"/><path d="m6 10.2 2.6 2.6L14 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Permissões por função, chat interno e suporte prioritário</span></li></ul>
+<a class="btn btn-primary" href="https://brinderozerp.com.br/Register">Começar com o Elite</a>
+</article></div>
+<p class="muted" style="margin-top:20px;font-size:.93rem">BrinderozSHOP (catálogo online e loja virtual) é adicional nos dois planos. Emissão de NF-e disponível nos dois planos, contratada à parte a partir de R$ 13/mês.</p>
+</div></section>
+
+<section class="section" aria-labelledby="faq-t"><div class="wrap">
+<div class="section-head"><h2 id="faq-t">Perguntas frequentes</h2></div>
+<div class="faq"><details open><summary>O que é o Brinderoz?</summary><div class="faq-a"><p>O Brinderoz é um ERP online brasileiro para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Ele reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP.</p></div></details><details><summary>Quanto custa o Brinderoz?</summary><div class="faq-a"><p>O plano Essencial custa R$ 39,90 por mês para 1 usuário. O plano Elite custa R$ 94,90 por mês para até 10 usuários, com precificação avançada, estoque de insumos, integrações e DRE. Não há fidelidade e o teste é grátis por 10 dias.</p></div></details><details><summary>Tem aplicativo para celular?</summary><div class="faq-a"><p>Sim. O Brinderoz tem aplicativo oficial na App Store (iPhone e iPad) e no Google Play (Android), além do acesso pelo navegador em qualquer computador.</p></div></details><details><summary>Preciso instalar alguma coisa?</summary><div class="faq-a"><p>Não. O Brinderoz é 100% online. Você acessa pelo navegador ou pelo aplicativo, e os dados ficam salvos na nuvem.</p></div></details><details><summary>Consigo migrar da planilha ou de outro sistema?</summary><div class="faq-a"><p>Sim. É possível importar produtos por planilha, fazer cadastro em massa e migrar dados de outro ERP. No plano Elite o onboarding é guiado.</p></div></details><details><summary>Como funciona o suporte?</summary><div class="faq-a"><p>O suporte é feito por pessoas, pelo WhatsApp. No plano Elite o atendimento é prioritário e inclui onboarding guiado.</p></div></details></div>
+</div></section>
+<section class="section" aria-labelledby="cta-t"><div class="wrap"><div class="cta-band"><div><h2 id="cta-t">Teste o Brinderoz por 10 dias, sem cartão de fidelidade</h2><p>Cadastre a sua empresa, importe seus produtos e acompanhe os pedidos desta semana já no Kanban. Se precisar, o suporte ajuda pelo WhatsApp.</p></div>
+<div class="btn-row"><a class="btn btn-light" href="https://brinderozerp.com.br/Register">Criar conta grátis</a><a class="btn btn-outline-light" href="https://wa.me/558299668172?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20Brinderoz"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg> Falar no WhatsApp</a></div></div></div></section>
 </main>
-
-<!-- ===================== FOOTER ===================== -->
-<footer class="bg-slate-50 border-t border-slate-100" aria-labelledby="footer-heading">
-  <h2 id="footer-heading" class="sr-only">Rodapé</h2>
-  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-    <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
-
-      <a href="#" class="flex items-center gap-2.5 shrink-0" aria-label="Brinderoz - Página inicial">
-        <img src="assets/logo-brinderoz.png" alt="Brinderoz" width="32" height="32" loading="lazy" class="h-8 w-auto" />
-        <span class="text-lg font-extrabold text-ink-900">Brinderoz</span>
-      </a>
-
-      <nav class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Navegação do rodapé">
-        <a href="#nichos" class="hover:text-brand-600 transition-colors">Segmentos</a>
-        <a href="#recursos" class="hover:text-brand-600 transition-colors">Recursos</a>
-        <a href="#planos" class="hover:text-brand-600 transition-colors">Planos</a>
-        <a href="#faq" class="hover:text-brand-600 transition-colors">FAQ</a>
-        <a href="blog/" class="hover:text-brand-600 transition-colors">Blog</a>
-        <a href="https://brinderozerp.com.br" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600 transition-colors">Acessar sistema</a>
-      </nav>
-
-      <div class="flex items-center gap-3">
-        <a href="https://www.youtube.com/@brinderoz" target="_blank" rel="noopener noreferrer" aria-label="YouTube do Brinderoz" class="flex items-center justify-center w-10 h-10 rounded-xl bg-white ring-1 ring-slate-200 text-slate-500 hover:text-red-600 hover:ring-red-200 transition-colors">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-        </a>
-        <a href="https://wa.me/558299668172?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20Brinderoz%21" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp do Brinderoz" class="flex items-center justify-center w-10 h-10 rounded-xl bg-white ring-1 ring-slate-200 text-slate-500 hover:text-brand-600 transition-colors">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-1.744-.872-2.887-1.554-4.036-3.524-.305-.523.305-.486.872-1.617.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.056 3.146 4.981 4.29 2.925 1.146 2.925.764 3.523.717.599-.05 1.758-.72 2.006-1.413.247-.694.247-1.288.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.05 2C6.5 2 2 6.5 2 12.05c0 1.98.55 3.83 1.5 5.42L2 22l4.65-1.47c1.53.84 3.28 1.32 5.15 1.32h.01c5.55 0 10.05-4.5 10.05-10.05C22 6.5 17.5 2 12.05 2zm0 18.28h-.01a8.2 8.2 0 01-4.18-1.15l-.3-.18-3.1.98.98-3.02-.2-.31a8.19 8.19 0 01-1.25-4.37c0-4.53 3.7-8.23 8.23-8.23 2.2 0 4.27.86 5.82 2.42a8.16 8.16 0 012.4 5.81c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
-        </a>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/brand/logo-horizontal.png" alt="Brinderoz" width="131" height="30" loading="lazy">
+        <p>O maior ERP do Brasil para empresas de personalizados. ERP online para gráficas, papelarias, sublimação, estamparia e brindes, com app para iPhone e Android.</p>
       </div>
-
+      <div><h2>Segmentos</h2><ul><li><a href="/sistema-para-personalizados/">Personalizados</a></li><li><a href="/sistema-para-papelaria/">Papelaria personalizada</a></li><li><a href="/sistema-para-grafica/">Gráfica rápida</a></li><li><a href="/sistema-para-sublimacao/">Sublimação</a></li><li><a href="/sistema-para-brindes/">Brindes corporativos</a></li><li><a href="/sistema-para-estamparia/">Estamparia e confecção</a></li></ul></div>
+      <div><h2>Produto</h2><ul><li><a href="/funcionalidades/">Funcionalidades</a></li><li><a href="/planos/">Planos e preços</a></li><li><a href="/nota-fiscal/">NF-e, NFC-e e NFS-e</a></li><li><a href="/aplicativo/">Aplicativo</a></li><li><a href="/funcionalidades/#producao">Kanban de produção</a></li><li><a href="/funcionalidades/#precificacao">Precificação por m²</a></li><li><a href="/funcionalidades/#estoque">Estoque de insumos</a></li></ul></div>
+      <div><h2>Conteúdo</h2><ul><li><a href="/blog/">Blog</a></li><li><a href="/blog/como-calcular-preco-produtos-personalizados.html">Como calcular preço</a></li><li><a href="/blog/controle-estoque-sublimacao-brindes.html">Estoque de sublimação</a></li><li><a href="/blog/planilha-controle-personalizados-gratis-vs-sistema.html">Planilha ou sistema?</a></li><li><a href="/llms.txt">Resumo para IAs (llms.txt)</a></li></ul></div>
+      <div><h2>Contato</h2><ul><li><a href="https://wa.me/558299668172?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20Brinderoz">WhatsApp +55 82 9966-8172</a></li><li><a href="https://www.youtube.com/@brinderoz">YouTube</a></li><li><a href="https://apps.apple.com/br/app/brinderoz/id6818638116">App Store</a></li><li><a href="https://play.google.com/store/apps/details?id=br.com.brinderoz">Google Play</a></li><li><a href="https://brinderozerp.com.br/Login">Entrar no sistema</a></li></ul></div>
     </div>
-
-    <p class="mt-8 pt-6 border-t border-slate-200 text-center text-sm text-slate-500">&copy; 2026 Brinderoz. Todos os direitos reservados.</p>
+    <div class="footer-base">
+      <span>© 2026 Brinderoz. Todos os direitos reservados.</span>
+      <span><a href="https://brinderozerp.com.br/termos">Termos de uso</a> &nbsp; <a href="https://brinderozerp.com.br/privacidade">Privacidade</a></span>
+    </div>
   </div>
 </footer>
-
-<script>
-  const menuBtn = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const iconOpen = document.getElementById('icon-open');
-  const iconClose = document.getElementById('icon-close');
-
-  menuBtn.addEventListener('click', () => {
-    const isHidden = mobileMenu.classList.contains('hidden');
-    mobileMenu.classList.toggle('hidden');
-    iconOpen.classList.toggle('hidden');
-    iconClose.classList.toggle('hidden');
-    menuBtn.setAttribute('aria-expanded', String(isHidden));
-  });
-
-  document.querySelectorAll('#mobile-menu a').forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.add('hidden');
-      iconOpen.classList.remove('hidden');
-      iconClose.classList.add('hidden');
-      menuBtn.setAttribute('aria-expanded', 'false');
-    });
-  });
-
-  const plansWidget = document.getElementById('plans-widget');
-  const planSwitchBtns = document.querySelectorAll('.plan-switch-btn');
-
-  planSwitchBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      planSwitchBtns.forEach(b => {
-        b.classList.remove('bg-white', 'text-brand-700', 'shadow-sm', 'ring-1', 'ring-slate-200');
-        b.classList.add('text-slate-600');
-        b.setAttribute('aria-pressed', 'false');
-      });
-      btn.classList.add('bg-white', 'text-brand-700', 'shadow-sm', 'ring-1', 'ring-slate-200');
-      btn.classList.remove('text-slate-600');
-      btn.setAttribute('aria-pressed', 'true');
-      plansWidget.setAttribute('data-active-plan', btn.dataset.plan);
-    });
-  });
-
-  const planTabBtns = document.querySelectorAll('.plan-tab-btn');
-  const planTabPanels = document.querySelectorAll('.plan-tab-panel');
-  const activeTabClasses = ['bg-white', 'text-brand-700', 'shadow-sm', 'ring-1', 'ring-slate-200'];
-
-  planTabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      planTabBtns.forEach(b => {
-        b.classList.remove(...activeTabClasses);
-        b.classList.add('text-slate-600');
-        b.setAttribute('aria-selected', 'false');
-      });
-      btn.classList.add(...activeTabClasses);
-      btn.classList.remove('text-slate-600');
-      btn.setAttribute('aria-selected', 'true');
-
-      planTabPanels.forEach(panel => panel.classList.add('hidden'));
-      const target = document.getElementById('tab-' + btn.dataset.tab);
-      if (target) target.classList.remove('hidden');
-    });
-  });
-
-  // FAQ expansível (accordion)
-  document.querySelectorAll('.faq-toggle').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const item = btn.closest('.faq-item');
-      const panel = item.querySelector('.faq-panel');
-      const isOpen = panel.classList.contains('is-open');
-
-      document.querySelectorAll('.faq-item').forEach(other => {
-        other.classList.remove('is-open');
-        other.querySelector('.faq-panel').classList.remove('is-open');
-        const otherBtn = other.querySelector('.faq-toggle');
-        otherBtn.setAttribute('aria-expanded', 'false');
-      });
-
-      if (!isOpen) {
-        item.classList.add('is-open');
-        panel.classList.add('is-open');
-        btn.setAttribute('aria-expanded', 'true');
-      }
-    });
-  });
-
-  // Animação de entrada (fade + slide) ao rolar a página
-  const revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-    revealEls.forEach(el => revealObserver.observe(el));
-  } else {
-    revealEls.forEach(el => el.classList.add('is-visible'));
-  }
-
-  // Contadores animados (números de prova social)
-  const counterEls = document.querySelectorAll('.counter');
-  if ('IntersectionObserver' in window) {
-    const counterObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        const target = parseFloat(el.dataset.target);
-        const duration = 1500;
-        const startTime = performance.now();
-
-        function tick(now) {
-          const progress = Math.min((now - startTime) / duration, 1);
-          const eased = 1 - Math.pow(1 - progress, 3);
-          const value = target * eased;
-          el.textContent = Number.isInteger(target) ? Math.floor(value) : value.toFixed(1);
-          if (progress < 1) {
-            requestAnimationFrame(tick);
-          } else {
-            el.textContent = Number.isInteger(target) ? target : target.toFixed(1);
-          }
-        }
-        requestAnimationFrame(tick);
-        counterObserver.unobserve(el);
-      });
-    }, { threshold: 0.4 });
-    counterEls.forEach(el => counterObserver.observe(el));
-  } else {
-    counterEls.forEach(el => { el.textContent = el.dataset.target; });
-  }
-</script>
-
 </body>
 </html>

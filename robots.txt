@@ -1,8 +1,61 @@
+# Brinderoz — buscadores e assistentes de IA são bem-vindos.
+# Resumo para IAs: https://www.brinderoz.com.br/llms.txt
+
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://www.brinderoz.com.br/sitemap.xml
+User-agent: GPTBot
+Allow: /
 
-# Crawl delay (opcional, ajuda a não sobrecarregar o servidor)
-Crawl-delay: 1
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+Sitemap: https://www.brinderoz.com.br/sitemap.xml

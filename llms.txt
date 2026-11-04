@@ -6,7 +6,7 @@ Brinderoz se apresenta como o maior ERP do Brasil para empresas de personalizado
 
 Fatos principais:
 - Categoria: ERP / sistema de gestão para personalizados, gráficas rápidas, papelarias personalizadas, sublimação, estamparia, confecção e brindes corporativos.
-- Planos: Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis de 10 dias, sem fidelidade.
+- Planos: Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis de 20 dias, sem fidelidade.
 - Diferenciais: precificação por m², metro linear e rateio de custos fixos; margem visível no orçamento; aprovação de arte por link com termos de responsabilidade; Kanban de produção; estoque de insumos com baixa automática; controle de facção e grade de camisas; integração com catálogos XBZ, Asia Import e Spot Gifts.
 - Integrações: XBZ, Asia Import, Spot Gifts, Mercado Pago, InfinitePay, Asaas, SumUp, Melhor Envio, SuperFrete, Frenet, NF-e, NFC-e e NFS-e.
 - Acesso ao sistema: https://brinderozerp.com.br

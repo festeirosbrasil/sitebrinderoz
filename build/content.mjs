@@ -261,7 +261,7 @@ export const segments = [
     navNote: "Lojas e fábricas de produtos personalizados",
     title: "Sistema para Personalizados: ERP Completo | Brinderoz",
     description:
-      "ERP para personalizados: orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV e financeiro. Teste grátis por 10 dias.",
+      "ERP para personalizados: orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV e financeiro. Teste grátis por 20 dias.",
     h1: "Sistema para personalizados que organiza do orçamento à entrega",
     lead:
       "Canecas, copos, camisetas, agendas, topos de bolo, kits. O Brinderoz junta pedido, arte, produção, estoque e dinheiro em um só sistema — feito para quem vive de personalizado.",
@@ -296,7 +296,7 @@ export const segments = [
     navNote: "Agendas, festas, convites e lembrancinhas",
     title: "Sistema para Papelaria Personalizada | Brinderoz",
     description:
-      "Sistema para papelaria personalizada: orçamento de kit festa, aprovação de arte, agenda por evento, estoque de papel e produção. Teste grátis por 10 dias.",
+      "Sistema para papelaria personalizada: orçamento de kit festa, aprovação de arte, agenda por evento, estoque de papel e produção. Teste grátis por 20 dias.",
     h1: "Sistema para papelaria personalizada com prazo de festa sob controle",
     lead:
       "Kit festa, convites, topos de bolo, agendas e planners. Organize as datas de cada evento, a aprovação das artes e o papel que você tem na prateleira.",
@@ -470,7 +470,7 @@ export const segments = [
 // Perguntas gerais (home e llms.txt)
 export const faqs = [
   ["O que é o Brinderoz?", "O Brinderoz é um ERP online brasileiro para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Ele reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP."],
-  ["Quanto custa o Brinderoz?", "O plano Essencial custa R$ 39,90 por mês para 1 usuário. O plano Elite custa R$ 94,90 por mês para até 10 usuários, com precificação avançada, estoque de insumos, integrações e DRE. Não há fidelidade e o teste é grátis por 10 dias."],
+  ["Quanto custa o Brinderoz?", "O plano Essencial custa R$ 39,90 por mês para 1 usuário. O plano Elite custa R$ 94,90 por mês para até 10 usuários, com precificação avançada, estoque de insumos, integrações e DRE. Não há fidelidade e o teste é grátis por 20 dias."],
   ["Tem aplicativo para celular?", "Sim. O Brinderoz tem aplicativo oficial na App Store (iPhone e iPad) e no Google Play (Android), além do acesso pelo navegador em qualquer computador."],
   ["Preciso instalar alguma coisa?", "Não. O Brinderoz é 100% online. Você acessa pelo navegador ou pelo aplicativo, e os dados ficam salvos na nuvem."],
   ["Consigo migrar da planilha ou de outro sistema?", "Sim. É possível importar produtos por planilha, fazer cadastro em massa e migrar dados de outro ERP. No plano Elite o onboarding é guiado."],

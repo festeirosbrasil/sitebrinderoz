@@ -13,7 +13,7 @@ Site: https://www.brinderoz.com.br · Sistema: https://brinderozerp.com.br
 O Brinderoz é um ERP online brasileiro para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Ele reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP.
 
 ### Quanto custa o Brinderoz?
-O plano Essencial custa R$ 39,90 por mês para 1 usuário. O plano Elite custa R$ 94,90 por mês para até 10 usuários, com precificação avançada, estoque de insumos, integrações e DRE. Não há fidelidade e o teste é grátis por 10 dias.
+O plano Essencial custa R$ 39,90 por mês para 1 usuário. O plano Elite custa R$ 94,90 por mês para até 10 usuários, com precificação avançada, estoque de insumos, integrações e DRE. Não há fidelidade e o teste é grátis por 20 dias.
 
 ### Tem aplicativo para celular?
 Sim. O Brinderoz tem aplicativo oficial na App Store (iPhone e iPad) e no Google Play (Android), além do acesso pelo navegador em qualquer computador.

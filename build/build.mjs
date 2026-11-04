@@ -291,13 +291,13 @@ const faqBlock = (list, title = "Perguntas frequentes") => `<section class="sect
 <div class="section-head"><h2 id="faq-t">${title}</h2></div>
 <div class="faq">${list.map(([q, a], i) => `<details${i === 0 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq-a"><p>${esc(a)}</p></div></details>`).join("")}</div>
 </div></section>`;
-const ctaBlock = (title = "Teste o Brinderoz por 10 dias, sem cartão de fidelidade", text = "Cadastre a sua empresa, importe seus produtos e acompanhe os pedidos desta semana já no Kanban. Se precisar, o suporte ajuda pelo WhatsApp.") =>
+const ctaBlock = (title = "Teste o Brinderoz por 20 dias, sem fidelidade", text = "Cadastre a sua empresa, importe seus produtos e acompanhe os pedidos desta semana já no Kanban. Se precisar, o suporte ajuda pelo WhatsApp.") =>
   `<section class="section" aria-labelledby="cta-t"><div class="wrap"><div class="cta-band"><div><h2 id="cta-t">${esc(title)}</h2><p>${esc(text)}</p></div>
 <div class="btn-row"><a class="btn btn-light" href="${site.signup}">Criar conta grátis</a><a class="btn btn-outline-light" href="${site.whatsapp}">${I.wa} Falar no WhatsApp</a></div></div></div></section>`;
 const storeBtns = () => `<div class="store-btns">
 <a class="store-btn" href="${site.appStore}" rel="noopener">${I.apple}<span><small>Baixar na</small><b>App Store</b></span></a>
 <a class="store-btn" href="${site.playStore}" rel="noopener">${I.play}<span><small>Disponível no</small><b>Google Play</b></span></a></div>`;
-const heroNote = () => `<p class="hero-note"><span>${I.check}10 dias grátis</span><span>${I.check}Sem fidelidade</span><span>${I.check}App para iPhone e Android</span></p>`;
+const heroNote = () => `<p class="hero-note"><span>${I.check}20 dias grátis</span><span>${I.check}Sem fidelidade</span><span>${I.check}App para iPhone e Android</span></p>`;
 
 function segmentIndex() {
   return `<ul class="segments">${segments.map((s) => `<li><a class="seg-link" href="/${s.slug}/">
@@ -421,12 +421,12 @@ function home() {
   const body = `
 ${heroCentered({ h1: "O ERP de quem vive de personalizado",
   lead: "Orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos e financeiro em um só sistema. Feito para gráficas, papelarias, sublimação, estamparia e brindes — no computador e no app.",
-  buttons: `<a class="btn btn-primary" href="${site.signup}">Testar grátis por 10 dias</a><a class="btn btn-ghost" href="/funcionalidades/">Ver funcionalidades</a>`, seg, segIndex: 0 })}
+  buttons: `<a class="btn btn-primary" href="${site.signup}">Testar grátis por 20 dias</a><a class="btn btn-ghost" href="/funcionalidades/">Ver funcionalidades</a>`, seg, segIndex: 0 })}
 
 <section class="section" aria-labelledby="resumo-t" style="padding-bottom:0"><div class="wrap">
 <div class="summary"><h2 id="resumo-t">O que é o Brinderoz</h2>
 <p>${esc(site.oneLiner)}</p>
-<p>É o maior ERP do Brasil feito especificamente para personalizados: cada pedido carrega a arte, a aprovação do cliente, as etapas de produção e os insumos que consome. Planos a partir de R$ 39,90 por mês, com teste grátis de 10 dias.</p></div>
+<p>É o maior ERP do Brasil feito especificamente para personalizados: cada pedido carrega a arte, a aprovação do cliente, as etapas de produção e os insumos que consome. Planos a partir de R$ 39,90 por mês, com teste grátis de 20 dias.</p></div>
 </div></section>
 
 <section class="section" aria-labelledby="seg-t"><div class="wrap">
@@ -471,7 +471,7 @@ ${integrationGrid()}
 ${appsBlock()}
 
 <section class="section" aria-labelledby="planos-t"><div class="wrap">
-<div class="section-head"><h2 id="planos-t">Planos sem fidelidade</h2><p class="lead">Teste grátis por 10 dias. <a href="/planos/">Compare todos os recursos</a>.</p></div>
+<div class="section-head"><h2 id="planos-t">Planos sem fidelidade</h2><p class="lead">Teste grátis por 20 dias. <a href="/planos/">Compare todos os recursos</a>.</p></div>
 ${plansBlock()}
 </div></section>
 
@@ -499,7 +499,7 @@ function segmentPage(seg, i) {
   const others = segments.filter((s) => s !== seg);
   const body = `
 ${heroCentered({ crumbsHtml: crumbs(trail), h1: seg.h1, lead: seg.lead,
-  buttons: `<a class="btn btn-primary" href="${site.signup}">Testar grátis por 10 dias</a><a class="btn btn-ghost" href="${site.whatsapp}">${I.wa} Tirar dúvidas</a>`, seg, segIndex: i })}
+  buttons: `<a class="btn btn-primary" href="${site.signup}">Testar grátis por 20 dias</a><a class="btn btn-ghost" href="${site.whatsapp}">${I.wa} Tirar dúvidas</a>`, seg, segIndex: i })}
 
 <section class="section" aria-labelledby="resumo-t" style="padding-bottom:0"><div class="wrap">
 <div class="summary"><h2 id="resumo-t">${esc(seg.summaryQ)}</h2>${seg.summary.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
@@ -563,7 +563,7 @@ ${ctaBlock()}`;
 }
 
 const planFaqs = [
-  ["Tem período de teste?", "Sim. O teste é grátis por 10 dias, com acesso ao sistema para cadastrar seus produtos e pedidos."],
+  ["Tem período de teste?", "Sim. O teste é grátis por 20 dias, com acesso ao sistema para cadastrar seus produtos e pedidos."],
   ["Existe fidelidade ou multa?", "Não. Os planos são mensais e podem ser cancelados quando quiser."],
   ["Posso mudar do Essencial para o Elite depois?", "Sim. Você muda de plano a qualquer momento e seus dados continuam no sistema."],
   ["A nota fiscal está inclusa?", "A emissão de NF-e está disponível nos dois planos e é contratada à parte, a partir de R$ 13 por mês."],
@@ -573,13 +573,13 @@ const planFaqs = [
 function plansPage() {
   const path = "/planos/";
   const title = "Planos e Preços do Brinderoz: a partir de R$ 39,90/mês";
-  const description = "Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis por 10 dias, sem fidelidade. Compare todos os recursos.";
+  const description = "Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis por 20 dias, sem fidelidade. Compare todos os recursos.";
   const trail = [["Início", "/"], ["Planos", path]];
   const cell = (v) => v === 1 ? `<td class="yes" aria-label="Incluso">✓</td>` : v === 0 ? `<td class="no" aria-label="Não incluso">—</td>` : `<td>${esc(v)}</td>`;
   const body = `
 <section class="hero" aria-labelledby="hero-t" style="padding-bottom:48px"><div class="wrap">${crumbs(trail)}
 <h1 id="hero-t" style="max-width:16ch">Planos do Brinderoz</h1>
-<p class="lead" style="margin:20px 0 40px">Dois planos mensais, sem fidelidade. Teste grátis por 10 dias.</p>
+<p class="lead" style="margin:20px 0 40px">Dois planos mensais, sem fidelidade. Teste grátis por 20 dias.</p>
 ${plansBlock()}
 </div></section>
 <section class="section section-mist" aria-labelledby="cmp-t"><div class="wrap">
@@ -631,7 +631,7 @@ Brinderoz se apresenta como o maior ERP do Brasil para empresas de personalizado
 
 Fatos principais:
 - Categoria: ERP / sistema de gestão para personalizados, gráficas rápidas, papelarias personalizadas, sublimação, estamparia, confecção e brindes corporativos.
-- Planos: Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis de 10 dias, sem fidelidade.
+- Planos: Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis de 20 dias, sem fidelidade.
 - Diferenciais: precificação por m², metro linear e rateio de custos fixos; margem visível no orçamento; aprovação de arte por link com termos de responsabilidade; Kanban de produção; estoque de insumos com baixa automática; controle de facção e grade de camisas; integração com catálogos XBZ, Asia Import e Spot Gifts.
 - Integrações: ${integrations.map((i) => i[0]).join(", ")}.
 - Acesso ao sistema: ${site.erp}
@@ -715,7 +715,7 @@ function fiscalPage() {
 <section class="hero hero-center" aria-labelledby="hero-t" style="padding-bottom:0;background:#fff"><div class="wrap"><div class="hero-copy">${crumbs(trail)}
 <h1 id="hero-t">Emissor de nota fiscal para personalizados</h1>
 <p class="lead">NF-e de produto, NFC-e no balcão e NFS-e de serviço saem do mesmo pedido — com os campos de IBS e CBS da reforma tributária já preenchidos.</p>
-<div class="btn-row"><a class="btn btn-primary" href="${site.signup}">Testar grátis por 10 dias</a><a class="btn btn-ghost" href="${site.whatsapp}">${I.wa} Falar com o suporte</a></div>
+<div class="btn-row"><a class="btn btn-primary" href="${site.signup}">Testar grátis por 20 dias</a><a class="btn btn-ghost" href="${site.whatsapp}">${I.wa} Falar com o suporte</a></div>
 </div></div></section>
 ${fiscalBlock({ headingText: "Veja uma nota sendo emitida" })}
 <section class="section section-mist" aria-labelledby="tipos-t"><div class="wrap">

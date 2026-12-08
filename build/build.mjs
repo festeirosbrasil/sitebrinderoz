@@ -3,11 +3,14 @@
 // sitemap.xml, robots.txt, llms.txt e llms-full.txt na raiz do projeto.
 import { writeFileSync, mkdirSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { site, plans, compare, integrations, featureGroups, segments, faqs, fiscal } from "./content.mjs";
+import { site, plans, compare, integrations, featureGroups, segments, faqs, fiscal, shopee } from "./content.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const ASSET_V = site.updated.replace(/-/g, "");
+// Versão dos assets = hash do CSS+JS: qualquer mudança neles invalida o cache do navegador.
+const ASSET_V = createHash("sha1").update(readFileSync(join(ROOT, "assets/css/site.css"))).update(readFileSync(join(ROOT, "assets/js/site.js"))).digest("hex").slice(0, 8);
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -35,6 +38,7 @@ const nav = [
   { href: "/funcionalidades/", label: "Funcionalidades" },
   { href: "/planos/", label: "Planos" },
   { href: "/nota-fiscal/", label: "Nota fiscal" },
+  { href: "/integracao-shopee/", label: "Shopee" },
   { href: "/aplicativo/", label: "Aplicativo" },
   { href: "/blog/", label: "Blog" },
 ];
@@ -71,7 +75,7 @@ function footer() {
         <p>${esc(site.tagline)}. ERP online para gráficas, papelarias, sublimação, estamparia e brindes, com app para iPhone e Android.</p>
       </div>
       ${col("Segmentos", segments.map((s) => [`/${s.slug}/`, s.nav]))}
-      ${col("Produto", [["/funcionalidades/", "Funcionalidades"], ["/planos/", "Planos e preços"], ["/nota-fiscal/", "NF-e, NFC-e e NFS-e"], ["/aplicativo/", "Aplicativo"], ["/funcionalidades/#producao", "Kanban de produção"], ["/funcionalidades/#precificacao", "Precificação por m²"], ["/funcionalidades/#estoque", "Estoque de insumos"]])}
+      ${col("Produto", [["/funcionalidades/", "Funcionalidades"], ["/planos/", "Planos e preços"], ["/nota-fiscal/", "NF-e, NFC-e e NFS-e"], ["/integracao-shopee/", "Integração Shopee"], ["/aplicativo/", "Aplicativo"], ["/funcionalidades/#producao", "Kanban de produção"], ["/funcionalidades/#precificacao", "Precificação por m²"], ["/funcionalidades/#estoque", "Estoque de insumos"]])}
       ${col("Conteúdo", [["/blog/", "Blog"], ["/blog/como-calcular-preco-produtos-personalizados.html", "Como calcular preço"], ["/blog/controle-estoque-sublimacao-brindes.html", "Estoque de sublimação"], ["/blog/planilha-controle-personalizados-gratis-vs-sistema.html", "Planilha ou sistema?"], ["/llms.txt", "Resumo para IAs (llms.txt)"]])}
       ${col("Contato", [[site.whatsapp, "WhatsApp " + site.whatsappNumber], [site.youtube, "YouTube"], [site.appStore, "App Store"], [site.playStore, "Google Play"], [site.login, "Entrar no sistema"]])}
     </div>
@@ -95,7 +99,7 @@ const ORG = {
   areaServed: { "@type": "Country", name: "Brasil" },
   knowsLanguage: "pt-BR",
   sameAs: [site.youtube, site.appStore, site.playStore],
-  contactPoint: { "@type": "ContactPoint", contactType: "customer support", telephone: "+55-82-99668-172", availableLanguage: "Portuguese", url: site.whatsapp },
+  contactPoint: { "@type": "ContactPoint", contactType: "customer support", telephone: "+55-82-99328-7935", availableLanguage: "Portuguese", url: site.whatsapp },
 };
 const SOFTWARE = {
   "@type": "SoftwareApplication",
@@ -394,9 +398,9 @@ function fiscalBlock({ heading = "h2", headingText = "Nota fiscal emitida direto
 
 function integrationGrid() {
   const groups = [...new Set(integrations.map((i) => i[3]))];
-  const fallback = { "NF-e, NFC-e e NFS-e": I.doc };
+  const fallback = { "NF-e": "NF-e", "NFC-e": "NFC-e", "NFS-e": "NFS-e", "IBS e CBS": "IBS<br>CBS" };
   return `<div class="int-groups">${groups.map((g) => `<div class="int-group"><h3>${esc(g)}</h3><ul>${integrations.filter((i) => i[3] === g).map(([n, d, f]) =>
-    `<li>${f ? `<img src="/assets/integracoes/${f}" alt="Logo ${esc(n)}" width="48" height="48" loading="lazy">` : `<span class="int-fallback">${fallback[n] || esc(n[0])}</span>`}<div><b>${esc(n)}</b><span>${esc(d)}</span></div></li>`).join("")}</ul></div>`).join("")}</div>`;
+    `<li>${f ? `<img src="/assets/integracoes/${f}" alt="Logo ${esc(n)}" width="48" height="48" loading="lazy">` : `<span class="int-fallback${fallback[n] ? " int-fallback-txt" + (n === "IBS e CBS" ? " int-fallback-reform" : "") : ""}">${fallback[n] || esc(n[0])}</span>`}<div><b>${esc(n)}</b><span>${esc(d)}</span></div></li>`).join("")}</ul></div>`).join("")}</div>`;
 }
 
 function heroCentered({ crumbsHtml = "", h1, lead, buttons, seg, segIndex }) {
@@ -447,7 +451,7 @@ ${checks(["Briefing de arte por formulário", "Termos de responsabilidade config
 ${phoneMock(seg.art)}</li>
 <li class="flow-step"><div class="flow-copy"><span class="flow-num">3</span><h3>Estoque de insumos baixa sozinho</h3>
 <p>Cada produto sabe o que consome. Quando o pedido é produzido, papel, tinta e peças brancas saem do estoque e o sistema avisa o que precisa comprar.</p>
-${checks(["Alerta de estoque mínimo", "Compras de insumos com custo atualizado", "Catálogos XBZ, Asia Import e Spot integrados"])}</div>
+${checks(["Alerta de estoque mínimo", "Compras de insumos com custo atualizado", "Catálogos XBZ, Asia Import, Spot e SM Revenda integrados"])}</div>
 ${stockMock(seg.stock)}</li>
 <li class="flow-step"><div class="flow-copy"><span class="flow-num">4</span><h3>Financeiro que mostra o lucro de verdade</h3>
 <p>Recebimentos, contas a pagar, fluxo de caixa e DRE são alimentados pelos próprios pedidos e compras. No fim do mês você sabe quanto sobrou.</p>
@@ -463,6 +467,57 @@ ${moduleIndex()}
 
 ${fiscalBlock()}
 
+<section class="section shop-hub-section" id="loja-importadoras" aria-labelledby="shop-t"><div class="wrap">
+<div class="shop-hub-grid">
+<div class="shop-hub-copy">
+<span class="shop-eyebrow">BrinderozSHOP + importadoras</span>
+<h2 id="shop-t">Crie uma loja virtual com milhões de produtos em minutos</h2>
+<p class="lead">Conecte o BrinderozSHOP à XBZ, Asia Import, Spot e SM Revenda. O catálogo chega pronto e se mantém sozinho. <strong>O seu único trabalho é ativar.</strong></p>
+<ul class="shop-feats">
+<li><span class="shop-feat-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><div><b>Estoque atualizado automaticamente</b><span>O saldo de cada importadora sincroniza sem planilha.</span></div></li>
+<li><span class="shop-feat-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M3 12.5 11.5 4H20v8.5L11.5 21z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="15.5" cy="8.5" r="1.6" fill="currentColor"/></svg></span><div><b>Preços tabelados ou sob consulta</b><span>Aplique a sua margem ou mostre "solicite orçamento".</span></div></li>
+<li><span class="shop-feat-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="m3 16 5-5 4 4 3-3 6 6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><div><b>Fotos atualizadas automaticamente</b><span>Imagens oficiais dos fornecedores, sempre em dia.</span></div></li>
+<li><span class="shop-feat-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><div><b>Descrição e variações completas</b><span>Cores, tamanhos e medidas já cadastrados.</span></div></li>
+</ul>
+</div>
+<figure class="shop-hub" data-shop-hub aria-label="O Brinderoz no centro, conectado às importadoras XBZ, Asia Import, Spot e SM Revenda">
+<svg class="shop-hub-lines" viewBox="0 0 520 460" aria-hidden="true">
+<defs>
+<mask id="hm1" maskUnits="userSpaceOnUse"><path class="hub-draw" d="M260 230 L120 80" pathLength="1"/></mask>
+<mask id="hm2" maskUnits="userSpaceOnUse"><path class="hub-draw" d="M260 230 L400 80" pathLength="1"/></mask>
+<mask id="hm3" maskUnits="userSpaceOnUse"><path class="hub-draw" d="M260 230 L120 380" pathLength="1"/></mask>
+<mask id="hm4" maskUnits="userSpaceOnUse"><path class="hub-draw" d="M260 230 L400 380" pathLength="1"/></mask>
+</defs>
+<path class="hub-line" mask="url(#hm1)" d="M120 80 L260 230" style="--i:0"/>
+<path class="hub-line" mask="url(#hm2)" d="M400 80 L260 230" style="--i:1"/>
+<path class="hub-line" mask="url(#hm3)" d="M120 380 L260 230" style="--i:2"/>
+<path class="hub-line" mask="url(#hm4)" d="M400 380 L260 230" style="--i:3"/>
+<circle class="hub-dot" r="4"><animateMotion dur="2.4s" repeatCount="indefinite" path="M120 80 L260 230"/></circle>
+<circle class="hub-dot" r="4"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M400 80 L260 230"/></circle>
+<circle class="hub-dot" r="4"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M120 380 L260 230"/></circle>
+<circle class="hub-dot" r="4"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite" path="M400 380 L260 230"/></circle>
+</svg>
+<div class="hub-core"><span class="hub-ring"></span><span class="hub-ring hub-ring-2"></span><img src="/assets/brand/mark.png" alt="" width="54" height="46" loading="lazy"><b>brinderoz</b></div>
+<ul class="hub-nodes">
+<li class="hub-node" style="--x:23.08%;--y:17.39%;--i:0"><span class="hub-logo"><img src="/assets/integracoes/xbz.jpg" alt="Logo XBZ" width="40" height="40" loading="lazy"><span class="hub-check"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true"><path d="m5.5 10.2 3 3 6-6.4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>XBZ</li>
+<li class="hub-node" style="--x:76.92%;--y:17.39%;--i:1"><span class="hub-logo"><img src="/assets/integracoes/asia-import.png" alt="Logo Asia Import" width="40" height="40" loading="lazy"><span class="hub-check"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true"><path d="m5.5 10.2 3 3 6-6.4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>Asia Import</li>
+<li class="hub-node" style="--x:23.08%;--y:82.61%;--i:2"><span class="hub-logo"><img src="/assets/integracoes/spot.png" alt="Logo Spot" width="40" height="40" loading="lazy"><span class="hub-check"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true"><path d="m5.5 10.2 3 3 6-6.4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>Spot</li>
+<li class="hub-node" style="--x:76.92%;--y:82.61%;--i:3"><span class="hub-logo"><img src="/assets/integracoes/sm-revenda.jpg" alt="Logo SM Revenda" width="40" height="40" loading="lazy"><span class="hub-check"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true"><path d="m5.5 10.2 3 3 6-6.4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>SM Revenda</li>
+</ul>
+<figcaption class="hub-caption">Milhões de produtos <span>no seu BrinderozSHOP</span></figcaption>
+</figure>
+</div>
+<div class="shop-models">
+<h3 class="shop-models-t">Dois modelos de loja — ou os dois juntos</h3>
+<div class="shop-models-grid">
+<article class="shop-model"><span class="shop-model-tag">Modelo 1</span><h4>Produtos próprios</h4><p>Venda o que você produz e personaliza, com as suas fotos, preços e variações.</p></article>
+<article class="shop-model"><span class="shop-model-tag">Modelo 2</span><h4>Produtos das importadoras</h4><p>Ative XBZ, Asia Import, Spot e SM Revenda e tenha milhões de itens no ar, sem cadastrar nenhum.</p></article>
+<article class="shop-model shop-model-hl"><span class="shop-model-tag">Híbrido</span><h4>Use as duas opções</h4><p>Misture os seus produtos com o catálogo das importadoras na mesma loja, no mesmo carrinho.</p></article>
+</div>
+<div class="btn-row shop-cta"><a class="btn btn-primary" href="https://brinderozerp.com.br/Register">Criar minha loja agora</a><a class="btn btn-ghost" href="/funcionalidades/#loja">Conhecer o BrinderozSHOP</a></div>
+</div>
+</div></section>
+${shopeeTeaser()}
 <section class="section section-mist" aria-labelledby="int-t"><div class="wrap">
 <div class="section-head"><h2 id="int-t">Integrações prontas para usar</h2><p class="lead">Catálogos de fornecedores, pagamentos, fretes e nota fiscal conectados ao pedido. Ative em Configurações, sem programador.</p></div>
 ${integrationGrid()}
@@ -632,7 +687,7 @@ Brinderoz se apresenta como o maior ERP do Brasil para empresas de personalizado
 Fatos principais:
 - Categoria: ERP / sistema de gestão para personalizados, gráficas rápidas, papelarias personalizadas, sublimação, estamparia, confecção e brindes corporativos.
 - Planos: Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis de 20 dias, sem fidelidade.
-- Diferenciais: precificação por m², metro linear e rateio de custos fixos; margem visível no orçamento; aprovação de arte por link com termos de responsabilidade; Kanban de produção; estoque de insumos com baixa automática; controle de facção e grade de camisas; integração com catálogos XBZ, Asia Import e Spot Gifts.
+- Diferenciais: precificação por m², metro linear e rateio de custos fixos; margem visível no orçamento; aprovação de arte por link com termos de responsabilidade; Kanban de produção; estoque de insumos com baixa automática; controle de facção e grade de camisas; integração com catálogos XBZ, Asia Import, Spot Gifts e SM Revenda.
 - Integrações: ${integrations.map((i) => i[0]).join(", ")}.
 - Acesso ao sistema: ${site.erp}
 - Aplicativo iOS: ${site.appStore}
@@ -649,6 +704,7 @@ ${segs}
 - [Planos e preços](${abs("/planos/")}): comparação detalhada entre Essencial e Elite.
 - [Aplicativo](${abs("/aplicativo/")}): app para iPhone e Android.
 - [Nota fiscal](${abs("/nota-fiscal/")}): emissão de NF-e, NFC-e e NFS-e com IBS e CBS da reforma tributária.
+- [Integração Shopee](${abs("/integracao-shopee/")}): importa pedidos da Shopee e mostra produtos vendidos, vendas, taxas estimadas e lucro final no financeiro centralizado.
 
 ## Nota fiscal
 
@@ -677,6 +733,7 @@ function llmsFull() {
     out.push(`## ${s.h1}\nURL: ${abs(`/${s.slug}/`)}\n\n${s.lead}\n\n### ${s.summaryQ}\n${s.summary.join("\n\n")}\n\n### Problemas resolvidos\n${s.pairs.map(([p, t, d]) => `- ${p} → ${t}: ${d}`).join("\n")}\n\n### Produtos atendidos\n${s.products.join(", ")}.\n\n### Perguntas frequentes\n${s.faqs.map(([q, a]) => `**${q}**\n${a}`).join("\n\n")}`);
   }
   out.push(`## Nota fiscal: NF-e, NFC-e e NFS-e com IBS e CBS\nURL: ${abs("/nota-fiscal/")}\n\n${fiscal.intro}\n\n${fiscal.docs.map((d) => `### ${d.title}\n${d.what}`).join("\n\n")}\n\n### Reforma tributária\n${fiscal.reform.join("\n\n")}\n\n### Recursos\n${fiscal.extras.map((e) => `- ${e}`).join("\n")}\n\n### Perguntas frequentes\n${fiscal.faqs.map(([q, a]) => `**${q}**\n${a}`).join("\n\n")}`);
+  out.push(`## Integração Shopee\nURL: ${abs("/integracao-shopee/")}\n\n${shopee.features.map(([, t, d]) => `### ${t}\n${d}`).join("\n\n")}\n\n### Perguntas frequentes\n${shopee.faqs.map(([q, a]) => `**${q}**\n${a}`).join("\n\n")}`);
   out.push(`## Aplicativo\n\n${appFaqs.map(([q, a]) => `**${q}**\n${a}`).join("\n\n")}\n\n- App Store: ${site.appStore}\n- Google Play: ${site.playStore}`);
   return out.join("\n\n---\n\n") + "\n";
 }
@@ -728,7 +785,138 @@ ${ctaBlock()}`;
     ld: [pageLd(path, title, description), crumbLd(trail), SOFTWARE, faqLd(fiscal.faqs, path)] }) };
 }
 
-const pages = [home(), ...segments.map(segmentPage), featuresPage(), plansPage(), fiscalPage(), appPage()];
+/* ---------------- Shopee: painel animado, teaser da home e página ---------------- */
+const SP = {
+  download: '<path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v2.5h16V17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+  box: '<path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  chart: '<path d="M4 20V10m5.3 10V4m5.4 16v-7M20 20V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  wallet: '<rect x="3" y="6" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M16 12.5h2M3 9.5h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  percent: '<path d="M6 18 18 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="7.5" cy="7.5" r="2.3" stroke="currentColor" stroke-width="1.8"/><circle cx="16.5" cy="16.5" r="2.3" stroke="currentColor" stroke-width="1.8"/>',
+  cup: '<path d="M6 4h12l-1.6 15.2a2 2 0 0 1-2 1.8H9.6a2 2 0 0 1-2-1.8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.6 9.5h10.8" stroke="currentColor" stroke-width="1.8"/>',
+  shirt: '<path d="M8.5 3.5 4 6l1.8 4 2.2-1V20.5h8V9l2.2 1L20 6l-4.5-2.5a3.5 3.5 0 0 1-7 0Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  paper: '<path d="M6 3h8.5L19 7.5V21H6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M9 12.5h7M9 16.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+  cube: '<path d="M12 2.8 20 7.3v9.4l-8 4.5-8-4.5V7.3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 7.3 12 12l8-4.7M12 12v9.2" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  gift: '<rect x="3.5" y="8" width="17" height="4.5" rx="1" stroke="currentColor" stroke-width="1.8"/><path d="M5 12.5V20.5h14v-8M12 8v12.5M12 8S10.8 3.5 8.3 4.2C6.4 4.7 7 8 12 8Zm0 0s1.2-4.5 3.7-3.8C17.6 4.7 17 8 12 8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  spark: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  trend: '<path d="m3 17 6-6 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+};
+const spIco = (k, size = 22) => `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" aria-hidden="true">${SP[k]}</svg>`;
+
+function shopeeChart() {
+  const pts = [18, 22, 20, 28, 26, 34, 31, 38, 36, 45, 42, 50, 48, 57, 55, 63, 60, 70, 67, 76];
+  const W = 300, H = 110, step = W / (pts.length - 1);
+  const xy = pts.map((v, i) => [+(i * step).toFixed(1), +(H - 8 - (v / 80) * (H - 16)).toFixed(1)]);
+  const line = xy.map(([x, y], i) => `${i ? "L" : "M"}${x} ${y}`).join(" ");
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="spg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee4d2d" stop-opacity=".28"/><stop offset="1" stop-color="#ee4d2d" stop-opacity="0"/></linearGradient></defs><path class="sp-area" d="${line} L${W} ${H} L0 ${H} Z" fill="url(#spg)"/><path class="sp-line" d="${line}" pathLength="1"/></svg>`;
+}
+
+function shopeeDash() {
+  const k = shopee.kpis.map(([l, v, f, s], i) =>
+    `<div class="sp-kpi${i === 3 ? " is-profit" : ""}" style="--i:${i}"><small>${esc(l)}</small><strong data-count-to="${v}"${f === "brl" ? ' data-format="brl"' : ""}>${f === "brl" ? brl(v) : v.toLocaleString("pt-BR")}</strong><span>${esc(s)}</span></div>`).join("");
+  const row = shopee.orders.map(([id, item, q, v]) =>
+    `<li><img src="/assets/integracoes/shopee.png" alt="" width="26" height="26" loading="lazy"><div><b>${esc(item)} <em>×${q}</em></b><span>Pedido ${id}</span></div><strong>${brl(v)}</strong><i>Importado</i></li>`).join("");
+  return `<figure class="sp-dash" data-motion aria-label="Painel da Shopee dentro do Brinderoz com pedidos importados, produtos vendidos, vendas, taxas estimadas e lucro final">
+<div class="sp-dash-bar"><img src="/assets/integracoes/shopee.png" alt="" width="26" height="26"><b>Shopee no Brinderoz</b><span class="sp-live"><i></i>Sincronizado</span></div>
+<div class="sp-kpis">${k}</div>
+<div class="sp-body">
+<div class="sp-chart"><small>Vendas Shopee · últimos 30 dias</small>${shopeeChart()}</div>
+<div class="sp-feed"><small>Pedidos chegando</small><div class="sp-feed-win"><ul class="sp-feed-list">${row}${row.replace(/<li>/g, '<li aria-hidden="true">')}</ul></div></div>
+</div>
+<div class="sp-float sp-float-fee"><small>${spIco("percent", 16)} Taxas Shopee (estimativa)</small><b>− ${brl(shopee.fee)}</b></div>
+<div class="sp-float sp-float-disc"><small>${spIco("wallet", 16)} Cupons e descontos</small><b>− ${brl(shopee.discounts)}</b></div>
+</figure>`;
+}
+
+function shopeeAudience(compact = false) {
+  return `<ul class="sp-aud${compact ? " sp-aud-compact" : ""}" data-motion>${shopee.audience.map(([ic, t, d, tag], i) =>
+    `<li style="--i:${i}"><span class="sp-aud-ico">${spIco(ic, compact ? 18 : 24)}</span><div><b>${esc(t)}${tag ? ` <em>${esc(tag)}</em>` : ""}</b>${compact ? "" : `<span>${esc(d)}</span>`}</div></li>`).join("")}</ul>`;
+}
+
+function shopeeTeaser() {
+  return `<section class="section sp-teaser" id="shopee" aria-labelledby="sp-home-t"><div class="wrap sp-split">
+<div class="sp-copy">
+<span class="sp-badge"><img src="/assets/integracoes/shopee.png" alt="" width="22" height="22">Novo · Integração Shopee</span>
+<h2 id="sp-home-t">Vende personalizados na Shopee? Controle tudo em um único lugar</h2>
+<p class="lead">Copos, camisetas, papelaria, peças 3D e brindes: os pedidos, as vendas, as taxas e o lucro da sua loja Shopee dentro do Brinderoz, junto com a sua produção.</p>
+${shopeeAudience(true)}
+${checks(["Pedidos da Shopee importados para o Brinderoz", "Quantos produtos você vendeu e quanto faturou", "Quanto pagou de taxa para a Shopee (estimativa)", "Lucro final depois de taxas e descontos"])}
+<div class="btn-row" style="margin-top:28px"><a class="btn btn-shopee" href="/integracao-shopee/">Conhecer a integração Shopee ${I.arrow}</a></div>
+</div>
+${shopeeDash()}
+</div></section>`;
+}
+
+function shopeeWaterfall() {
+  let run = 0;
+  const rows = shopee.waterfall.map(([label, v, type], i) => {
+    let from, to;
+    if (type === "total") { from = 0; to = v; run = v; }
+    else if (type === "result") { from = 0; to = v; }
+    else { from = run + v; to = run; run += v; }
+    const val = type === "result" || type === "total" ? brl(v) : "− " + brl(-v);
+    return `<li class="wf-row${type ? " wf-" + type : ""}" style="--i:${i}"><span class="wf-label">${esc(label)}</span><span class="wf-track"><i style="left:${from}%;width:${to - from}%"></i></span><b${type === "result" ? ` data-count-to="${v}" data-format="brl"` : ""}>${val}</b></li>`;
+  }).join("");
+  return `<figure class="wf" data-motion aria-label="Exemplo: de uma venda de R$ 100,00 na Shopee sobram R$ 38,50 de lucro final"><ol>${rows}</ol><figcaption>Exemplo ilustrativo de uma venda de R$ 100,00. As taxas da Shopee são estimadas pelo Brinderoz; o valor final é o que a Shopee repassa.</figcaption></figure>`;
+}
+
+function shopeePage() {
+  const path = "/integracao-shopee/";
+  const title = "Integração Shopee: pedidos, vendas, taxas e lucro | Brinderoz";
+  const description = "Integração Shopee para quem vende personalizados — copos, camisetas, papelaria, impressão 3D e brindes: importe pedidos, veja vendas, taxas estimadas e lucro final.";
+  const trail = [["Início", "/"], ["Integração Shopee", path]];
+  const body = `
+<section class="hero sp-hero" aria-labelledby="hero-t"><div class="wrap sp-split">
+<div class="sp-copy">${crumbs(trail)}
+<span class="sp-badge"><img src="/assets/integracoes/shopee.png" alt="" width="22" height="22">Integração com marketplace</span>
+<h1 id="hero-t">Sua loja <span class="sp-accent">Shopee</span> dentro do Brinderoz</h1>
+<p class="lead">Para quem vende copos e canecas personalizados, camisetas, papelaria, impressão 3D e brindes na Shopee: importe os pedidos, veja quanto vendeu, quanto pagou de taxa e quanto sobrou de lucro — com a produção no mesmo lugar.</p>
+<div class="btn-row"><a class="btn btn-shopee" href="${site.signup}">Testar grátis por 20 dias</a><a class="btn btn-ghost" href="${site.whatsapp}">${I.wa} Falar com o suporte</a></div>
+${heroNote()}
+</div>
+${shopeeDash()}
+</div></section>
+
+<section class="section sp-aud-section" aria-labelledby="sp-aud-t"><div class="wrap">
+<div class="section-head"><h2 id="sp-aud-t">Feito para quem vende personalizados na Shopee</h2><p class="lead">O Brinderoz é o ERP de quem produz sob encomenda. Agora a sua loja Shopee entra no mesmo sistema que já cuida do orçamento, da arte, da produção e do estoque de insumos.</p></div>
+${shopeeAudience()}
+</div></section>
+
+<section class="section sp-flow-section" aria-labelledby="sp-flow-t"><div class="wrap">
+<div class="section-head"><h2 id="sp-flow-t">Do pedido na Shopee à peça pronta, sem planilha no meio</h2><p class="lead">O pedido de copos, camisetas ou peças 3D chega da Shopee e vira produção, baixa de insumos, financeiro e lucro no Brinderoz.</p></div>
+<div class="sp-flow" data-motion aria-hidden="true">
+<div class="sp-flow-node sp-flow-src"><img src="/assets/integracoes/shopee.png" alt="" width="56" height="56"><b>Loja Shopee</b><span>Pedidos e vendas</span></div>
+<div class="sp-flow-pipe"><i></i><i></i><i></i><span class="sp-flow-pkt">Pedido</span><span class="sp-flow-pkt">Itens</span><span class="sp-flow-pkt">Taxas</span></div>
+<div class="sp-flow-node sp-flow-hub"><img src="/assets/brand/mark.png" alt="" width="44" height="38"><b>Brinderoz</b><span>Tudo em um lugar</span></div>
+<div class="sp-flow-out">${[["box", "Produção no Kanban e estoque de insumos"], ["chart", "Vendas e produtos"], ["wallet", "Financeiro e DRE"], ["trend", "Lucro final"]].map(([ic, t], i) => `<div class="sp-flow-tag" style="--i:${i}">${spIco(ic, 18)}${t}</div>`).join("")}</div>
+</div>
+</div></section>
+
+<section class="section section-mist" aria-labelledby="sp-feat-t"><div class="wrap">
+<div class="section-head"><h2 id="sp-feat-t">Tudo o que a integração com a Shopee faz por você</h2><p class="lead">Sem copiar pedido, sem somar taxa na calculadora, sem adivinhar se a venda deu lucro.</p></div>
+<div class="sp-feats" data-motion>${shopee.features.map(([ic, t, d], i) => `<article class="sp-feat" style="--i:${i}"><span class="sp-feat-ico">${spIco(ic, 24)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("")}</div>
+</div></section>
+
+<section class="section" aria-labelledby="sp-wf-t"><div class="wrap sp-split sp-split-wf">
+<div class="sp-copy">
+<span class="sp-badge sp-badge-soft">Lucro real</span>
+<h2 id="sp-wf-t">Quanto sobra de verdade em cada copo, camiseta ou peça 3D</h2>
+<p class="lead">O Brinderoz desconta do valor da venda a comissão e a taxa estimadas da Shopee, cupons, descontos e o custo do produto. O número que sobra é o seu lucro final.</p>
+${checks(["Taxa da Shopee estimada em cada pedido", "Cupons e descontos descontados automaticamente", "Custo da peça e dos insumos (tinta, papel, filamento) no cálculo", "Lucro final por venda e no total do mês"])}
+</div>
+${shopeeWaterfall()}
+</div></section>
+
+<section class="section section-navy" aria-labelledby="sp-steps-t"><div class="wrap">
+<div class="section-head"><h2 id="sp-steps-t">Comece em três passos</h2><p class="lead">A conexão é feita no próprio Brinderoz, em poucos minutos.</p></div>
+<ol class="sp-steps" data-motion>${shopee.steps.map(([t, d], i) => `<li style="--i:${i}"><span class="sp-step-n">${i + 1}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("")}</ol>
+</div></section>
+${faqBlock(shopee.faqs, "Dúvidas sobre a integração com a Shopee")}
+${ctaBlock("Venda personalizados na Shopee e veja o lucro de verdade", "Teste o Brinderoz por 20 dias, conecte a sua loja Shopee e acompanhe pedidos, produção, taxas e lucro dos seus copos, camisetas, papelaria, peças 3D e brindes no mesmo lugar.")}`;
+  return { path, html: layout({ path, title, description, keywords: ["integração Shopee", "vender personalizados na Shopee", "sistema para vender copos personalizados na Shopee", "ERP impressão 3D Shopee", "papelaria personalizada Shopee", "camisetas personalizadas Shopee", "ERP integrado com Shopee", "sistema para vender na Shopee", "importar pedidos Shopee", "taxa Shopee", "calcular lucro Shopee", "controle de vendas Shopee", "integração marketplace"], body,
+    ld: [pageLd(path, title, description), crumbLd(trail), SOFTWARE, faqLd(shopee.faqs, path)] }) };
+}
+
+const pages = [home(), ...segments.map(segmentPage), featuresPage(), plansPage(), fiscalPage(), shopeePage(), appPage()];
 for (const { path, html } of pages) {
   const file = path === "/" ? join(ROOT, "index.html") : join(ROOT, path, "index.html");
   mkdirSync(dirname(file), { recursive: true });

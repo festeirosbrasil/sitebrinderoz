@@ -77,6 +77,9 @@
   document.querySelectorAll(".reveal-bars").forEach(function (el) {
     if (revealIO) revealIO.observe(el); else el.classList.add("is-in");
   });
+  document.querySelectorAll("[data-shop-hub], [data-motion]").forEach(function (el) {
+    if (revealIO && !reduced) revealIO.observe(el); else el.classList.add("is-in");
+  });
 
   /* ---------- Sistema do hero: começa inclinado e endireita com a rolagem ---------- */
   var tiltEl = document.querySelector("[data-tilt]");

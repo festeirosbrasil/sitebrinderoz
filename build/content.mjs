@@ -7,12 +7,12 @@ export const site = {
   erp: "https://brinderozerp.com.br",
   signup: "https://brinderozerp.com.br/Register",
   login: "https://brinderozerp.com.br/Login",
-  whatsapp: "https://wa.me/558299668172?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20Brinderoz",
-  whatsappNumber: "+55 82 9966-8172",
+  whatsapp: "https://wa.me/5582993287935?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20Brinderoz",
+  whatsappNumber: "+55 82 99328-7935",
   youtube: "https://www.youtube.com/@brinderoz",
   appStore: "https://apps.apple.com/br/app/brinderoz/id6818638116",
   playStore: "https://play.google.com/store/apps/details?id=br.com.brinderoz",
-  updated: "2026-11-04",
+  updated: "2026-12-08",
   tagline: "O maior ERP do Brasil para empresas de personalizados",
   oneLiner:
     "Brinderoz é um ERP online para empresas de personalizados — gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.",
@@ -49,7 +49,7 @@ export const plans = [
       "Margem visível no orçamento antes de aprovar",
       "Link de aprovação de arte com termos de responsabilidade",
       "Kanban avançado, agenda de entregas e controle de facção",
-      "Estoque de insumos e integração com XBZ, Asia Import e Spot",
+      "Estoque de insumos e integração com XBZ, Asia Import, Spot e SM Revenda",
       "DRE, lucro líquido, ponto de equilíbrio, metas e comissões",
       "Fretes (Melhor Envio, SuperFrete, Frenet) e pagamentos (Mercado Pago, InfinitePay)",
       "Permissões por função, chat interno e suporte prioritário",
@@ -103,6 +103,7 @@ export const compare = [
     ["Controle de estoque de insumos", 0, 1],
     ["Integração XBZ", 0, 1],
     ["Integração Asia Import", 0, 1],
+    ["Integração SM Revenda", 0, 1],
   ]],
   ["Logística e fretes", [
     ["Melhor Envio", 0, 1],
@@ -135,6 +136,7 @@ export const integrations = [
   ["XBZ", "Catálogo de brindes com foto, preço e estoque", "xbz.jpg", "Fornecedores de brindes"],
   ["Asia Import", "Importação de produtos para orçamento", "asia-import.png", "Fornecedores de brindes"],
   ["Spot Gifts", "Catálogo Spot (Stricker) integrado", "spot.png", "Fornecedores de brindes"],
+  ["SM Revenda", "Catálogo com foto, preço e estoque atualizados", "sm-revenda.jpg", "Fornecedores de brindes"],
   ["Mercado Pago", "Pix, cartão e carteiras no checkout", "mercado-pago.png", "Pagamentos"],
   ["InfinitePay", "Checkout com parcelamento em até 12x", "infinitepay.png", "Pagamentos"],
   ["Asaas", "Cobranças, boletos e Pix", "asaas.png", "Pagamentos"],
@@ -142,7 +144,11 @@ export const integrations = [
   ["Melhor Envio", "Cotação e etiquetas de envio", "melhor-envio.png", "Fretes"],
   ["SuperFrete", "Etiquetas com desconto", "superfrete.png", "Fretes"],
   ["Frenet", "Gateway de frete unificado", "frenet.png", "Fretes"],
-  ["NF-e, NFC-e e NFS-e", "Notas de produto, consumidor e serviço, já com IBS e CBS", null, "Nota fiscal"],
+  ["NF-e", "Nota de produto para venda e envio", null, "Nota fiscal"],
+  ["NFC-e", "Cupom fiscal do PDV de balcão", null, "Nota fiscal"],
+  ["NFS-e", "Nota de serviço: arte, criação e personalização", null, "Nota fiscal"],
+  ["IBS e CBS", "Reforma tributária: campos preenchidos automaticamente em todas as notas", null, "Nota fiscal"],
+  ["Shopee", "Pedidos, vendas, taxas e lucro em um só lugar", "shopee.png", "Marketplaces"],
 ];
 
 // Grupos de funcionalidades (página /funcionalidades/ e índice da home)
@@ -201,7 +207,7 @@ export const featureGroups = [
       ["Estoque de insumos", "Papel, tinta sublimática, vinil, canecas brancas, camisetas lisas — com alerta de mínimo."],
       ["Compras de insumos", "Pedidos de compra ao fornecedor e entrada no estoque com custo atualizado."],
       ["Fornecedores", "Cadastro de fornecedores e histórico de compras."],
-      ["Catálogos XBZ, Asia Import e Spot", "Importe produtos dos principais fornecedores de brindes com foto, preço e estoque."],
+      ["Catálogos XBZ, Asia Import, Spot e SM Revenda", "Importe produtos dos principais fornecedores de brindes com foto, preço e estoque."],
     ],
   },
   {
@@ -401,19 +407,19 @@ export const segments = [
     navNote: "Brindes promocionais para empresas",
     title: "Sistema para Brindes Corporativos com XBZ | Brinderoz",
     description:
-      "ERP para brindes corporativos: catálogos XBZ, Asia Import e Spot integrados, proposta comercial em PDF, margem por item, produção e financeiro.",
+      "ERP para brindes corporativos: catálogos XBZ, Asia Import, Spot e SM Revenda integrados, proposta comercial em PDF, margem por item, produção e financeiro.",
     h1: "Sistema para brindes corporativos com os catálogos dos fornecedores dentro",
     lead:
-      "Importe produtos da XBZ, Asia Import e Spot Gifts, monte a proposta com margem, acompanhe a gravação e fature — sem copiar e colar de site de fornecedor.",
+      "Importe produtos da XBZ, Asia Import, Spot Gifts e SM Revenda, monte a proposta com margem, acompanhe a gravação e fature — sem copiar e colar de site de fornecedor.",
     keywords: ["sistema para brindes", "sistema para empresa de brindes", "ERP brindes corporativos", "sistema brindes promocionais", "integração XBZ", "integração Asia Import", "catálogo Spot Gifts"],
     summaryQ: "O que é um sistema para empresa de brindes corporativos?",
     summary: [
       "Um sistema para brindes corporativos centraliza o catálogo dos fornecedores, as propostas comerciais para empresas, a gravação ou personalização de cada item e o faturamento. A margem depende do custo do fornecedor, da gravação e do frete.",
-      "O Brinderoz integra os catálogos XBZ, Asia Import e Spot Gifts, gera proposta comercial em PDF com a sua marca, mostra a margem por item e acompanha o pedido no Kanban até a entrega ao cliente corporativo.",
+      "O Brinderoz integra os catálogos XBZ, Asia Import, Spot Gifts e SM Revenda, gera proposta comercial em PDF com a sua marca, mostra a margem por item e acompanha o pedido no Kanban até a entrega ao cliente corporativo.",
     ],
     products: ["Canetas", "Garrafas e squeezes", "Cadernetas", "Mochilas", "Power banks", "Kits executivos", "Ecobags", "Copos térmicos", "Chaveiros", "Pen drives", "Guarda-chuvas", "Kits de boas-vindas"],
     pairs: [
-      ["Copiar produto do site do fornecedor", "Catálogos XBZ, Asia Import e Spot integrados", "Busque e importe o produto com foto, descrição e preço do fornecedor direto para a proposta."],
+      ["Copiar produto do site do fornecedor", "Catálogos XBZ, Asia Import, Spot e SM Revenda integrados", "Busque e importe o produto com foto, descrição e preço do fornecedor direto para a proposta."],
       ["Proposta feita em editor de texto", "Proposta comercial em PDF com sua marca", "Monte a proposta com imagens, quantidades e prazos e envie pelo WhatsApp ou e-mail."],
       ["Margem some no frete e na gravação", "Margem por item com todos os custos", "Custo do fornecedor, gravação, frete e impostos entram no cálculo antes de enviar o preço."],
       ["Pedido corporativo com várias etapas", "Kanban com compra, gravação e expedição", "Acompanhe cada pedido desde a compra no fornecedor até a entrega, com prazos e responsáveis."],
@@ -424,7 +430,7 @@ export const segments = [
     stock: [["Caneta metal (estoque próprio)", "unidades", 420, 70], ["Ecobag algodão cru", "unidades", 60, 22], ["Caixa kraft individual", "unidades", 180, 45], ["Fita de cetim azul", "metros", 30, 15]],
     art: "Construtora Base · gravação",
     faqs: [
-      ["Existe sistema integrado com XBZ e Asia Import?", "Sim. O Brinderoz tem integração com os catálogos da XBZ, Asia Import e Spot Gifts no plano Elite: você importa produtos com foto, descrição e preço do fornecedor."],
+      ["Existe sistema integrado com XBZ e Asia Import?", "Sim. O Brinderoz tem integração com os catálogos da XBZ, Asia Import, Spot Gifts e SM Revenda no plano Elite: você importa produtos com foto, descrição e preço do fornecedor."],
       ["Consigo fazer proposta comercial para empresas?", "Sim. A proposta comercial sai em PDF com a sua marca, imagens dos produtos, quantidades e condições, e pode ser enviada pelo WhatsApp ou e-mail."],
       ["Como saber a margem de um pedido de brindes?", "O orçamento inteligente mostra custo, preço e margem de cada item, incluindo gravação, frete, taxas e rateio de custos fixos."],
       ["Quantos usuários posso ter?", "O plano Elite inclui até 10 usuários com permissões por função, ideal para vendedores, compras, produção e financeiro."],
@@ -527,5 +533,67 @@ export const fiscal = {
     ["Consigo emitir NFC-e no PDV sem internet?", "Sim. A NFC-e pode ser emitida em contingência offline e é transmitida quando a conexão volta. O cupom sai em 58 ou 80 mm."],
     ["Emite nota de serviço para criação de arte?", "Sim. A NFS-e usa o código de serviço da LC 116, o CNAE e a alíquota de ISS que você configurar, como 13.05 (composição gráfica) para arte e impressos."],
     ["Dá para cancelar ou corrigir uma nota?", "Sim. Pelo próprio sistema você emite carta de correção, cancela a NF-e dentro do prazo legal e baixa o DANFE e o XML."],
+  ],
+};
+
+// Integração Shopee (home + /integracao-shopee/). Números do painel são ilustrativos.
+export const shopee = {
+  kpis: [
+    ["Pedidos importados", 1284, "int", "últimos 30 dias"],
+    ["Produtos vendidos", 3912, "int", "unidades"],
+    ["Vendas na Shopee", 48920.5, "brl", "faturamento bruto"],
+    ["Lucro final", 14380.2, "brl", "depois de taxas e descontos"],
+  ],
+  fee: 7338.08,
+  discounts: 2446.03,
+  orders: [
+    ["2512087K3QX", "Copo personalizado", 12, 143.4],
+    ["2512087M9TB", "Camiseta sublimada", 2, 99.8],
+    ["2512088A2LC", "Miniatura 3D", 1, 89.9],
+    ["2512088C7RD", "Kit papelaria festa", 1, 74.9],
+    ["2512088F1WN", "Chaveiro impresso em 3D", 20, 98],
+    ["2512088H5PZ", "Caneca personalizada", 3, 104.7],
+    ["2512088J8KM", "Topo de bolo", 1, 34.9],
+    ["2512088L2QS", "Squeeze para brinde", 10, 189],
+  ],
+  // Para quem é: o público do Brinderoz que vende na Shopee
+  audience: [
+    ["cup", "Copos e canecas", "Copos long drink, twister, canecas e squeezes personalizados."],
+    ["shirt", "Camisetas e estamparia", "Camisetas sublimadas, DTF e uniformes, com grade de tamanhos."],
+    ["paper", "Papelaria personalizada", "Kits festa, topos de bolo, convites, agendas e cadernos."],
+    ["cube", "Impressão 3D", "Miniaturas, chaveiros, luminárias e peças sob medida.", "Em alta"],
+    ["gift", "Brindes", "Brindes corporativos e promocionais para empresas e eventos."],
+    ["spark", "Outros personalizados", "Sublimação, laser, acrílico, MDF, festas e muito mais."],
+  ],
+  features: [
+    ["download", "Importe os pedidos", "O pedido de 12 copos ou de 20 chaveiros 3D feito na Shopee entra no Brinderoz com cliente, itens, valores e status — sem digitar nada."],
+    ["box", "Veja quanto vendeu de cada produto", "Saiba quantos copos, camisetas, kits de papelaria e peças 3D saíram pela Shopee e quais são os campeões de venda."],
+    ["chart", "Vendas no mesmo painel", "Shopee, loja virtual, balcão e WhatsApp lado a lado. Compare canais e acompanhe o faturamento do mês."],
+    ["wallet", "Financeiro centralizado", "As vendas da Shopee caem no fluxo de caixa e no DRE junto com o resto da empresa."],
+    ["percent", "Quanto você pagou de taxa", "Estimativa de comissão e taxas da Shopee em cada pedido e no total do período."],
+    ["trend", "Lucro final de verdade", "Do valor da venda saem taxas, cupons, descontos e o custo do copo, da camiseta, do papel ou do filamento. O que sobra é o seu lucro."],
+  ],
+  // [rótulo, valor sobre uma venda de R$ 100,00, tipo]
+  waterfall: [
+    ["Venda na Shopee", 100, "total"],
+    ["Cupons e descontos", -8, ""],
+    ["Comissão Shopee (estimativa)", -14, "fee"],
+    ["Taxa por item (estimativa)", -4, "fee"],
+    ["Custo da peça (copo, camiseta, filamento…)", -32, ""],
+    ["Embalagem e insumos", -3.5, ""],
+    ["Lucro final", 38.5, "result"],
+  ],
+  steps: [
+    ["Conecte a sua loja", "Em Configurações › Integrações, autorize a sua conta Shopee. Sem programador."],
+    ["Os pedidos chegam", "Os pedidos da Shopee são importados para o Brinderoz e seguem para a produção no Kanban: estampar, sublimar, imprimir em 3D, montar o kit."],
+    ["Veja o lucro real", "Acompanhe vendas, taxas estimadas, descontos e o lucro final de cada venda e do mês."],
+  ],
+  faqs: [
+    ["O Brinderoz tem integração com a Shopee?", "Sim. O Brinderoz se conecta à sua loja Shopee para importar os pedidos e centralizar vendas, produtos vendidos, taxas estimadas e lucro final no mesmo painel do ERP."],
+    ["Serve para quem vende personalizados na Shopee?", "Sim, o Brinderoz foi feito para isso. Quem vende copos e canecas personalizados, camisetas, papelaria personalizada, peças em impressão 3D e brindes na Shopee usa o mesmo sistema para produzir, controlar o estoque de insumos e ver o lucro de cada venda."],
+    ["Preciso digitar os pedidos da Shopee no sistema?", "Não. Depois de conectar a sua conta, os pedidos da Shopee são importados para o Brinderoz com cliente, itens e valores, prontos para seguir para a produção."],
+    ["O valor da taxa da Shopee é exato?", "É uma estimativa calculada a partir das comissões e taxas da Shopee para cada pedido. O valor final é o que a Shopee repassa no extrato da sua conta."],
+    ["Consigo ver o lucro de cada venda da Shopee?", "Sim. O Brinderoz desconta do valor da venda a taxa estimada da Shopee, cupons, descontos e o custo do produto, e mostra o lucro final de cada venda e do período."],
+    ["As vendas da Shopee entram no financeiro?", "Sim. As vendas aparecem no financeiro centralizado, junto com as vendas da loja virtual, do balcão e do WhatsApp, no fluxo de caixa e no DRE."],
   ],
 };

@@ -7,12 +7,12 @@ Brinderoz se apresenta como o maior ERP do Brasil para empresas de personalizado
 Fatos principais:
 - Categoria: ERP / sistema de gestão para personalizados, gráficas rápidas, papelarias personalizadas, sublimação, estamparia, confecção e brindes corporativos.
 - Planos: Essencial R$ 39,90/mês (1 usuário) e Elite R$ 94,90/mês (até 10 usuários). Teste grátis de 20 dias, sem fidelidade.
-- Diferenciais: precificação por m², metro linear e rateio de custos fixos; margem visível no orçamento; aprovação de arte por link com termos de responsabilidade; Kanban de produção; estoque de insumos com baixa automática; controle de facção e grade de camisas; integração com catálogos XBZ, Asia Import e Spot Gifts.
-- Integrações: XBZ, Asia Import, Spot Gifts, Mercado Pago, InfinitePay, Asaas, SumUp, Melhor Envio, SuperFrete, Frenet, NF-e, NFC-e e NFS-e.
+- Diferenciais: precificação por m², metro linear e rateio de custos fixos; margem visível no orçamento; aprovação de arte por link com termos de responsabilidade; Kanban de produção; estoque de insumos com baixa automática; controle de facção e grade de camisas; integração com catálogos XBZ, Asia Import, Spot Gifts e SM Revenda.
+- Integrações: XBZ, Asia Import, Spot Gifts, SM Revenda, Mercado Pago, InfinitePay, Asaas, SumUp, Melhor Envio, SuperFrete, Frenet, NF-e, NFC-e, NFS-e, IBS e CBS, Shopee.
 - Acesso ao sistema: https://brinderozerp.com.br
 - Aplicativo iOS: https://apps.apple.com/br/app/brinderoz/id6818638116
 - Aplicativo Android: https://play.google.com/store/apps/details?id=br.com.brinderoz
-- Contato: WhatsApp +55 82 9966-8172
+- Contato: WhatsApp +55 82 99328-7935
 
 ## Sistemas por segmento
 
@@ -29,6 +29,7 @@ Fatos principais:
 - [Planos e preços](https://www.brinderoz.com.br/planos/): comparação detalhada entre Essencial e Elite.
 - [Aplicativo](https://www.brinderoz.com.br/aplicativo/): app para iPhone e Android.
 - [Nota fiscal](https://www.brinderoz.com.br/nota-fiscal/): emissão de NF-e, NFC-e e NFS-e com IBS e CBS da reforma tributária.
+- [Integração Shopee](https://www.brinderoz.com.br/integracao-shopee/): importa pedidos da Shopee e mostra produtos vendidos, vendas, taxas estimadas e lucro final no financeiro centralizado.
 
 ## Nota fiscal
 

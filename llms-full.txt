@@ -1,4 +1,4 @@
-# Brinderoz — conteúdo completo do site (atualizado em 2026-11-04)
+# Brinderoz — conteúdo completo do site (atualizado em 2026-12-08)
 
 Brinderoz é um ERP online para empresas de personalizados — gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.
 
@@ -47,7 +47,7 @@ Para operações com equipe, produção em etapas e várias formas de venda.
 - Margem visível no orçamento antes de aprovar
 - Link de aprovação de arte com termos de responsabilidade
 - Kanban avançado, agenda de entregas e controle de facção
-- Estoque de insumos e integração com XBZ, Asia Import e Spot
+- Estoque de insumos e integração com XBZ, Asia Import, Spot e SM Revenda
 - DRE, lucro líquido, ponto de equilíbrio, metas e comissões
 - Fretes (Melhor Envio, SuperFrete, Frenet) e pagamentos (Mercado Pago, InfinitePay)
 - Permissões por função, chat interno e suporte prioritário
@@ -95,6 +95,7 @@ BrinderozSHOP (catálogo online e loja virtual) é adicional nos dois planos. NF
 - Controle de estoque de insumos: Essencial não; Elite sim
 - Integração XBZ: Essencial não; Elite sim
 - Integração Asia Import: Essencial não; Elite sim
+- Integração SM Revenda: Essencial não; Elite sim
 #### Logística e fretes
 - Melhor Envio: Essencial não; Elite sim
 - SuperFrete: Essencial não; Elite sim
@@ -158,7 +159,7 @@ Produto acabado e matéria-prima no mesmo lugar, com baixa automática quando o 
 - **Estoque de insumos**: Papel, tinta sublimática, vinil, canecas brancas, camisetas lisas — com alerta de mínimo.
 - **Compras de insumos**: Pedidos de compra ao fornecedor e entrada no estoque com custo atualizado.
 - **Fornecedores**: Cadastro de fornecedores e histórico de compras.
-- **Catálogos XBZ, Asia Import e Spot**: Importe produtos dos principais fornecedores de brindes com foto, preço e estoque.
+- **Catálogos XBZ, Asia Import, Spot e SM Revenda**: Importe produtos dos principais fornecedores de brindes com foto, preço e estoque.
 
 ### Financeiro
 Quanto entrou, quanto falta receber e quanto sobrou de verdade no fim do mês.
@@ -332,15 +333,15 @@ Sim. Com o BrinderozSHOP (adicional), você tem catálogo online e loja virtual 
 ## Sistema para brindes corporativos com os catálogos dos fornecedores dentro
 URL: https://www.brinderoz.com.br/sistema-para-brindes/
 
-Importe produtos da XBZ, Asia Import e Spot Gifts, monte a proposta com margem, acompanhe a gravação e fature — sem copiar e colar de site de fornecedor.
+Importe produtos da XBZ, Asia Import, Spot Gifts e SM Revenda, monte a proposta com margem, acompanhe a gravação e fature — sem copiar e colar de site de fornecedor.
 
 ### O que é um sistema para empresa de brindes corporativos?
 Um sistema para brindes corporativos centraliza o catálogo dos fornecedores, as propostas comerciais para empresas, a gravação ou personalização de cada item e o faturamento. A margem depende do custo do fornecedor, da gravação e do frete.
 
-O Brinderoz integra os catálogos XBZ, Asia Import e Spot Gifts, gera proposta comercial em PDF com a sua marca, mostra a margem por item e acompanha o pedido no Kanban até a entrega ao cliente corporativo.
+O Brinderoz integra os catálogos XBZ, Asia Import, Spot Gifts e SM Revenda, gera proposta comercial em PDF com a sua marca, mostra a margem por item e acompanha o pedido no Kanban até a entrega ao cliente corporativo.
 
 ### Problemas resolvidos
-- Copiar produto do site do fornecedor → Catálogos XBZ, Asia Import e Spot integrados: Busque e importe o produto com foto, descrição e preço do fornecedor direto para a proposta.
+- Copiar produto do site do fornecedor → Catálogos XBZ, Asia Import, Spot e SM Revenda integrados: Busque e importe o produto com foto, descrição e preço do fornecedor direto para a proposta.
 - Proposta feita em editor de texto → Proposta comercial em PDF com sua marca: Monte a proposta com imagens, quantidades e prazos e envie pelo WhatsApp ou e-mail.
 - Margem some no frete e na gravação → Margem por item com todos os custos: Custo do fornecedor, gravação, frete e impostos entram no cálculo antes de enviar o preço.
 - Pedido corporativo com várias etapas → Kanban com compra, gravação e expedição: Acompanhe cada pedido desde a compra no fornecedor até a entrega, com prazos e responsáveis.
@@ -350,7 +351,7 @@ Canetas, Garrafas e squeezes, Cadernetas, Mochilas, Power banks, Kits executivos
 
 ### Perguntas frequentes
 **Existe sistema integrado com XBZ e Asia Import?**
-Sim. O Brinderoz tem integração com os catálogos da XBZ, Asia Import e Spot Gifts no plano Elite: você importa produtos com foto, descrição e preço do fornecedor.
+Sim. O Brinderoz tem integração com os catálogos da XBZ, Asia Import, Spot Gifts e SM Revenda no plano Elite: você importa produtos com foto, descrição e preço do fornecedor.
 
 **Consigo fazer proposta comercial para empresas?**
 Sim. A proposta comercial sai em PDF com a sua marca, imagens dos produtos, quantidades e condições, e pode ser enviada pelo WhatsApp ou e-mail.
@@ -439,6 +440,48 @@ Sim. A NFS-e usa o código de serviço da LC 116, o CNAE e a alíquota de ISS qu
 
 **Dá para cancelar ou corrigir uma nota?**
 Sim. Pelo próprio sistema você emite carta de correção, cancela a NF-e dentro do prazo legal e baixa o DANFE e o XML.
+
+---
+
+## Integração Shopee
+URL: https://www.brinderoz.com.br/integracao-shopee/
+
+### Importe os pedidos
+O pedido de 12 copos ou de 20 chaveiros 3D feito na Shopee entra no Brinderoz com cliente, itens, valores e status — sem digitar nada.
+
+### Veja quanto vendeu de cada produto
+Saiba quantos copos, camisetas, kits de papelaria e peças 3D saíram pela Shopee e quais são os campeões de venda.
+
+### Vendas no mesmo painel
+Shopee, loja virtual, balcão e WhatsApp lado a lado. Compare canais e acompanhe o faturamento do mês.
+
+### Financeiro centralizado
+As vendas da Shopee caem no fluxo de caixa e no DRE junto com o resto da empresa.
+
+### Quanto você pagou de taxa
+Estimativa de comissão e taxas da Shopee em cada pedido e no total do período.
+
+### Lucro final de verdade
+Do valor da venda saem taxas, cupons, descontos e o custo do copo, da camiseta, do papel ou do filamento. O que sobra é o seu lucro.
+
+### Perguntas frequentes
+**O Brinderoz tem integração com a Shopee?**
+Sim. O Brinderoz se conecta à sua loja Shopee para importar os pedidos e centralizar vendas, produtos vendidos, taxas estimadas e lucro final no mesmo painel do ERP.
+
+**Serve para quem vende personalizados na Shopee?**
+Sim, o Brinderoz foi feito para isso. Quem vende copos e canecas personalizados, camisetas, papelaria personalizada, peças em impressão 3D e brindes na Shopee usa o mesmo sistema para produzir, controlar o estoque de insumos e ver o lucro de cada venda.
+
+**Preciso digitar os pedidos da Shopee no sistema?**
+Não. Depois de conectar a sua conta, os pedidos da Shopee são importados para o Brinderoz com cliente, itens e valores, prontos para seguir para a produção.
+
+**O valor da taxa da Shopee é exato?**
+É uma estimativa calculada a partir das comissões e taxas da Shopee para cada pedido. O valor final é o que a Shopee repassa no extrato da sua conta.
+
+**Consigo ver o lucro de cada venda da Shopee?**
+Sim. O Brinderoz desconta do valor da venda a taxa estimada da Shopee, cupons, descontos e o custo do produto, e mostra o lucro final de cada venda e do período.
+
+**As vendas da Shopee entram no financeiro?**
+Sim. As vendas aparecem no financeiro centralizado, junto com as vendas da loja virtual, do balcão e do WhatsApp, no fluxo de caixa e no DRE.
 
 ---
 

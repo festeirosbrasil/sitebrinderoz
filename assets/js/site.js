@@ -19,6 +19,8 @@
       var open = toggle.getAttribute("aria-expanded") !== "true";
       toggle.setAttribute("aria-expanded", String(open));
       header.classList.toggle("menu-open", open);
+      doc.classList.toggle("no-scroll", open);
+      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
     });
 
     header.querySelectorAll(".nav-trigger").forEach(function (btn) {
@@ -72,7 +74,7 @@
   }, { threshold: 0.35 }) : null;
 
   document.querySelectorAll(".hero-stage").forEach(function (el) {
-    requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add("is-in"); }); });
+    requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add("is-in"); var d = el.querySelector(".device-wrap"); if (d) d.classList.add("is-in"); }); });
   });
   document.querySelectorAll(".reveal-bars").forEach(function (el) {
     if (revealIO) revealIO.observe(el); else el.classList.add("is-in");
@@ -99,6 +101,106 @@
       if (!ticking) { ticking = true; requestAnimationFrame(applyTilt); }
     }, { passive: true });
     window.addEventListener("resize", applyTilt);
+  }
+
+  /* ---------- Entrada suave dos blocos ---------- */
+  var soft = document.querySelectorAll(".section-head, .segments > li, .news > li, .plans > .plan, .pair, .posts > li, .int-group, .faq, .cta-band, .shop-model, .shop-hub-copy, .tour, .apps-copy, .feat-list > li, .summary");
+  if (!reduced && "IntersectionObserver" in window) {
+    var softIO = new IntersectionObserver(function (entries) {
+      var n = 0;
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.style.setProperty("--d", Math.min(n++, 6) * 70 + "ms");
+        en.target.classList.add("on");
+        softIO.unobserve(en.target);
+      });
+    }, { threshold: 0.05, rootMargin: "0px 0px -6% 0px" });
+    soft.forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add("rise");
+      softIO.observe(el);
+    });
+  }
+
+  /* ---------- Passo a passo em abas ---------- */
+  document.querySelectorAll("[data-tour]").forEach(function (root) {
+    var tabs = Array.prototype.slice.call(root.querySelectorAll("[role=tab]"));
+    var panels = Array.prototype.slice.call(root.querySelectorAll(".tour-panel"));
+    var cur = 0, auto = !reduced, timer = null, seen = false;
+    root.classList.add("is-live");
+    var show = function (i, focus) {
+      cur = i;
+      tabs.forEach(function (t, k) {
+        t.setAttribute("aria-selected", String(k === i));
+        t.tabIndex = k === i ? 0 : -1;
+        panels[k].classList.toggle("is-on", k === i);
+      });
+      if (focus) tabs[i].focus();
+      var bars = panels[i].querySelector(".reveal-bars");
+      if (bars) { bars.classList.add("is-in"); bars.querySelectorAll("[data-count-to]").forEach(countUp); }
+    };
+    var plan = function () {
+      clearTimeout(timer);
+      root.classList.toggle("is-auto", auto && seen);
+      if (auto && seen) timer = setTimeout(function () { show((cur + 1) % tabs.length); plan(); }, 6500);
+    };
+    var stop = function () { auto = false; plan(); };
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { stop(); show(i); });
+      t.addEventListener("keydown", function (e) {
+        var k = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
+        if (!k) return;
+        e.preventDefault(); stop(); show((i + k + tabs.length) % tabs.length, true);
+      });
+    });
+    root.querySelector(".tour-panels").addEventListener("pointerdown", stop);
+    root.addEventListener("focusin", function (e) { if (e.target.matches("input")) stop(); });
+    show(0);
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; plan(); }, { threshold: 0.3 }).observe(root);
+  });
+
+  /* ---------- Planos no celular: lista recolhida e tabela de um plano por vez ---------- */
+  if (window.matchMedia("(max-width: 760px)").matches) {
+    document.querySelectorAll(".plans:not(.plans-home) .plan-more").forEach(function (d) { d.open = false; });
+  }
+  var pick = document.querySelector("[data-cmp-pick]");
+  if (pick) {
+    var table = document.querySelector(".compare");
+    var applyPick = function () {
+      var col = parseInt(pick.value, 10) + 1;
+      table.querySelectorAll("tr").forEach(function (tr) {
+        if (tr.cells.length < 3) return;
+        for (var i = 1; i < tr.cells.length; i++) tr.cells[i].classList.toggle("is-pick", i === col);
+      });
+    };
+    pick.addEventListener("change", applyPick);
+    applyPick();
+    table.classList.add("has-pick");
+    // No celular, cada área abre e fecha; a primeira começa aberta.
+    if (window.matchMedia("(max-width: 760px)").matches) {
+      Array.prototype.forEach.call(table.tBodies, function (tb, i) {
+        var span = tb.querySelector(".cmp-area span");
+        if (!span) return;
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = span.textContent;
+        span.replaceWith(b);
+        var set = function (open) { tb.classList.toggle("is-closed", !open); b.setAttribute("aria-expanded", String(open)); };
+        b.addEventListener("click", function () { set(tb.classList.contains("is-closed")); });
+        set(i === 0);
+      });
+    }
+  }
+
+  /* ---------- Barra de ação no celular: some perto do topo e da chamada final ---------- */
+  var dock = document.querySelector("[data-dock]");
+  if (dock && "IntersectionObserver" in window) {
+    var perto = new Set();
+    var dockIO = new IntersectionObserver(function (en) {
+      en.forEach(function (e) { if (e.isIntersecting) perto.add(e.target); else perto.delete(e.target); });
+      dock.classList.toggle("is-on", perto.size === 0);
+    });
+    document.querySelectorAll(".hero .btn-row, .tp .btn-row, .hero-plain, .cta-band, .site-footer").forEach(function (el) { dockIO.observe(el); });
   }
 
   /* ---------- Simulador de margem do orçamento ---------- */
@@ -221,6 +323,16 @@
         if (en[0].isIntersecting && !started) { started = true; run(current); obs.disconnect(); }
       }, { threshold: 0.35 }).observe(root);
     } else { run(current); }
+  });
+
+  /* ---------- Cenas em passos (mascote e produção com celular) ---------- */
+  document.querySelectorAll("[data-passos]").forEach(function (el) {
+    var n = parseInt(el.getAttribute("data-passos"), 10), vis = true;
+    if (reduced) { el.setAttribute("data-passo", n - 1); return; }
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (en) { vis = en[0].isIntersecting; }, { threshold: 0.2 }).observe(el);
+    setInterval(function () {
+      if (vis && !document.hidden) el.setAttribute("data-passo", (parseInt(el.getAttribute("data-passo"), 10) + 1) % n);
+    }, 2600);
   });
 
   /* ---------- Kanban de produção em movimento ---------- */

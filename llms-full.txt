@@ -1,6 +1,6 @@
-# Brinderoz — conteúdo completo do site (atualizado em 2026-12-08)
+# Brinderoz, conteúdo completo do site (atualizado em 2026-12-29)
 
-Brinderoz é um ERP online para empresas de personalizados — gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.
+Brinderoz é um ERP online para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia, gravação a laser, impressão 3D e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.
 
 Site: https://www.brinderoz.com.br · Sistema: https://brinderozerp.com.br
 
@@ -10,111 +10,183 @@ Site: https://www.brinderoz.com.br · Sistema: https://brinderozerp.com.br
 ## Perguntas frequentes
 
 ### O que é o Brinderoz?
-O Brinderoz é um ERP online brasileiro para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia e brindes corporativos. Ele reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP.
+O Brinderoz é um ERP online brasileiro para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia, gravação a laser, impressão 3D e brindes corporativos. Ele reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP.
 
-### Quanto custa o Brinderoz?
-O plano Essencial custa R$ 39,90 por mês para 1 usuário. O plano Elite custa R$ 94,90 por mês para até 10 usuários, com precificação avançada, estoque de insumos, integrações e DRE. Não há fidelidade e o teste é grátis por 20 dias.
+### O teste é grátis de verdade?
+Sim. São 20 dias grátis, sem cadastrar cartão e sem agendar demonstração. Você cria a conta e já começa a cadastrar produtos, orçamentos e pedidos.
 
-### Tem aplicativo para celular?
-Sim. O Brinderoz tem aplicativo oficial na App Store (iPhone e iPad) e no Google Play (Android), além do acesso pelo navegador em qualquer computador.
+### Preciso falar com um vendedor para testar?
+Não. O cadastro é feito por você, na hora. Se quiser ajuda para começar, o suporte atende pelo WhatsApp.
 
-### Preciso instalar alguma coisa?
-Não. O Brinderoz é 100% online. Você acessa pelo navegador ou pelo aplicativo, e os dados ficam salvos na nuvem.
+### O que acontece quando os 20 dias terminam?
+Você escolhe um plano para continuar usando e segue na mesma conta, com o que já cadastrou. Nada é cobrado automaticamente, porque o teste não pede cartão.
 
-### Consigo migrar da planilha ou de outro sistema?
-Sim. É possível importar produtos por planilha, fazer cadastro em massa e migrar dados de outro ERP. No plano Elite o onboarding é guiado.
+### Tem contrato de fidelidade?
+Não. Os planos são mensais, sem contrato de fidelidade e sem multa. Você pode cancelar quando quiser.
+
+### O Brinderoz serve para o meu tipo de negócio?
+Se você produz sob encomenda, sim. As etapas da produção, os produtos e os insumos são configuráveis, então o sistema atende também bordado, serigrafia, comunicação visual, convites, embalagens e outros negócios de personalizados.
+
+### Meu cliente precisa baixar aplicativo ou criar conta para aprovar a arte?
+Não. Ele abre um link no celular, confere a arte e aprova ou pede ajuste. Pelo mesmo caminho ele envia a lista de nomes e acompanha o pedido.
+
+### Consigo trazer meus produtos e clientes de uma planilha?
+Sim. Você importa produtos e clientes por planilha, faz cadastro em massa e pode migrar dados de outro sistema.
+
+### Minha equipe pode usar junto?
+Sim. Cada pessoa tem o próprio acesso, com permissões por função. A quantidade vai de 1 a 40 usuários, conforme o plano.
+
+### Funciona no celular?
+Sim. O Brinderoz tem aplicativo para iPhone, iPad e Android e também abre no navegador de qualquer computador, sem instalar nada.
 
 ### Como funciona o suporte?
-O suporte é feito por pessoas, pelo WhatsApp. No plano Elite o atendimento é prioritário e inclui onboarding guiado.
+O suporte é feito por pessoas, pelo WhatsApp.
 
 ---
 
 ## Planos
 
-### Essencial — R$ 39,90/mês (1 usuário)
-Para quem produz sozinho ou está começando a sair da planilha.
+### Básico — R$ 49/mês (1 usuário)
+Para quem produz sozinho e quer sair da planilha.
 - Pedidos, orçamentos e clientes
-- Orçamento em PDF enviado pelo WhatsApp
 - PDV para venda no balcão
-- Kanban de produção com prazo e status
-- Contas a pagar e receber, fluxo de caixa e lucro bruto
-- Suporte humano pelo WhatsApp
+- Painel de produção e agenda
+- Estoque de produtos e caixa
 
-### Elite — R$ 94,90/mês (até 10 usuários)
-Para operações com equipe, produção em etapas e várias formas de venda.
-- Tudo do Essencial
-- Precificação por m², metro linear e rateio de custos fixos
-- Margem visível no orçamento antes de aprovar
-- Link de aprovação de arte com termos de responsabilidade
-- Kanban avançado, agenda de entregas e controle de facção
-- Estoque de insumos e integração com XBZ, Asia Import, Spot e SM Revenda
-- DRE, lucro líquido, ponto de equilíbrio, metas e comissões
-- Fretes (Melhor Envio, SuperFrete, Frenet) e pagamentos (Mercado Pago, InfinitePay)
-- Permissões por função, chat interno e suporte prioritário
+### Plus — R$ 84/mês (até 3 usuários)
+Para vender online e emitir nota fiscal.
+- Tudo do Básico
+- Loja virtual e nota fiscal
+- Preço por m², faixa e insumos
+- Aprovação de arte e fluxo de caixa
 
-BrinderozSHOP (catálogo online e loja virtual) é adicional nos dois planos. NF-e contratada à parte, a partir de R$ 13/mês.
+### Intermediário — R$ 109/mês (até 5 usuários)
+Para ter controle completo da operação.
+- Tudo do Plus
+- DRE e lucro líquido do pedido
+- Catálogos XBZ, Asia Import e outros
+- Controle de facção e retrabalhos
+
+### Crescimento — R$ 149/mês (até 8 usuários)
+Para equipes que vendem em vários canais.
+- Tudo do Intermediário
+- Integração com Shopee
+- Integração com Mercado Livre
+- Chat interno da equipe
+
+### Avançado — R$ 199/mês (até 10 usuários)
+Para operações maiores, com mais volume.
+- Todos os recursos do Brinderoz
+- 1,5 GB para dados
+- 15 GB para arquivos
+
+### Master — R$ 269/mês (até 14 usuários)
+Para empresas com várias frentes de venda.
+- Todos os recursos do Brinderoz
+- 2 GB para dados
+- 20 GB para arquivos
+
+### Enterprise — R$ 399/mês (até 20 usuários)
+Para grandes produções.
+- Todos os recursos do Brinderoz
+- 3 GB para dados
+- 30 GB para arquivos
+
+### Enterprise 2 — R$ 790/mês (até 40 usuários)
+Para o maior volume de operação.
+- Todos os recursos do Brinderoz
+- 10 GB para dados
+- 100 GB para arquivos
+
+Loja virtual BrinderozSHOP e nota fiscal inclusas a partir do plano Plus. Shopee e Mercado Livre a partir do Crescimento.
 
 ### Comparativo
-#### Vendas e pedidos
-- Pedidos, orçamentos e clientes: Essencial sim; Elite sim
-- Orçamento em PDF pelo WhatsApp: Essencial sim; Elite sim
-- PDV no balcão: Essencial sim; Elite sim
-- PIX, parcelas e link de aprovação: Essencial sim; Elite sim
-- Balcão de retirada: Essencial não; Elite sim
-- Margem visível antes de aprovar: Essencial não; Elite sim
-- Link de aprovação e solicitação de arte: Essencial não; Elite sim
-- Disparo de WhatsApp de contato: Essencial não; Elite sim
-- Margem, CPV e outros custos no pedido: Essencial não; Elite sim
-#### Produção
-- Kanban simples: Essencial sim; Elite sim
-- Prazo, status e responsável por pedido: Essencial sim; Elite sim
-- Kanban avançado: Essencial não; Elite sim
-- Controle de facção: Essencial não; Elite sim
-- Arte avulsa: Essencial não; Elite sim
-- Termos de aprovação de arte: Essencial não; Elite sim
-- Agenda de entregas e eventos: Essencial não; Elite sim
+#### Limites
+- Produtos: Básico 250; Plus 500; Intermediário 1.000; Crescimento 1.500; Avançado 2.500; Master 3.500; Enterprise 5.000; Enterprise 2 10.000
+- Notas fiscais por mês: Básico não; Plus 20; Intermediário 50; Crescimento 150; Avançado 250; Master 400; Enterprise 900; Enterprise 2 2.000
+- Usuários: Básico 1; Plus 3; Intermediário 5; Crescimento 8; Avançado 10; Master 14; Enterprise 20; Enterprise 2 40
+- Espaço para dados: Básico 200 MB; Plus 400 MB; Intermediário 800 MB; Crescimento 1 GB; Avançado 1,5 GB; Master 2 GB; Enterprise 3 GB; Enterprise 2 10 GB
+- Espaço para arquivos: Básico 5 GB; Plus 8 GB; Intermediário 10 GB; Crescimento 12 GB; Avançado 15 GB; Master 20 GB; Enterprise 30 GB; Enterprise 2 100 GB
+#### Vendas
+- Pedidos: todos os planos
+- Orçamentos: todos os planos
+- PDV: todos os planos
+- Relatórios do PDV: todos os planos
+- Clientes: todos os planos
+- Fornecedores: todos os planos
+- Relatório por vendedor: a partir do Plus
+- Faturamento por região: a partir do Intermediário
+- Lucro líquido do pedido: a partir do Intermediário
+#### Loja virtual
+- Loja virtual: a partir do Plus
+- Pagamentos na loja: a partir do Plus
+- Formas de envio: a partir do Plus
+- Banners: a partir do Plus
+- Cupons de desconto: a partir do Plus
+- Pedido pelo WhatsApp: a partir do Plus
+- Domínio próprio: a partir do Plus
+- Promoções: a partir do Intermediário
+- Oferta relâmpago: a partir do Intermediário
+- XBZ, Asia, SPOT e outros: a partir do Intermediário
+#### Produtos
+- Preço único: todos os planos
+- Variações: todos os planos
+- Controle de estoque: todos os planos
+- Categorias: todos os planos
+- Preço por faixa: a partir do Plus
+- Preço por quantidade: a partir do Plus
+- Preço por pacote: a partir do Plus
+- Venda por m²: a partir do Plus
+- Venda por metro linear: a partir do Plus
+- Composição do produto: a partir do Plus
+- Calculadora de sublimação: a partir do Plus
+- Compras de insumos: a partir do Plus
+- Inteligência de produtos: a partir do Intermediário
 #### Financeiro
-- Contas a pagar e a receber: Essencial sim; Elite sim
-- Fluxo de caixa: Essencial sim; Elite sim
-- Lucro bruto: Essencial sim; Elite sim
-- Lucro líquido: Essencial não; Elite sim
-- DRE automática completa: Essencial não; Elite sim
-- Ponto de equilíbrio: Essencial não; Elite sim
-- Metas e comissões: Essencial não; Elite sim
-- Dashboard executivo em tempo real: Essencial não; Elite sim
-#### Precificação e inteligência
-- Precificação básica por produto: Essencial sim; Elite sim
-- Precificação avançada (m², linear, rateio): Essencial não; Elite sim
-- Margem no orçamento inteligente: Essencial não; Elite sim
-- Ranking de rentabilidade: Essencial não; Elite sim
-- Inteligência de produtos: Essencial não; Elite sim
-#### Produtos, estoque e compras
-- Cadastro de produtos e insumos: Essencial sim; Elite sim
-- Controle de estoque de produtos: Essencial sim; Elite sim
-- Compras e fornecedores: Essencial sim; Elite sim
-- Controle de estoque de insumos: Essencial não; Elite sim
-- Integração XBZ: Essencial não; Elite sim
-- Integração Asia Import: Essencial não; Elite sim
-- Integração SM Revenda: Essencial não; Elite sim
-#### Logística e fretes
-- Melhor Envio: Essencial não; Elite sim
-- SuperFrete: Essencial não; Elite sim
-- Frenet: Essencial não; Elite sim
-#### Pagamentos
-- Mercado Pago: Essencial não; Elite sim
-- InfinitePay: Essencial não; Elite sim
-- Demais integrações: Essencial não; Elite sim
-#### Loja e fiscal
-- BrinderozSHOP (catálogo online e loja virtual, adicional): Essencial sim; Elite sim
-- Emissão de NF-e (à parte, a partir de R$ 13/mês): Essencial sim; Elite sim
-#### Equipe e segurança
-- Usuários inclusos: Essencial 1; Elite Até 10
-- Permissões por função: Essencial não; Elite sim
-- Chat interno entre usuários: Essencial não; Elite sim
-#### Suporte
-- Suporte pelo WhatsApp: Essencial sim; Elite sim
-- Suporte prioritário: Essencial não; Elite sim
-- Onboarding guiado: Essencial não; Elite sim
+- Lançamentos: todos os planos
+- Caixa: todos os planos
+- Recibo: todos os planos
+- Configuração de custos: a partir do Plus
+- Fluxo de caixa: a partir do Plus
+- Folha de pagamento: a partir do Plus
+- Conciliação bancária: a partir do Intermediário
+- DRE gerencial: a partir do Intermediário
+- Ponto de equilíbrio: a partir do Intermediário
+- Ponto de crescimento: a partir do Intermediário
+#### Produção
+- Painel de produção: todos os planos
+- Agenda: todos os planos
+- Calendário de produção: a partir do Plus
+- Criação de arte: a partir do Plus
+- Arte avulsa: a partir do Plus
+- Termos de aprovação: a partir do Plus
+- Grades de camisas: a partir do Plus
+- Retrabalhos: a partir do Intermediário
+- Controle de facção: a partir do Intermediário
+#### Entrega
+- Balcões de retirada: todos os planos
+- Cotação de frete: a partir do Plus
+#### Equipe e divulgação
+- Marketing e fidelidade: a partir do Intermediário
+- Chat interno: a partir do Crescimento
+#### Integrações
+- BrinderozChat: todos os planos
+- Nota Fiscal: a partir do Plus
+- SuperFrete: a partir do Plus
+- Melhor Envio: a partir do Plus
+- Frenet: a partir do Plus
+- Mercado Pago: a partir do Plus
+- InfinitePay: a partir do Plus
+- SumUp: a partir do Plus
+- Asaas: a partir do Plus
+- Pagar.me: a partir do Plus
+- XBZ Brindes: a partir do Intermediário
+- Asia Import: a partir do Intermediário
+- SPOT: a partir do Intermediário
+- SM Revenda: a partir do Intermediário
+- Brinde Leve: a partir do Intermediário
+- Shopee: a partir do Crescimento
+- Mercado Livre: a partir do Crescimento
 
 ---
 
@@ -123,72 +195,107 @@ BrinderozSHOP (catálogo online e loja virtual) é adicional nos dois planos. NF
 ### Vendas e orçamentos
 Do primeiro contato no WhatsApp ao pedido fechado, com o preço calculado e a margem à vista.
 - **Orçamento inteligente**: Monte o orçamento com produtos, variações e quantidades; o sistema mostra custo, preço e margem antes de enviar.
-- **Proposta comercial em PDF**: Gere a proposta com a sua marca e envie pelo WhatsApp em um clique.
+- **Proposta comercial em PDF**: Gere a proposta com a sua marca e o QR Code do Pix, e envie pelo WhatsApp em um clique.
 - **Pedidos**: Converta o orçamento aprovado em pedido sem redigitar, com prazo, forma de entrega e pagamento.
-- **PDV de balcão**: Venda rápida na loja física com leitura de produtos, desconto e várias formas de pagamento.
-- **Caixa**: Abertura, sangria, suprimento e fechamento de caixa com histórico por operador.
+- **Acompanhamento do pedido**: O cliente recebe um link para ver em que etapa está a encomenda e o código de rastreio.
+- **PDV de balcão**: Venda rápida na loja física com busca por foto, desconto e várias formas de pagamento.
 - **CRM de orçamentos**: Acompanhe orçamentos enviados, em negociação e perdidos, e saiba quem precisa de retorno.
+- **Caixa**: Abertura, sangria, suprimento e fechamento de caixa com histórico por operador.
 - **Clientes**: Cadastro com histórico de pedidos, valores e preferências de cada cliente.
-- **Recibos**: Emita recibos de pagamento para o cliente direto do pedido.
+- **Link de pagamento**: Com a InfinitePay, envie um link para o cliente pagar pelo celular.
+- **Links com o nome da sua empresa**: As páginas que o cliente abre usam um endereço como suaempresa.brinderozerp.com.br, com a sua marca.
+- **Programa de fidelidade**: Recompense quem compra sempre com um benefício depois de um número de pedidos.
+- **Recibos e cupom não fiscal**: Emita recibos de pagamento e imprima o cupom do pedido.
 - **Relatório por vendedor**: Vendas, ticket médio e comissões de cada vendedor no período.
+- **Relatórios do PDV**: Acompanhe as vendas feitas no balcão.
+- **Lucro líquido do pedido**: Veja quanto sobra em cada pedido depois dos custos e taxas.
+- **Faturamento por região**: Descubra em quais cidades e estados a sua empresa mais vende.
+- **Venda sem produção**: Registre vendas de pronta entrega sem ocupar o quadro da produção.
 
 ### Produção e arte
 A produção inteira em um quadro: cada pedido mostra o que é, para quando é e em que etapa está.
-- **Kanban de produção**: Colunas configuráveis para as suas etapas — arte, impressão, prensa, acabamento, expedição.
+- **Kanban de produção**: Colunas configuráveis para as suas etapas: arte, impressão, prensa, acabamento, expedição.
+- **Aprovação de arte por produto**: Cada produto do pedido pode ter a própria arte e aprovação. O cliente aprova pelo celular e aceita os termos de responsabilidade.
+- **Lista de nomes pelo cliente**: O cliente preenche por um link os nomes, tamanhos e números de cada peça, digitando ou enviando uma planilha.
+- **Ordem de serviço por produto**: Folha de produção com itens, medidas, observações e grade de tamanhos por modelagem.
+- **Retrabalhos**: Registre o motivo de cada erro de produção e veja o prejuízo no pedido e no financeiro.
+- **Controle de facção**: Envie etapas para terceiros, acompanhe o que saiu, o que voltou e quanto pagar.
+- **Várias opções de arte**: Envie mais de um modelo para o cliente escolher o preferido.
+- **Etapas da produção no pedido**: Acompanhe e mude a etapa de produção sem sair do pedido.
 - **Calendário e agenda de entregas**: Veja os prazos da semana e os eventos dos clientes em um calendário.
-- **Aprovação de arte por link**: O cliente aprova a arte pelo celular e aceita os termos de responsabilidade; fica registrado no pedido.
 - **Briefing de arte**: Formulário público para o cliente enviar textos, fotos e referências antes da criação.
 - **Arte avulsa**: Venda e acompanhe criação de arte como serviço, separada da produção.
 - **Grades de camisas**: Tamanhos e quantidades por modelo, prontos para estamparia e uniformes.
-- **Controle de facção**: Envie etapas para terceiros, acompanhe o que saiu, o que voltou e quanto pagar.
-- **Ficha do pedido**: Ficha de produção impressa ou no celular com itens, medidas e observações.
 - **Dashboard de produção**: Pedidos atrasados, urgentes e concluídos por etapa e por período.
 
 ### Precificação e margem
 Preço calculado a partir do custo real, e não do preço do concorrente.
 - **Precificação por m² e metro linear**: Para lona, adesivo, vinil, tecido e qualquer material vendido por medida.
+- **Preço por faixa, quantidade e pacote**: Defina preços diferentes conforme o volume da compra.
+- **Composição do produto**: Informe os insumos de cada produto e tenha o custo calculado automaticamente.
+- **Calculadora de sublimação**: Calcule o custo real de malha, papel e tinta na sublimação total.
 - **Rateio de custos fixos**: Aluguel, energia e salários distribuídos no preço de cada produto.
-- **Configuração de custos**: Insumos, mão de obra, taxas de cartão e frete no cálculo do preço.
 - **Inteligência de produtos**: Ranking de rentabilidade: quais produtos dão lucro e quais só dão trabalho.
+- **Configuração de custos**: Insumos, mão de obra, taxas de cartão e frete no cálculo do preço.
 - **Calculadora rápida**: Simule preço e margem em segundos durante o atendimento.
 
 ### Produtos, estoque e compras
 Produto acabado e matéria-prima no mesmo lugar, com baixa automática quando o pedido é produzido.
 - **Produtos e variações**: Cores, tamanhos, acabamentos e kits com preço próprio por variação.
-- **Cadastro em massa e importação**: Suba o catálogo inteiro por planilha ou migre de outro sistema.
-- **Estoque de insumos**: Papel, tinta sublimática, vinil, canecas brancas, camisetas lisas — com alerta de mínimo.
+- **Estoque de insumos**: Papel, tinta sublimática, vinil, canecas brancas, camisetas lisas, com alerta de mínimo.
+- **Estoque compartilhado**: Um único saldo usado por vários produtos, como a mesma camiseta lisa em estampas diferentes.
+- **Estoque só onde precisa**: Escolha quais variações controlam estoque. Opções de personalização, como impressão com ou sem nome, ficam de fora.
 - **Compras de insumos**: Pedidos de compra ao fornecedor e entrada no estoque com custo atualizado.
+- **Catálogos de fornecedores**: XBZ, Asia Import, Spot, SM Revenda e Brinde Leve com foto, preço e estoque, direto no orçamento e no pedido.
+- **Importação da nota de compra**: Importe o XML da nota do fornecedor para dar entrada nos insumos.
+- **Cadastro em massa e importação**: Suba o catálogo inteiro por planilha ou migre de outro sistema.
 - **Fornecedores**: Cadastro de fornecedores e histórico de compras.
-- **Catálogos XBZ, Asia Import, Spot e SM Revenda**: Importe produtos dos principais fornecedores de brindes com foto, preço e estoque.
 
 ### Financeiro
 Quanto entrou, quanto falta receber e quanto sobrou de verdade no fim do mês.
-- **Contas a pagar e a receber**: Vencimentos, parcelas e baixas ligadas aos pedidos e às compras.
+- **Contas a pagar e a receber**: Vencimentos, parcelas, anexos e baixas ligadas aos pedidos e às compras.
 - **Fluxo de caixa**: Saldo diário e projeção dos próximos dias.
 - **DRE gerencial**: Faturamento, CPV, despesas e lucro líquido calculados automaticamente.
-- **Conciliação bancária**: Confira o extrato com os lançamentos do sistema.
+- **Conciliação bancária**: Importe o extrato do banco e confira com os lançamentos do sistema.
 - **Folha de pagamento**: Salários, vales e pagamentos da equipe no financeiro.
 - **Metas, comissões e ponto de equilíbrio**: Quanto vender no mês para pagar as contas e quanto cada vendedor recebe.
+- **Ponto de crescimento**: Defina a meta de faturamento do mês e acompanhe quanto falta para chegar lá.
 - **Dashboard de vendas**: Faturamento, lucro, recebido, a receber, ticket médio e comparação entre períodos.
 
-### Loja online BrinderozSHOP
-O BrinderozSHOP é o catálogo online e a loja virtual do Brinderoz: usa os mesmos produtos, preços e estoque do ERP. Contratado como adicional.
+### Loja online e divulgação
+O BrinderozSHOP é o catálogo online e a loja virtual do Brinderoz: usa os mesmos produtos, preços e estoque do ERP. Incluso a partir do plano Plus.
 - **Catálogo e loja em um link**: Seus produtos e preços em um link para mandar no WhatsApp e no Instagram, com carrinho, frete e pagamento.
+- **Link Bio**: Página para a bio do Instagram no endereço suamarca.personalizar.me, com botões, produto em destaque, banners e QR Code. A partir do plano Plus.
+- **Orçamento pela loja**: O cliente escolhe os produtos e as variações na loja e o orçamento chega no sistema.
+- **Cupons e promoções**: Cupons de desconto, promoções, oferta relâmpago, lançamentos e destaques.
+- **Pixel do Meta e Google**: Acompanhe as compras da loja nos seus anúncios do Meta e do Google.
 - **Domínio próprio**: Use o endereço da sua marca na loja.
-- **Marketing da loja**: Promoções, oferta relâmpago, lançamentos e destaques.
+- **Pedido pelo WhatsApp**: O cliente monta o pedido na loja e finaliza pelo WhatsApp.
+- **Banners e visual da loja**: Banners com arte própria para o celular, perguntas frequentes e fotos do Instagram.
+- **Tabelas de preço dos catálogos**: Defina como os preços dos fornecedores aparecem na sua loja.
+- **Modo férias**: Pause as compras da loja por um período. Ela volta a vender sozinha na data marcada.
 - **Meus pedidos do cliente**: O cliente acompanha o status do pedido pela loja.
+- **Análise de marketing**: Veja de quais canais vêm as suas vendas e acompanhe eventos e campanhas.
 
 ### Fretes, pagamentos e nota fiscal
 Cobrar, emitir e despachar sem sair do pedido.
+- **Nota fiscal eletrônica**: NF-e, NFC-e no PDV e NFS-e de serviço, já com IBS e CBS da reforma tributária. Inclusa a partir do plano Plus.
+- **DF-e: notas recebidas de fornecedores**: O Brinderoz busca na SEFAZ as notas emitidas para o seu CNPJ, e você baixa o XML e o PDF de cada uma.
+- **Envio para o contador**: Mande as notas fiscais automaticamente para o e-mail da sua contabilidade.
 - **Frete inteligente**: Cotação com Melhor Envio, SuperFrete e Frenet, além de fretes próprios e transportadoras.
+- **Pagamentos online**: Mercado Pago, InfinitePay, Asaas, SumUp e Pagar.me: Pix, cartão, boleto e parcelamento.
+- **Shopee e Mercado Livre**: Traga os pedidos dos marketplaces para o Brinderoz. A partir do plano Crescimento.
+- **Etiquetas de envio e identificação**: Imprima etiquetas com os dados do pedido e o endereço de entrega.
+- **Devolução e DANFE simplificada**: Faça a devolução total ou parcial de uma nota e use a DANFE simplificada quando precisar.
 - **Balcões de retirada**: Pontos de retirada com controle do que já foi entregue.
-- **Pagamentos online**: Mercado Pago, InfinitePay, Asaas e SumUp: Pix, cartão e parcelamento.
-- **Nota fiscal eletrônica**: NF-e, NFC-e no PDV e NFS-e de serviço, já com IBS e CBS da reforma tributária. Contratada à parte, a partir de R$ 13 por mês.
 
 ### Equipe e aplicativo
 Cada pessoa vê o que precisa, no computador ou no celular.
-- **Usuários e permissões**: Até 10 usuários no Elite, com permissões por função: vendas, produção, financeiro.
+- **Usuários e permissões**: Até 40 usuários, conforme o plano, com permissões por função: vendas, produção, financeiro.
+- **BrinderozChat**: Conecte o ERP ao BrinderozChat para atender no WhatsApp com agente de IA e CRM.
 - **Chat interno**: Conversas entre a equipe ligadas aos pedidos.
+- **Cada vendedor com as suas vendas**: Limite o acesso para que cada vendedor veja apenas os próprios pedidos e vendas.
+- **Senha para exclusões**: Proteja a exclusão de registros com um PIN definido por você.
 - **Aplicativo iPhone e Android**: O ERP no bolso: pedidos, produção e vendas do dia pelo app oficial.
 - **100% online**: Nada para instalar; acesse do navegador em qualquer computador.
 
@@ -197,7 +304,7 @@ Cada pessoa vê o que precisa, no computador ou no celular.
 ## Sistema para personalizados que organiza do orçamento à entrega
 URL: https://www.brinderoz.com.br/sistema-para-personalizados/
 
-Canecas, copos, camisetas, agendas, topos de bolo, kits. O Brinderoz junta pedido, arte, produção, estoque e dinheiro em um só sistema — feito para quem vive de personalizado.
+Canecas, copos, camisetas, agendas, topos de bolo, kits. O Brinderoz junta pedido, arte, produção, estoque e dinheiro em um só sistema, feito para negócios de personalizados.
 
 ### O que é um sistema para personalizados?
 Um sistema para personalizados é um software de gestão (ERP) pensado para quem fabrica sob encomenda: cada pedido tem arte, aprovação do cliente, etapas de produção e insumos diferentes. Sistemas genéricos de loja controlam só produto e venda; o de personalizados controla também a arte, o prazo de cada etapa e a matéria-prima consumida.
@@ -218,13 +325,13 @@ Canecas, Copos e taças, Camisetas, Agendas e cadernos, Topos de bolo, Kits de f
 O melhor sistema é o que entende que cada pedido tem arte, aprovação e etapas de produção. O Brinderoz foi criado para esse mercado: orçamento com margem, aprovação de arte por link, Kanban de produção, estoque de insumos, PDV, financeiro e loja online, com aplicativo para iPhone e Android.
 
 **O Brinderoz serve para quem trabalha em casa e sozinho?**
-Sim. O plano Essencial custa R$ 39,90 por mês, tem 1 usuário e cobre pedidos, orçamentos em PDF pelo WhatsApp, Kanban, PDV e fluxo de caixa. Dá para começar em um dia.
+Sim. O plano Básico custa R$ 49 por mês, tem 1 usuário e cobre pedidos, orçamentos em PDF pelo WhatsApp, painel de produção, PDV e caixa. Dá para começar em um dia.
 
 **Consigo controlar a matéria-prima, como canecas brancas e papel?**
-Sim. No plano Elite você cadastra os insumos, define quanto cada produto consome e o estoque baixa sozinho quando o pedido é produzido, com alerta de estoque mínimo.
+Sim. A partir do plano Plus você cadastra os insumos, define quanto cada produto consome e o estoque baixa sozinho quando o pedido é produzido, com alerta de estoque mínimo.
 
 **Dá para vender pela internet com o mesmo sistema?**
-Sim. Com o BrinderozSHOP (adicional), você tem catálogo online e loja virtual usando os mesmos produtos e o mesmo estoque do ERP.
+Sim. Com o BrinderozSHOP, incluso a partir do plano Plus, você tem catálogo online e loja virtual usando os mesmos produtos e o mesmo estoque do ERP.
 
 ---
 
@@ -255,7 +362,7 @@ Um sistema que organize pedidos por data de evento, receba briefing e aprovaçã
 Sim. O orçamento sai em PDF com a sua marca e é enviado pelo WhatsApp em um clique. Quando o cliente aprova, ele vira pedido sem redigitar.
 
 **O sistema ajuda com a aprovação da arte do convite?**
-Sim. No plano Elite o cliente recebe um link para ver a arte, aprovar e aceitar os termos de responsabilidade. A aprovação fica registrada no pedido, com data e hora.
+Sim. A partir do plano Plus o cliente recebe um link para ver a arte, aprovar e aceitar os termos de responsabilidade. A aprovação fica registrada no pedido, com data e hora.
 
 **Tem controle de agenda das festas?**
 Sim. A agenda de entregas mostra os pedidos por data de entrega e de evento, e o Kanban mostra em que etapa cada um está.
@@ -268,7 +375,7 @@ URL: https://www.brinderoz.com.br/sistema-para-grafica/
 Banner, adesivo, cartão de visita, panfleto, fachada. Calcule por m² ou metro linear com custo real, acompanhe cada ordem de serviço e saiba quanto de lona e vinil ainda tem.
 
 ### O que é um sistema para gráfica rápida?
-Um sistema para gráfica rápida é um ERP que calcula orçamentos por medida (m², metro linear, milheiro), controla ordens de serviço por etapa — arte, impressão, acabamento, instalação — e acompanha o estoque de mídias como lona, adesivo vinil e papel couché.
+Um sistema para gráfica rápida é um ERP que calcula orçamentos por medida (m², metro linear, milheiro), controla ordens de serviço por etapa (arte, impressão, acabamento e instalação) e acompanha o estoque de mídias como lona, adesivo vinil e papel couché.
 
 O Brinderoz faz a precificação por m² e metro linear com rateio de custos fixos, mostra a margem no orçamento, coleta a aprovação da arte por link e coloca cada serviço no Kanban de produção, do balcão até a entrega.
 
@@ -286,13 +393,13 @@ Banners e faixas, Adesivo vinil, Lona e fachada, Cartão de visita, Panfletos e 
 Para gráfica rápida, o sistema precisa calcular por m² e metro linear, controlar ordens de serviço por etapa e o estoque de mídias. O Brinderoz faz tudo isso, além de PDV de balcão, aprovação de arte por link, financeiro com DRE e emissão de NF-e.
 
 **O Brinderoz calcula orçamento por metro quadrado?**
-Sim. No plano Elite a precificação avançada calcula por m², metro linear e rateio de custos fixos, mostrando a margem no orçamento antes de enviar ao cliente.
+Sim. A partir do plano Plus a precificação avançada calcula por m², metro linear e rateio de custos fixos, mostrando a margem no orçamento antes de enviar ao cliente.
 
 **Serve para comunicação visual?**
 Sim. Fachadas, placas, adesivos, envelopamento e plotagem usam a mesma precificação por medida e o Kanban permite criar etapas como instalação.
 
 **Emite nota fiscal?**
-Sim. A emissão de NF-e está disponível nos dois planos, contratada à parte a partir de R$ 13 por mês.
+Sim. A emissão de nota fiscal está inclusa a partir do plano Plus.
 
 ---
 
@@ -302,7 +409,7 @@ URL: https://www.brinderoz.com.br/sistema-para-sublimacao/
 Papel, tinta, peça branca, energia da prensa. O Brinderoz calcula o custo real de cada produto sublimado, baixa os insumos e mostra a fila da prensa do dia.
 
 ### Para que serve um sistema para sublimação?
-Um sistema para sublimação controla o custo e o estoque dos insumos que cada peça consome — papel sublimático, tinta, peça branca (caneca, camiseta de poliéster, azulejo) — e organiza a fila de impressão e prensa.
+Um sistema para sublimação controla o custo e o estoque dos insumos que cada peça consome, como papel sublimático, tinta e peça branca, e organiza a fila de impressão e prensa.
 
 No Brinderoz, a ficha de cada produto define o consumo de insumos; quando o pedido é produzido, o estoque baixa sozinho. O preço é calculado sobre esse custo, e a produção aparece no Kanban por etapa.
 
@@ -319,29 +426,32 @@ Canecas de porcelana, Canecas mágicas, Camisetas de poliéster, Azulejos, Squee
 **Como controlar o estoque de sublimação?**
 Cadastre cada insumo (papel, tinta, peças brancas) e defina quanto cada produto consome. No Brinderoz o estoque baixa automaticamente quando o pedido é produzido e o sistema avisa quando um insumo chega ao mínimo.
 
+**O sistema calcula o custo da sublimação total?**
+Sim. A calculadora de sublimação do Brinderoz calcula o custo real de malha, papel e tinta. Ela está disponível a partir do plano Plus.
+
 **O Brinderoz calcula o custo de uma caneca sublimada?**
 Sim. O custo soma peça branca, papel, tinta, mão de obra, taxas e rateio dos custos fixos. O preço de venda é calculado com a margem que você escolher.
 
 **Funciona para quem tem uma prensa só e trabalha em casa?**
-Sim. O plano Essencial atende 1 usuário por R$ 39,90 por mês, com pedidos, orçamentos, Kanban, PDV e fluxo de caixa.
+Sim. O plano Básico atende 1 usuário por R$ 49 por mês, com pedidos, orçamentos, painel de produção, PDV e caixa.
 
 **Consigo vender pela internet?**
-Sim. Com o BrinderozSHOP (adicional), você tem catálogo online e loja virtual ligados ao mesmo estoque do ERP.
+Sim. Com o BrinderozSHOP, incluso a partir do plano Plus, você tem catálogo online e loja virtual ligados ao mesmo estoque do ERP.
 
 ---
 
 ## Sistema para brindes corporativos com os catálogos dos fornecedores dentro
 URL: https://www.brinderoz.com.br/sistema-para-brindes/
 
-Importe produtos da XBZ, Asia Import, Spot Gifts e SM Revenda, monte a proposta com margem, acompanhe a gravação e fature — sem copiar e colar de site de fornecedor.
+Importe produtos da XBZ, Asia Import, Spot Gifts, SM Revenda e Brinde Leve, monte a proposta com margem, acompanhe a gravação e fature, sem copiar e colar de site de fornecedor.
 
 ### O que é um sistema para empresa de brindes corporativos?
 Um sistema para brindes corporativos centraliza o catálogo dos fornecedores, as propostas comerciais para empresas, a gravação ou personalização de cada item e o faturamento. A margem depende do custo do fornecedor, da gravação e do frete.
 
-O Brinderoz integra os catálogos XBZ, Asia Import, Spot Gifts e SM Revenda, gera proposta comercial em PDF com a sua marca, mostra a margem por item e acompanha o pedido no Kanban até a entrega ao cliente corporativo.
+O Brinderoz integra os catálogos XBZ, Asia Import, Spot Gifts, SM Revenda e Brinde Leve, gera proposta comercial em PDF com a sua marca, mostra a margem por item e acompanha o pedido no Kanban até a entrega ao cliente corporativo.
 
 ### Problemas resolvidos
-- Copiar produto do site do fornecedor → Catálogos XBZ, Asia Import, Spot e SM Revenda integrados: Busque e importe o produto com foto, descrição e preço do fornecedor direto para a proposta.
+- Copiar produto do site do fornecedor → Catálogos de fornecedores integrados: Busque produtos da XBZ, Asia Import, Spot, SM Revenda e Brinde Leve e leve foto, descrição e preço direto para a proposta.
 - Proposta feita em editor de texto → Proposta comercial em PDF com sua marca: Monte a proposta com imagens, quantidades e prazos e envie pelo WhatsApp ou e-mail.
 - Margem some no frete e na gravação → Margem por item com todos os custos: Custo do fornecedor, gravação, frete e impostos entram no cálculo antes de enviar o preço.
 - Pedido corporativo com várias etapas → Kanban com compra, gravação e expedição: Acompanhe cada pedido desde a compra no fornecedor até a entrega, com prazos e responsáveis.
@@ -351,7 +461,7 @@ Canetas, Garrafas e squeezes, Cadernetas, Mochilas, Power banks, Kits executivos
 
 ### Perguntas frequentes
 **Existe sistema integrado com XBZ e Asia Import?**
-Sim. O Brinderoz tem integração com os catálogos da XBZ, Asia Import, Spot Gifts e SM Revenda no plano Elite: você importa produtos com foto, descrição e preço do fornecedor.
+Sim. O Brinderoz tem integração com os catálogos da XBZ, Asia Import, Spot Gifts, SM Revenda e Brinde Leve a partir do plano Intermediário: você importa produtos com foto, descrição e preço do fornecedor.
 
 **Consigo fazer proposta comercial para empresas?**
 Sim. A proposta comercial sai em PDF com a sua marca, imagens dos produtos, quantidades e condições, e pode ser enviada pelo WhatsApp ou e-mail.
@@ -360,7 +470,7 @@ Sim. A proposta comercial sai em PDF com a sua marca, imagens dos produtos, quan
 O orçamento inteligente mostra custo, preço e margem de cada item, incluindo gravação, frete, taxas e rateio de custos fixos.
 
 **Quantos usuários posso ter?**
-O plano Elite inclui até 10 usuários com permissões por função, ideal para vendedores, compras, produção e financeiro.
+De 1 a 40 usuários, conforme o plano, com permissões por função para vendedores, compras, produção e financeiro.
 
 ---
 
@@ -370,7 +480,7 @@ URL: https://www.brinderoz.com.br/sistema-para-estamparia/
 Silk, DTF, sublimação total ou bordado. Monte a grade de cada pedido, envie etapas para a facção e saiba quantas camisetas lisas restam por tamanho.
 
 ### O que um sistema para estamparia precisa ter?
-Um sistema para estamparia precisa registrar a grade de cada pedido — modelos, cores e tamanhos —, controlar a produção por etapa (corte, estampa, costura, acabamento) e acompanhar o que foi para terceiros, a chamada facção.
+Um sistema para estamparia precisa registrar a grade de cada pedido (modelos, cores e tamanhos), controlar a produção por etapa (corte, estampa, costura, acabamento) e acompanhar o que foi para terceiros, a chamada facção.
 
 O Brinderoz tem grades de camisas por pedido, controle de facção com envio, retorno e valor a pagar, Kanban de produção e estoque de peças lisas por tamanho, além de orçamento, financeiro e PDV.
 
@@ -387,6 +497,9 @@ Camisetas, Uniformes escolares, Uniformes empresariais, Abadás, Moletons, Boné
 **Tem sistema para controle de facção?**
 Sim. O controle de facção do Brinderoz registra o envio de peças para terceiros, o retorno e o valor a pagar a cada facção, ligado ao pedido de origem.
 
+**Como receber a lista de nomes e números dos uniformes?**
+Você envia um link e o próprio cliente preenche nomes, tamanhos e números, digitando ou enviando uma planilha. A lista fica no pedido e na ordem de serviço.
+
 **Consigo registrar a grade de tamanhos do pedido?**
 Sim. A grade de camisas permite informar modelo, cor e quantidade por tamanho dentro do pedido, e ela segue para a produção.
 
@@ -398,10 +511,84 @@ Sim. Produtos com variação de cor e tamanho têm estoque separado por variaç�
 
 ---
 
+## Sistema para gravação a laser, do orçamento à peça gravada
+URL: https://www.brinderoz.com.br/sistema-para-gravacao-a-laser/
+
+Copos térmicos, MDF, acrílico, placas e troféus. O Brinderoz recebe os nomes do cliente por link, registra a aprovação da arte e mostra a fila da máquina por prazo.
+
+### Para que serve um sistema para gravação a laser?
+Um sistema para gravação a laser organiza os pedidos, os nomes que vão em cada peça, a aprovação da arte, a fila da máquina e o estoque de materiais como MDF, acrílico, couro e copos térmicos.
+
+No Brinderoz, o cliente preenche a lista de nomes por um link, confere a arte no celular e registra a aprovação antes da gravação. O preço é calculado com insumo, mão de obra, taxas e custos fixos.
+
+### Problemas resolvidos
+- Nome gravado errado não tem volta → Lista de nomes confirmada pelo cliente: O cliente digita ou envia uma planilha com os nomes, confere cada um e confirma. A lista fica no pedido, na ordem das peças.
+- Preço da gravação no chute → Custo e margem de cada peça: Material, mão de obra, taxas e custos fixos entram no cálculo. Você define preços diferentes conforme a quantidade.
+- Fila da máquina sem ordem → Kanban com corte, gravação e acabamento: Cada pedido aparece com prazo e quantidade. A equipe vê o que entra na máquina primeiro.
+- Chapa acaba no meio do pedido → Estoque de chapas e peças lisas: MDF, acrílico e copos baixam conforme a produção, com aviso de estoque mínimo.
+
+### Produtos atendidos
+Copos térmicos, Garrafas, Tábuas de corte, Chaveiros, Placas de homenagem, Troféus, Canetas, Caixas em MDF, Letreiros em acrílico, Cadernos em couro sintético, Topos de bolo, Kits churrasco.
+
+### Perguntas frequentes
+**O Brinderoz funciona para quem trabalha só com gravação a laser?**
+Sim. As etapas da produção são configuráveis, então você cria colunas como corte, gravação e acabamento e cadastra seus materiais como insumos.
+
+**Como recebo a lista de nomes para gravar?**
+Você envia um link do pedido. O cliente digita os nomes ou importa uma planilha Excel ou CSV, confere e confirma. O sistema avisa quando há nomes repetidos.
+
+**O sistema calcula o preço da gravação a laser?**
+Sim. O custo soma material, mão de obra, taxas e o rateio dos custos fixos, como energia e aluguel. O preço sai com a margem que você escolher.
+
+**O Brinderoz controla a máquina de laser?**
+Não. O Brinderoz cuida do pedido, da arte, da produção, do estoque e do financeiro. O arquivo continua sendo enviado para a máquina pelo programa que você já usa.
+
+**Consigo emitir nota fiscal da gravação?**
+Sim. A partir do plano Plus você emite NF-e, NFC-e e NFS-e direto do pedido.
+
+---
+
+## Sistema para impressão 3D com custo e fila sob controle
+URL: https://www.brinderoz.com.br/sistema-para-impressao-3d/
+
+Filamento, resina, acabamento e prazo. O Brinderoz calcula o custo de cada peça, baixa o material do estoque e mostra o que precisa ser impresso hoje.
+
+### Para que serve um sistema para impressão 3D?
+Um sistema para impressão 3D reúne os pedidos, calcula o custo das peças, controla o estoque de filamento e resina e organiza a fila de impressão e acabamento por prazo.
+
+No Brinderoz, cada produto tem uma composição com o material que consome. O estoque baixa conforme a produção e os pedidos do balcão, da loja virtual, da Shopee e do Mercado Livre seguem para o mesmo Kanban.
+
+### Problemas resolvidos
+- Não sabe quanto custa cada peça → Composição com filamento e mão de obra: Informe o material que a peça consome. O custo soma mão de obra, taxas e custos fixos, e o preço sai com a margem definida.
+- Pedido grande sem prazo claro → Fila de impressão no Kanban: Separe impressão, acabamento e embalagem. Cada pedido mostra a quantidade e a data de entrega.
+- A cor do filamento acaba na hora errada → Estoque de material por cor: Cadastre PLA, PETG e resina por cor, acompanhe o saldo e receba o aviso de estoque mínimo.
+- Vendas espalhadas em vários canais → Todos os pedidos na mesma produção: Loja virtual, balcão, WhatsApp, Shopee e Mercado Livre reunidos em um só painel.
+
+### Produtos atendidos
+Chaveiros, Miniaturas, Luminárias, Vasos, Suportes para celular, Letras e placas, Porta-canetas, Topos de bolo, Lembrancinhas, Organizadores, Troféus, Peças sob encomenda.
+
+### Perguntas frequentes
+**Como calcular o custo de uma peça em impressão 3D?**
+Some o material consumido, a mão de obra de preparo e acabamento, as taxas e uma parte dos custos fixos, como energia e aluguel. No Brinderoz, você cadastra essa composição no produto e o custo é calculado.
+
+**O sistema controla o estoque de filamento?**
+Sim. Cadastre cada filamento ou resina como insumo, por tipo e cor, e informe quanto cada produto consome. O estoque baixa conforme a produção.
+
+**O Brinderoz se conecta à impressora 3D ou ao fatiador?**
+Não. O Brinderoz organiza pedido, custo, produção, estoque e financeiro. O fatiamento e a impressão continuam no programa que você já usa.
+
+**Consigo vender peças 3D pela internet?**
+Sim. A loja virtual BrinderozSHOP está inclusa a partir do plano Plus, e as integrações com Shopee e Mercado Livre a partir do Crescimento.
+
+**O cliente pode aprovar o modelo antes da impressão?**
+Sim. Você envia as imagens por link, o cliente escolhe o modelo, confirma ou pede ajuste, e a resposta fica registrada no pedido.
+
+---
+
 ## Nota fiscal: NF-e, NFC-e e NFS-e com IBS e CBS
 URL: https://www.brinderoz.com.br/nota-fiscal/
 
-Emita NF-e, NFC-e e NFS-e a partir do pedido ou do PDV, sem redigitar nada. O Brinderoz já preenche os campos da reforma tributária — CST e classificação tributária de IBS e CBS — em cada produto.
+Emita NF-e, NFC-e e NFS-e a partir do pedido ou do PDV, sem redigitar nada. O Brinderoz já preenche os campos da reforma tributária (CST e classificação tributária de IBS e CBS) em cada produto.
 
 ### NF-e (modelo 55)
 Nota fiscal eletrônica de produto, para vendas a empresas e clientes que pedem nota, com DANFE em PDF e XML.
@@ -413,24 +600,33 @@ Nota fiscal de consumidor emitida no PDV do balcão, com cupom de 58 ou 80 mm, Q
 Nota fiscal de serviço para criação de arte, composição gráfica e personalização, com código LC 116, CNAE e ISS configurados.
 
 ### Reforma tributária
-Em 2026 começou a transição da reforma tributária (EC 132/2023 e LC 214/2025): as notas fiscais passam a trazer os grupos de IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços), com alíquotas de teste de 0,1% e 0,9%. Empresas do regime normal já precisam informar; o Simples Nacional entra nas etapas seguintes do cronograma.
+A reforma tributária (EC 132/2023 e LC 214/2025) está trocando os impostos sobre consumo pelo IBS (Imposto sobre Bens e Serviços) e pela CBS (Contribuição sobre Bens e Serviços). A transição começou em 2026 e avança ano a ano, e as notas fiscais precisam trazer as informações desses novos tributos.
 
-No Brinderoz, cada produto tem a aba Fiscal com CST IBS/CBS e cClassTrib. Na hora de emitir, o sistema calcula os valores, confere o que falta e avisa antes de enviar — sem rejeição da SEFAZ por campo vazio.
+No Brinderoz, cada produto tem a aba Fiscal com CST IBS/CBS e cClassTrib. Na hora de emitir, o sistema calcula os valores, confere o que falta e avisa antes de enviar, sem rejeição da SEFAZ por campo vazio.
+
+### DF-e: notas recebidas de fornecedores
+- **Busca direto na SEFAZ**: As notas que os fornecedores emitem para o seu CNPJ chegam ao Brinderoz, sem precisar pedir o XML para ninguém.
+- **XML e PDF para baixar**: Abra os detalhes de cada nota recebida e baixe os arquivos quando precisar.
+- **Tudo separado por situação**: Veja as notas recebidas, as recusadas e as canceladas, com o total de cada período.
+- **Conexão com o seu certificado**: Basta enviar o certificado digital A1 da empresa uma vez.
 
 ### Recursos
 - DANFE e XML para baixar e enviar ao cliente
 - Carta de correção e cancelamento pelo sistema
-- Pacote de XML para a contabilidade
+- DF-e: notas recebidas de fornecedores direto da SEFAZ
+- Envio automático das notas para o contador
+- Devolução total ou parcial de nota
+- DANFE simplificada opcional
 - Conferência de campos fiscais antes de enviar
 - NFC-e em contingência offline no PDV
-- Contratada à parte, a partir de R$ 13 por mês
+- Inclusa a partir do plano Plus
 
 ### Perguntas frequentes
 **O Brinderoz emite nota fiscal?**
-Sim. O Brinderoz emite NF-e (produto), NFC-e (consumidor, no PDV) e NFS-e (serviço) a partir do pedido ou da venda no balcão. A emissão é contratada à parte, a partir de R$ 13 por mês, nos planos Essencial e Elite.
+Sim. O Brinderoz emite NF-e (produto), NFC-e (consumidor, no PDV) e NFS-e (serviço) a partir do pedido ou da venda no balcão. A emissão está inclusa a partir do plano Plus, com uma quantidade de notas por mês conforme o plano.
 
 **O sistema já está pronto para a reforma tributária (IBS e CBS)?**
-Sim. Cada produto tem os campos CST IBS/CBS e classificação tributária (cClassTrib) na aba Fiscal, e o Brinderoz calcula e envia os grupos de IBS e CBS nas notas, conforme a transição que começou em 2026.
+Sim. Cada produto tem os campos CST IBS/CBS e classificação tributária (cClassTrib) na aba Fiscal, e o Brinderoz calcula e envia os grupos de IBS e CBS nas notas, acompanhando a transição da reforma tributária.
 
 **Consigo emitir NFC-e no PDV sem internet?**
 Sim. A NFC-e pode ser emitida em contingência offline e é transmitida quando a conexão volta. O cupom sai em 58 ou 80 mm.
@@ -439,7 +635,13 @@ Sim. A NFC-e pode ser emitida em contingência offline e é transmitida quando a
 Sim. A NFS-e usa o código de serviço da LC 116, o CNAE e a alíquota de ISS que você configurar, como 13.05 (composição gráfica) para arte e impressos.
 
 **Dá para cancelar ou corrigir uma nota?**
-Sim. Pelo próprio sistema você emite carta de correção, cancela a NF-e dentro do prazo legal e baixa o DANFE e o XML.
+Sim. Pelo próprio sistema você emite carta de correção, cancela a NF-e dentro do prazo legal, faz devolução total ou parcial e baixa o DANFE e o XML.
+
+**O Brinderoz tem DF-e para ver as notas dos fornecedores?**
+Sim. Com o seu certificado digital A1, o Brinderoz busca na SEFAZ as notas emitidas para o seu CNPJ e mostra todas na área de notas recebidas. Você pode baixar o XML e o PDF de cada nota.
+
+**Como envio as notas para o contador?**
+Na área de Contabilidade você informa o e-mail do contador e ativa o envio automático dos documentos fiscais.
 
 ---
 
@@ -447,7 +649,7 @@ Sim. Pelo próprio sistema você emite carta de correção, cancela a NF-e dentr
 URL: https://www.brinderoz.com.br/integracao-shopee/
 
 ### Importe os pedidos
-O pedido de 12 copos ou de 20 chaveiros 3D feito na Shopee entra no Brinderoz com cliente, itens, valores e status — sem digitar nada.
+O pedido de 12 copos ou de 20 chaveiros 3D feito na Shopee entra no Brinderoz com cliente, itens, valores e status, sem digitar nada.
 
 ### Veja quanto vendeu de cada produto
 Saiba quantos copos, camisetas, kits de papelaria e peças 3D saíram pela Shopee e quais são os campeões de venda.
@@ -459,14 +661,23 @@ Shopee, loja virtual, balcão e WhatsApp lado a lado. Compare canais e acompanhe
 As vendas da Shopee caem no fluxo de caixa e no DRE junto com o resto da empresa.
 
 ### Quanto você pagou de taxa
-Estimativa de comissão e taxas da Shopee em cada pedido e no total do período.
+Comissão e taxas vindas do extrato da Shopee, em cada pedido e no total do período.
 
 ### Lucro final de verdade
 Do valor da venda saem taxas, cupons, descontos e o custo do copo, da camiseta, do papel ou do filamento. O que sobra é o seu lucro.
 
+### Etiqueta de envio
+Baixe a etiqueta de envio do pedido da Shopee sem sair do Brinderoz.
+
+### Acesso para a equipe
+Você escolhe quem da equipe pode ver a Shopee e quem pode ver os valores.
+
+### Período do seu jeito
+Filtre as vendas por data e importe os pedidos do período que você escolher.
+
 ### Perguntas frequentes
 **O Brinderoz tem integração com a Shopee?**
-Sim. O Brinderoz se conecta à sua loja Shopee para importar os pedidos e centralizar vendas, produtos vendidos, taxas estimadas e lucro final no mesmo painel do ERP.
+Sim. O Brinderoz se conecta à sua loja Shopee para importar os pedidos e centralizar vendas, produtos vendidos, taxas e lucro final no mesmo painel do ERP. A integração está inclusa a partir do plano Crescimento.
 
 **Serve para quem vende personalizados na Shopee?**
 Sim, o Brinderoz foi feito para isso. Quem vende copos e canecas personalizados, camisetas, papelaria personalizada, peças em impressão 3D e brindes na Shopee usa o mesmo sistema para produzir, controlar o estoque de insumos e ver o lucro de cada venda.
@@ -475,10 +686,10 @@ Sim, o Brinderoz foi feito para isso. Quem vende copos e canecas personalizados,
 Não. Depois de conectar a sua conta, os pedidos da Shopee são importados para o Brinderoz com cliente, itens e valores, prontos para seguir para a produção.
 
 **O valor da taxa da Shopee é exato?**
-É uma estimativa calculada a partir das comissões e taxas da Shopee para cada pedido. O valor final é o que a Shopee repassa no extrato da sua conta.
+Sim. O Brinderoz usa os valores do extrato da própria Shopee. Enquanto a Shopee ainda não liberou o extrato de um pedido, o sistema mostra uma estimativa e atualiza depois.
 
 **Consigo ver o lucro de cada venda da Shopee?**
-Sim. O Brinderoz desconta do valor da venda a taxa estimada da Shopee, cupons, descontos e o custo do produto, e mostra o lucro final de cada venda e do período.
+Sim. O Brinderoz desconta do valor da venda as taxas da Shopee, cupons, descontos e o custo do produto, e mostra o lucro final de cada venda e do período.
 
 **As vendas da Shopee entram no financeiro?**
 Sim. As vendas aparecem no financeiro centralizado, junto com as vendas da loja virtual, do balcão e do WhatsApp, no fluxo de caixa e no DRE.
@@ -488,7 +699,7 @@ Sim. As vendas aparecem no financeiro centralizado, junto com as vendas da loja 
 ## Aplicativo
 
 **O aplicativo do Brinderoz é gratuito?**
-O download é gratuito na App Store e no Google Play. Para usar, basta entrar com a mesma conta do plano Essencial ou Elite.
+O download é gratuito na App Store e no Google Play. Para usar, basta entrar com a mesma conta do seu plano.
 
 **O app tem as mesmas informações do computador?**
 Sim. Pedidos, produção, vendas e clientes ficam na nuvem e aparecem iguais no navegador e no aplicativo.

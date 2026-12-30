@@ -1,4 +1,4 @@
-# Brinderoz — buscadores e assistentes de IA são bem-vindos.
+# Brinderoz, buscadores e assistentes de IA são bem-vindos.
 # Resumo para IAs: https://www.brinderoz.com.br/llms.txt
 
 User-agent: *

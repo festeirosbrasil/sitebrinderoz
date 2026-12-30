@@ -159,37 +159,113 @@
     if ("IntersectionObserver" in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; plan(); }, { threshold: 0.3 }).observe(root);
   });
 
+  var chegada = location.hash;
+
+  /* Chegada por âncora: as imagens que carregam no caminho mudam a altura, então confere o ponto final */
+  var alvo = chegada.length > 1 && document.getElementById(chegada.slice(1));
+  var tipoNav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+  if (alvo && (!tipoNav || tipoNav.type === "navigate")) {
+    var mexeu = false, ultimo = -1, vezes = 0, certo = 0;
+    ["wheel", "touchstart", "keydown", "pointerdown"].forEach(function (n) { addEventListener(n, function () { mexeu = true; }, { passive: true, once: true }); });
+    var confere = setInterval(function () {
+      if (mexeu || ++vezes > 20) return clearInterval(confere);
+      var y = Math.round(scrollY);
+      if (y !== ultimo) { ultimo = y; return; }
+      var margem = parseFloat(getComputedStyle(alvo).scrollMarginTop) || 0;
+      if (Math.abs(alvo.getBoundingClientRect().top - margem) > 4) { certo = 0; alvo.scrollIntoView({ behavior: "instant", block: "start" }); } else if (++certo > 3) clearInterval(confere);
+    }, 250);
+  }
+
   /* ---------- Planos no celular: lista recolhida e tabela de um plano por vez ---------- */
   if (window.matchMedia("(max-width: 760px)").matches) {
-    document.querySelectorAll(".plans:not(.plans-home) .plan-more").forEach(function (d) { d.open = false; });
+    document.querySelectorAll(".plans .plan").forEach(function (p) {
+      var h = p.querySelector(".plan-head h3");
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "plan-abre";
+      b.setAttribute("aria-labelledby", h.id);
+      var set = function (open) { p.classList.toggle("is-fechado", !open); b.setAttribute("aria-expanded", String(open)); };
+      b.addEventListener("click", function () { set(p.classList.contains("is-fechado")); });
+      p.prepend(b);
+      set(p.classList.contains("is-featured"));
+    });
   }
-  var pick = document.querySelector("[data-cmp-pick]");
-  if (pick) {
-    var table = document.querySelector(".compare");
-    var applyPick = function () {
-      var col = parseInt(pick.value, 10) + 1;
-      table.querySelectorAll("tr").forEach(function (tr) {
-        if (tr.cells.length < 3) return;
-        for (var i = 1; i < tr.cells.length; i++) tr.cells[i].classList.toggle("is-pick", i === col);
+  /* Voltar: retorna ao ponto exato de onde a pessoa veio dentro do site */
+  document.querySelectorAll("[data-voltar]").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var veio = document.referrer && new URL(document.referrer);
+      if (e.ctrlKey || e.metaKey || e.shiftKey || !veio || veio.origin !== location.origin || veio.pathname !== "/") return;
+      e.preventDefault();
+      location.hash === chegada && history.length > 1 ? history.back() : location.assign(a.href);
+    });
+  });
+  /* ---------- Comparador de planos ---------- */
+  var tabela = document.querySelector(".compare");
+  if (tabela) {
+    var picks = Array.prototype.slice.call(document.querySelectorAll("[data-cmp-pick]"));
+    var dif = document.querySelector("[data-cmp-dif]");
+    var tudo = document.querySelector("[data-cmp-tudo]");
+    var grupos = Array.prototype.slice.call(tabela.tBodies);
+    var telaMedia = window.matchMedia("(max-width: 1180px)"), telaPequena = window.matchMedia("(max-width: 760px)");
+    var abre = function (tb, sim) { tb.classList.toggle("is-closed", !sim); tb.querySelector("button").setAttribute("aria-expanded", String(sim)); };
+    var rotulo = function () { tudo.textContent = grupos.some(function (g) { return !g.hidden && g.classList.contains("is-closed"); }) ? "Abrir tudo" : "Fechar tudo"; };
+    var pinta = function () {
+      var qtd = telaPequena.matches ? 2 : telaMedia.matches ? 3 : 0;
+      var usados = picks.slice(0, qtd);
+      picks.forEach(function (s, i) { s.closest("label").hidden = i >= qtd; });
+      var cols = usados.map(function (s) { return +s.value; });
+      var ver = function (i) { return !qtd || cols.indexOf(i) >= 0; };
+      tabela.style.setProperty("--n", qtd || 8);
+      Array.prototype.forEach.call(tabela.tHead.rows[0].cells, function (c, i) { if (i) c.hidden = !ver(i - 1); });
+      var so = dif.getAttribute("aria-checked") === "true";
+      grupos.forEach(function (tb) {
+        var total = 0, sub = null, subTem = false;
+        Array.prototype.forEach.call(tb.rows, function (tr) {
+          if (tr.classList.contains("cmp-group")) { if (sub) sub.hidden = !subTem; sub = tr; subTem = false; return; }
+          if (!tr.classList.contains("cmp-linha")) return;
+          var vals = [];
+          for (var i = 1; i < tr.cells.length; i++) { tr.cells[i].hidden = !ver(i - 1); if (ver(i - 1)) vals.push(tr.cells[i].textContent); }
+          tr.hidden = so && vals.every(function (v) { return v === vals[0]; });
+          if (!tr.hidden) { total++; subTem = true; }
+        });
+        if (sub) sub.hidden = !subTem;
+        tb.hidden = !total;
+        tb.querySelector("small").textContent = total + (so ? (total === 1 ? " diferença" : " diferenças") : (total === 1 ? " item" : " itens"));
       });
+      rotulo();
     };
-    pick.addEventListener("change", applyPick);
-    applyPick();
-    table.classList.add("has-pick");
-    // No celular, cada área abre e fecha; a primeira começa aberta.
-    if (window.matchMedia("(max-width: 760px)").matches) {
-      Array.prototype.forEach.call(table.tBodies, function (tb, i) {
-        var span = tb.querySelector(".cmp-area span");
-        if (!span) return;
-        var b = document.createElement("button");
-        b.type = "button";
-        b.textContent = span.textContent;
-        span.replaceWith(b);
-        var set = function (open) { tb.classList.toggle("is-closed", !open); b.setAttribute("aria-expanded", String(open)); };
-        b.addEventListener("click", function () { set(tb.classList.contains("is-closed")); });
-        set(i === 0);
+    picks.forEach(function (s) {
+      s.dataset.antes = s.value;
+      s.addEventListener("change", function () {
+        picks.forEach(function (o) { if (o !== s && o.value === s.value) { o.value = s.dataset.antes; } });
+        var qtd = telaPequena.matches ? 2 : 3;
+        var ord = picks.slice(0, qtd).map(function (o) { return +o.value; }).sort(function (a, b) { return a - b; });
+        picks.forEach(function (o, i) { if (i < qtd) o.value = ord[i]; o.dataset.antes = o.value; });
+        pinta();
       });
-    }
+    });
+    dif.addEventListener("click", function () {
+      var on = dif.getAttribute("aria-checked") !== "true";
+      dif.setAttribute("aria-checked", String(on));
+      pinta();
+      if (on) grupos.forEach(function (g) { abre(g, true); });
+      rotulo();
+    });
+    tudo.addEventListener("click", function () {
+      var abrir = tudo.textContent === "Abrir tudo";
+      grupos.forEach(function (g) { abre(g, abrir); });
+      rotulo();
+    });
+    grupos.forEach(function (tb, i) {
+      tb.querySelector("button").addEventListener("click", function () { abre(tb, tb.classList.contains("is-closed")); rotulo(); });
+      abre(tb, i < (telaPequena.matches ? 1 : 2));
+    });
+    var topo = function () { tabela.style.setProperty("--topo", document.querySelector(".site-header").offsetHeight + "px"); };
+    topo();
+    window.addEventListener("resize", topo);
+    telaMedia.addEventListener("change", pinta);
+    telaPequena.addEventListener("change", pinta);
+    pinta();
   }
 
   /* ---------- Barra de ação no celular: some perto do topo e da chamada final ---------- */

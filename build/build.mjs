@@ -625,11 +625,11 @@ ${bioBlock()}
 
 ${appsBlock()}
 
-<section class="section" aria-labelledby="planos-t"><div class="wrap">
+<section class="section" id="planos" aria-labelledby="planos-t"><div class="wrap">
 <div class="section-head"><h2 id="planos-t">Planos mensais, sem fidelidade</h2><p class="lead">De R$ ${plans[0].price} a R$ ${plans.at(-1).price} por mês. Teste grátis por 20 dias.</p></div>
 ${testeBlock()}
-${plansBlock(["basico", "plus", "crescimento"])}
-<div class="btn-row center-row"><a class="btn btn-ghost" href="/planos/">Comparar os ${plans.length} planos</a></div>
+${plansBlock()}
+<div class="btn-row center-row"><a class="btn btn-ghost" href="/planos/#comparar">Comparar recursos lado a lado</a></div>
 </div></section>
 
 ${faqBlock(faqs)}
@@ -641,9 +641,10 @@ ${ctaBlock()}`;
 
 const planNote = "Loja virtual BrinderozSHOP e nota fiscal inclusas a partir do plano Plus. Shopee e Mercado Livre a partir do Crescimento.";
 
-function plansBlock(ids) {
-  const list = ids ? plans.filter((p) => ids.includes(p.id)) : plans;
-  return `<div class="plans${ids ? " plans-home" : ""}">${list.map((p) => `<article class="plan${p.featured ? " is-featured" : ""}" aria-labelledby="plan-${p.id}">
+const setaVoltar = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>`;
+
+function plansBlock() {
+  return `<div class="plans">${plans.map((p) => `<article class="plan${p.featured ? " is-featured" : ""}" aria-labelledby="plan-${p.id}">
 <div class="plan-head"><h3 id="plan-${p.id}">${p.name}</h3>${p.featured ? "<span>Recomendado</span>" : ""}</div>
 <p class="plan-price">R$ ${p.price}<small> /mês</small></p>
 <p class="muted plan-for">${esc(p.for)}</p>
@@ -741,24 +742,26 @@ function plansPage() {
   const title = `Planos e Preços do Brinderoz: a partir de R$ ${plans[0].price}/mês`;
   const description = `${plans.length} planos de R$ ${plans[0].price} a R$ ${plans.at(-1).price} por mês, com loja virtual e nota fiscal a partir do Plus. Teste grátis por 20 dias, sem fidelidade.`;
   const trail = [["Início", "/"], ["Planos", path]];
+  const icones = { Limites: "chart", Vendas: "bag", "Loja virtual": "cube", Produtos: "cup", Financeiro: "wallet", "Produção": "printer", Entrega: "box", "Equipe e divulgação": "users", "Integrações": "spark" };
   const cell = (v, i) => {
     const f = plans[i].featured ? " is-featured" : "";
-    return v === 1 ? `<td class="yes${f}" aria-label="Incluso">✓</td>` : v === 0 ? `<td class="no${f}" aria-label="Não incluso">—</td>` : `<td class="val${f}">${esc(v)}</td>`;
+    return v === 1 ? `<td role="cell" class="yes${f}" aria-label="Incluso">✓</td>` : v === 0 ? `<td role="cell" class="no${f}" aria-label="Não incluso">–</td>` : `<td role="cell" class="val${f}">${esc(v)}</td>`;
   };
-  const span = plans.length + 1;
-  const compareRows = compare.map(([g, rows]) => `<tbody><tr class="cmp-area"><th scope="colgroup" colspan="${span}"><span>${esc(g)}</span></th></tr>${rows.map(([n, vals, grupo], i) =>
-    `${grupo && grupo !== rows[i - 1]?.[2] ? `<tr class="cmp-group"><th scope="colgroup" colspan="${span}"><span>${esc(grupo)}</span></th></tr>` : ""}<tr><th scope="row">${esc(n)}</th>${vals.map(cell).join("")}</tr>`).join("")}</tbody>`).join("");
+  const compareRows = compare.map(([g, rows]) => `<tbody role="rowgroup"><tr role="row" class="cmp-area"><th role="rowheader" scope="colgroup" colspan="${plans.length + 1}"><button type="button" aria-expanded="true"><i>${spIco(icones[g] || "spark", 24)}</i><b>${esc(g)}</b><small>${rows.length} ${rows.length === 1 ? "item" : "itens"}</small></button></th></tr>${rows.map(([n, vals, grupo], i) =>
+    `${grupo && grupo !== rows[i - 1]?.[2] ? `<tr role="row" class="cmp-group"><th role="rowheader" scope="colgroup" colspan="${plans.length + 1}">${esc(grupo)}</th></tr>` : ""}<tr role="row" class="cmp-linha"><th role="rowheader" scope="row">${esc(n)}</th>${vals.map(cell).join("")}</tr>`).join("")}</tbody>`).join("");
   const body = `
-<section class="hero" aria-labelledby="hero-t" style="padding-bottom:48px"><div class="wrap">${crumbs(trail)}
+<section class="hero" aria-labelledby="hero-t" style="padding-bottom:48px"><div class="wrap"><a class="voltar" href="/#planos" data-voltar>${setaVoltar}Voltar</a>
 <h1 id="hero-t" style="max-width:16ch">Planos do Brinderoz</h1>
 <p class="lead" style="margin:20px 0 40px">Escolha o plano do tamanho da sua operação. Mensal, sem fidelidade e com teste grátis por 20 dias.</p>
 ${testeBlock()}
-${plansBlock()}
+<div id="todos-os-planos">${plansBlock()}</div>
 </div></section>
-<section class="section section-mist" aria-labelledby="cmp-t"><div class="wrap">
-<h2 id="cmp-t">Compare os recursos</h2>
-<div class="cmp-pick"><label for="cmp-plano">Ver os recursos do plano</label><select id="cmp-plano" data-cmp-pick>${plans.map((p, i) => `<option value="${i}"${p.featured ? " selected" : ""}>${esc(p.name)}, R$ ${p.price}/mês</option>`).join("")}</select></div>
-<div class="table-scroll cmp-wrap" tabindex="0" role="region" aria-label="Comparativo dos planos"><table class="compare"><thead><tr><th scope="col">Recurso</th>${plans.map((p) => `<th scope="col"${p.featured ? ' class="is-featured"' : ""}>${esc(p.name)}<small>R$ ${p.price}/mês</small></th>`).join("")}</tr></thead>${compareRows}</table></div>
+<section class="section section-mist" id="comparar" aria-labelledby="cmp-t"><div class="wrap">
+<div class="cmp-topo"><h2 id="cmp-t">Compare os planos</h2><a class="voltar" href="/#planos" data-voltar>${setaVoltar}Voltar</a></div>
+<div class="cmp-acoes"><div class="cmp-escolha">${[2, 3, 4].map((v, k) => `<label><span>Plano ${k + 1}</span><select data-cmp-pick>${plans.map((p, i) => `<option value="${i}"${i === v ? " selected" : ""}>${esc(p.name)}</option>`).join("")}</select></label>`).join("")}</div>
+<button type="button" class="cmp-dif" role="switch" aria-checked="false" data-cmp-dif><i></i>Só as diferenças</button><button type="button" class="cmp-tudo" data-cmp-tudo>Abrir tudo</button></div>
+<div class="cmp-wrap"><table class="compare" role="table" aria-labelledby="cmp-t" style="--n:${plans.length}"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Recurso</th>${plans.map((p) => `<th scope="col" role="columnheader"${p.featured ? ' class="is-featured"' : ""}>${esc(p.name)}<small>R$ ${p.price}<span>/mês</span></small></th>`).join("")}</tr></thead>${compareRows}</table></div>
+<div class="btn-row center-row"><a class="btn btn-primary" href="${site.signup}">Testar grátis por 20 dias</a><a class="btn btn-ghost" href="#todos-os-planos">Ver preços dos planos</a></div>
 </div></section>
 ${faqBlock(planFaqs, "Dúvidas sobre os planos")}
 ${ctaBlock()}`;

@@ -27,7 +27,7 @@ for (const [html, lista] of [[home, plans.filter((p) => ["basico", "plus", "cres
   }
 }
 assert.match(home, /<h1 id="hero-t">Seu negócio de personalizados/);
-assert.equal((planos.match(/<table class="compare">/g) || []).length, 1);
+assert.equal((planos.match(/<table class="compare"/g) || []).length, 1);
 assert.equal((planos.match(/<th scope="col"/g) || []).length, plans.length + 1);
 
 const pages = ["index.html", "planos/index.html", "funcionalidades/index.html", "aplicativo/index.html",

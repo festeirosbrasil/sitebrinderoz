@@ -1,10 +1,10 @@
-// Portugal: o sistema já está em português, por isso o botão leva ao teste grátis.
+// Portugal: o sistema já está em português; o botão abre o WhatsApp, como nos outros países.
 export default {
-  dir: "pt", lang: "pt-PT", og: "pt_PT", currency: "EUR", nome: "Português (Portugal)", trial: true,
+  dir: "pt", lang: "pt-PT", og: "pt_PT", currency: "EUR", nome: "Português (Portugal)",
   wa: "Olá! Tenho um negócio em Portugal e gostava de conhecer o Brinderoz. ",
   ui: {
     skip: "Saltar para o conteúdo", homeAria: "Brinderoz, página inicial", open: "Abrir menu", close: "Fechar menu", main: "Principal", crumb: "Está em", home: "Início",
-    trades: "Setores", features: "Funcionalidades", faq: "Perguntas", cta: "Experimentar grátis", ctaShort: "Experimentar", talk: "Falar no WhatsApp", languages: "Idiomas", contact: "Contacto", product: "Produto",
+    trades: "Setores", features: "Funcionalidades", faq: "Perguntas", cta: "Falar no WhatsApp", ctaShort: "WhatsApp", talk: "Falar no WhatsApp", languages: "Idiomas", contact: "Contacto", product: "Produto",
     note: ["20 dias grátis", "Sem cartão", "Funciona no browser"],
     footer: "Software de gestão para quem trabalha com produtos personalizados.", rights: "Todos os direitos reservados.", terms: "Termos de utilização", privacy: "Privacidade", inPt: "",
     prod: "Produção", ktabs: ["Quadro", "Calendário", "Concluídos"], search: "Procurar", status: "ESTADO", delivered: "Entregue", waiting: "EM ESPERA", art: "Arte do cliente", urgent: "FALTAM", day: "1 dia", days: "{n} dias", pickup: "Levantamento", ship: "Envio", msg: "Contactar cliente",
@@ -47,6 +47,6 @@ export default {
   ],
   setores: ["Gráficas e publicidade", "Estamparia e fardas", "Sublimação", "Gravação a laser", "Impressão 3D", "Brindes publicitários", "Papelaria personalizada", "Bordados"],
   exemplo: { quote: ["Café Central", "Caneca branca 325 ml", "Papel e tinta", "Caixa individual"], stock: [["Caneca branca 325 ml", "unidades"], ["Papel de sublimação", "folhas"], ["Tinta magenta", "ml"], ["T-shirt branca, M", "unidades"]], art: ["Café Central", "Arte da caneca"] },
-  seg: { faqH: "Perguntas frequentes", faqP: "Não encontrou a sua dúvida? Fale com a nossa equipa.", ctaH: "Experimente o Brinderoz durante 20 dias", ctaP: "Crie a conta, escolha Portugal e euro no registo e acompanhe as encomendas desta semana no quadro de produção." },
+  seg: { faqH: "Perguntas frequentes", faqP: "Não encontrou a sua dúvida? Fale com a nossa equipa.", ctaH: "Experimente o Brinderoz durante 20 dias", ctaP: "Fale connosco no WhatsApp e conte o que produz. Ajudamos a criar a conta, já com Portugal e euro." },
   segs: {},
 };

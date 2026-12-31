@@ -10,9 +10,7 @@ export function paginasIntl({ esc, abs, I, spIco, logo, PEEL, ASSET_V }) {
     const u = l.ui;
     const money = (n) => n.toLocaleString(l.lang, { style: "currency", currency: l.currency });
     const dias = (n) => (n === 1 ? u.day : u.days.replace("{n}", n));
-    const alvo = l.trial ? site.signup : zap(l);
-    const ico = l.trial ? "" : I.wa + " ";
-    const cta = (cls = "btn-primary", texto = u.cta) => `<a class="btn ${cls}" href="${alvo}">${ico}${esc(texto)}</a>`;
+    const cta = (cls = "btn-primary", texto = u.cta) => `<a class="btn ${cls}" href="${zap(l)}">${I.wa} ${esc(texto)}</a>`;
     const note = `<p class="hero-note">${u.note.map((t) => `<span>${I.check}${esc(t)}</span>`).join("")}</p>`;
     const h = `/${l.dir}/`;
 
@@ -170,7 +168,7 @@ ${low < 0 ? "" : `<div class="s-alert">${I.alert}<span>${esc(u.low.replace("{x}"
     function home() {
       const t = l.home, ex = l.exemplo || l.segs.sublimation, b = base.sublimation;
       const icos = ["tick", "tick", "box", "tick"];
-      const body = `<section class="tp tp4" aria-labelledby="hero-t"><div class="wrap tp4-g"><div class="tp-copy"><h1 id="hero-t">${esc(t.h1)}</h1><p class="lead">${esc(t.lead)}</p><div class="btn-row">${cta()}${l.trial ? `<a class="btn btn-ghost" href="${zap(l)}">${I.wa} ${esc(u.talk)}</a>` : `<a class="btn btn-ghost" href="#features">${esc(u.features)}</a>`}</div>${note}</div>
+      const body = `<section class="tp tp4" aria-labelledby="hero-t"><div class="wrap tp4-g"><div class="tp-copy"><h1 id="hero-t">${esc(t.h1)}</h1><p class="lead">${esc(t.lead)}</p><div class="btn-row">${cta()}<a class="btn btn-ghost" href="#features">${esc(u.features)}</a></div>${note}</div>
 <div class="tp4-palco" data-passo="0" data-passos="4" aria-hidden="true"><img src="/assets/brand/mascote-branco.webp" alt="" width="720" height="720" fetchpriority="high">${t.toasts.map(([a, d], i) => `<div class="tp4-av"><i>${I[icos[i]]}</i><span><b>${esc(a)}</b>${esc(d)}</span></div>`).join("")}</div></div>${PEEL}</section>
 
 <section class="section sec-cena" aria-labelledby="cena-t"><div class="wrap">${head("cena-t", t.sceneH, t.sceneP)}

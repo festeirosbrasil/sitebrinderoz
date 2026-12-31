@@ -12,23 +12,23 @@ fbq('track','PageView')};
 try{if(JSON.parse(localStorage.getItem('brz_cookies')).v==='sim')brzPixel()}catch(e){}
 </script>`;
 
+// [texto, link da política, recusar, aceitar, reabrir o aviso]
 const TEXTOS = {
-  "pt-BR": ["Cookies de marketing", "Se você aceitar, a Meta recebe suas visitas e, no cadastro, seu e-mail e telefone codificados. Assim sabemos quais anúncios funcionam. Se recusar, tudo funciona igual.", "Política de privacidade", "Recusar", "Aceitar", "Preferências de cookies"],
-  "pt-PT": ["Cookies de marketing", "Se aceitar, a Meta recebe as suas visitas e, no registo, o seu e-mail e telefone codificados. Assim sabemos que anúncios funcionam. Se recusar, tudo funciona da mesma forma.", "Política de privacidade", "Recusar", "Aceitar", "Preferências de cookies"],
-  en: ["Marketing cookies", "If you accept, Meta receives your visits and, when you sign up, your email and phone in hashed form. That tells us which ads work. If you decline, everything works the same.", "Privacy policy (in Portuguese)", "Decline", "Accept", "Cookie preferences"],
-  es: ["Cookies de marketing", "Si aceptas, Meta recibe tus visitas y, al registrarte, tu correo y teléfono cifrados con hash. Así sabemos qué anuncios funcionan. Si rechazas, todo funciona igual.", "Política de privacidad (en portugués)", "Rechazar", "Aceptar", "Preferencias de cookies"],
-  fr: ["Cookies marketing", "Si vous acceptez, Meta reçoit vos visites et, à l'inscription, votre e-mail et votre téléphone sous forme hachée. Nous savons ainsi quelles publicités fonctionnent. Si vous refusez, tout fonctionne de la même façon.", "Politique de confidentialité (en portugais)", "Refuser", "Accepter", "Préférences de cookies"],
-  de: ["Marketing-Cookies", "Wenn Sie zustimmen, erhält Meta Ihre Besuche und bei der Registrierung Ihre E-Mail-Adresse und Telefonnummer in gehashter Form. So sehen wir, welche Anzeigen wirken. Wenn Sie ablehnen, funktioniert alles genauso.", "Datenschutz (auf Portugiesisch)", "Ablehnen", "Akzeptieren", "Cookie-Einstellungen"],
-  it: ["Cookie di marketing", "Se accetti, Meta riceve le tue visite e, alla registrazione, la tua e-mail e il tuo telefono in forma cifrata con hash. Così sappiamo quali annunci funzionano. Se rifiuti, tutto funziona allo stesso modo.", "Informativa sulla privacy (in portoghese)", "Rifiuta", "Accetta", "Preferenze cookie"],
+  "pt-BR": ["Usamos cookies para medir nossos anúncios.", "Política de privacidade", "Recusar", "Aceitar", "Preferências de cookies"],
+  "pt-PT": ["Usamos cookies para medir os nossos anúncios.", "Política de privacidade", "Recusar", "Aceitar", "Preferências de cookies"],
+  en: ["We use cookies to measure our ads.", "Privacy policy (in Portuguese)", "Decline", "Accept", "Cookie preferences"],
+  es: ["Usamos cookies para medir nuestros anuncios.", "Política de privacidad (en portugués)", "Rechazar", "Aceptar", "Preferencias de cookies"],
+  fr: ["Nous utilisons des cookies pour mesurer nos publicités.", "Confidentialité (en portugais)", "Refuser", "Accepter", "Préférences de cookies"],
+  de: ["Wir verwenden Cookies, um unsere Anzeigen zu messen.", "Datenschutz (auf Portugiesisch)", "Ablehnen", "Akzeptieren", "Cookie-Einstellungen"],
+  it: ["Usiamo i cookie per misurare i nostri annunci.", "Privacy (in portoghese)", "Rifiuta", "Accetta", "Preferenze cookie"],
 };
 const textos = (lang) => TEXTOS[lang] || TEXTOS[lang.split("-")[0]] || TEXTOS["pt-BR"];
 
 export const avisoCookies = (lang, erp) => {
-  const [titulo, texto, politica, nao, sim] = textos(lang);
-  return `<section class="aviso-cookies" data-cookies data-nosnippet aria-labelledby="cookies-t" hidden>
-<h2 id="cookies-t">${titulo}</h2>
+  const [texto, politica, nao, sim] = textos(lang);
+  return `<section class="aviso-cookies" data-cookies data-nosnippet aria-label="Cookies" hidden>
 <p>${texto} <a href="${erp}/privacidade">${politica}</a></p>
 <div><button type="button" data-cookies-escolha="nao">${nao}</button><button type="button" data-cookies-escolha="sim">${sim}</button></div>
 </section>`;
 };
-export const linkCookies = (lang) => `<button type="button" data-cookies-abrir>${textos(lang)[5]}</button>`;
+export const linkCookies = (lang) => `<button type="button" data-cookies-abrir>${textos(lang)[4]}</button>`;

@@ -7,7 +7,7 @@ import { join, dirname } from "node:path";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { versoesDoBr } from "./intl/base.mjs";
+import { chaveDoBr, menuIdiomas, versoesDoBr } from "./intl/base.mjs";
 import { paginasIntl } from "./intl/render.mjs";
 import { avisoCookies, linkCookies, metaHead } from "./meta.mjs";
 import { site, plans, compare, integrations, featureGroups, highlights, segments, faqs, fiscal, shopee } from "./content.mjs";
@@ -71,6 +71,7 @@ function header(path) {
 <header class="site-header">
   <nav class="wrap nav" aria-label="Principal">
     <a class="brand" href="/" aria-label="Brinderoz, página inicial">${logo()}</a>
+    ${menuIdiomas({ k: chaveDoBr(path), atual: "pt-BR", rotulo: "Idioma", chev: I.chev })}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
     <ul class="nav-links">
       ${drop("menu-produto", "Produto", produto)}

@@ -1,7 +1,7 @@
 // Monta as páginas em outros idiomas com o mesmo visual do site em português.
 import { site } from "../content.mjs";
 import { avisoCookies, linkCookies, metaHead } from "../meta.mjs";
-import { idiomas, base, chaves, caminho, versoes, updated } from "./base.mjs";
+import { idiomas, base, chaves, caminho, versoes, updated, menuIdiomas } from "./base.mjs";
 
 export function paginasIntl({ esc, abs, I, spIco, logo, PEEL, ASSET_V }) {
   const zap = (l) => `${site.whatsapp.split("?")[0]}?text=${encodeURIComponent(l.wa)}`;
@@ -15,10 +15,11 @@ export function paginasIntl({ esc, abs, I, spIco, logo, PEEL, ASSET_V }) {
     const note = `<p class="hero-note">${u.note.map((t) => `<span>${I.check}${esc(t)}</span>`).join("")}</p>`;
     const h = `/${l.dir}/`;
 
-    const header = () => `<a class="skip" href="#conteudo">${esc(u.skip)}</a>
+    const header = (k) => `<a class="skip" href="#conteudo">${esc(u.skip)}</a>
 <header class="site-header">
   <nav class="wrap nav" aria-label="${esc(u.main)}">
     <a class="brand" href="${h}" aria-label="${esc(u.homeAria)}">${logo()}</a>
+    ${menuIdiomas({ k, atual: l.lang, rotulo: esc(u.languages), chev: I.chev })}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-label="${esc(u.open)}"><span></span><span></span><span></span></button>
     <ul class="nav-links">
       ${Object.keys(l.segs).length ? `<li><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="menu-seg">${esc(u.trades)} ${I.chev}</button>
@@ -92,7 +93,7 @@ ${metaHead}
 <script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>
 </head>
 <body>
-${header()}
+${header(k)}
 <main id="conteudo">
 ${body}
 </main>

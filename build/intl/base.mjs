@@ -30,6 +30,16 @@ export function versoes(k) {
   return [...v, ["x-default", caminho(en, k)]];
 }
 export function versoesDoBr(path) {
-  const k = path === "/" ? "home" : chaves.find((c) => base[c].br === path);
+  const k = chaveDoBr(path);
   return k ? versoes(k) : null;
 }
+
+const GLOBO = '<svg class="lang-globo" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="M2.75 10h14.5M10 2.75c2 2 3 4.4 3 7.25s-1 5.25-3 7.25c-2-2-3-4.4-3-7.25s1-5.25 3-7.25Z"/></svg>';
+
+// Troca de idioma no topo. Leva à mesma página no outro idioma ou, se ela não existir, ao início dele.
+export function menuIdiomas({ k, atual, rotulo, chev }) {
+  const itens = [["pt-BR", "Português (Brasil)", k ? brDe(k) : "/"], ...idiomas.map((l) => [l.lang, l.nome, (k && caminho(l, k)) || caminho(l, "home")])];
+  return `<div class="nav-lang"><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="menu-idioma" aria-label="${rotulo}: ${itens.find(([l]) => l === atual)[1]}">${GLOBO}<span>${atual.slice(0, 2).toUpperCase()}</span>${chev}</button>
+      <div class="nav-menu" id="menu-idioma">${itens.map(([l, nome, href]) => `<a href="${href}" lang="${l}" hreflang="${l}"${l === atual ? ' aria-current="true"' : ""}>${nome}</a>`).join("")}</div></div>`;
+}
+export const chaveDoBr = (path) => (path === "/" ? "home" : chaves.find((c) => base[c].br === path));

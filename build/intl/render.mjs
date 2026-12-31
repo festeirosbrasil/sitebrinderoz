@@ -1,6 +1,6 @@
 // Monta as páginas em outros idiomas com o mesmo visual do site em português.
 import { site } from "../content.mjs";
-import { metaHead, metaNoscript } from "../meta.mjs";
+import { avisoCookies, linkCookies, metaHead } from "../meta.mjs";
 import { idiomas, base, chaves, caminho, versoes, updated } from "./base.mjs";
 
 export function paginasIntl({ esc, abs, I, spIco, logo, PEEL, ASSET_V }) {
@@ -43,9 +43,10 @@ export function paginasIntl({ esc, abs, I, spIco, logo, PEEL, ASSET_V }) {
       ${col(u.contact, [a(zap(l), "WhatsApp")])}
     </div>
     <div class="footer-base"><span>© 2027 Brinderoz. ${esc(u.rights)}</span>
-      <span class="footer-legal">${[["termos", u.terms], ["privacidade", u.privacy]].map(([p, t]) => `<a href="${site.erp}/${p}" hreflang="pt-BR">${esc(t)}${u.inPt ? ` (${esc(u.inPt)})` : ""}</a>`).join("")}</span></div>
+      <span class="footer-legal">${[["termos", u.terms], ["privacidade", u.privacy]].map(([p, t]) => `<a href="${site.erp}/${p}" hreflang="pt-BR">${esc(t)}${u.inPt ? ` (${esc(u.inPt)})` : ""}</a>`).join("")}${linkCookies(l.lang)}</span></div>
   </div></footer>
-<div class="cta-dock" data-dock>${cta()}</div>`;
+<div class="cta-dock" data-dock>${cta()}</div>
+${avisoCookies(l.lang, site.erp)}`;
     };
 
     const layout = ({ k, title, description, body, ld }) => {
@@ -91,7 +92,6 @@ ${metaHead}
 <script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>
 </head>
 <body>
-${metaNoscript}
 ${header()}
 <main id="conteudo">
 ${body}

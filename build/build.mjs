@@ -9,7 +9,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { versoesDoBr } from "./intl/base.mjs";
 import { paginasIntl } from "./intl/render.mjs";
-import { metaHead, metaNoscript } from "./meta.mjs";
+import { avisoCookies, linkCookies, metaHead } from "./meta.mjs";
 import { site, plans, compare, integrations, featureGroups, highlights, segments, faqs, fiscal, shopee } from "./content.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -104,11 +104,12 @@ function footer() {
     </div>
     <div class="footer-base">
       <span>© 2027 Brinderoz. Todos os direitos reservados.</span>
-      <span class="footer-legal"><a href="${site.erp}/termos">Termos de uso</a><a href="${site.erp}/privacidade">Privacidade</a></span>
+      <span class="footer-legal"><a href="${site.erp}/termos">Termos de uso</a><a href="${site.erp}/privacidade">Privacidade</a>${linkCookies("pt-BR")}</span>
     </div>
   </div>
 </footer>
-<div class="cta-dock" data-dock><a class="btn btn-primary" href="${site.signup}">Criar conta grátis</a><a class="btn btn-ghost dock-wa" href="${site.whatsapp}" aria-label="Falar no WhatsApp">${I.wa}</a></div>`;
+<div class="cta-dock" data-dock><a class="btn btn-primary" href="${site.signup}">Criar conta grátis</a><a class="btn btn-ghost dock-wa" href="${site.whatsapp}" aria-label="Falar no WhatsApp">${I.wa}</a></div>
+${avisoCookies("pt-BR", site.erp)}`;
 }
 
 /* ---------------- JSON-LD ---------------- */
@@ -215,7 +216,6 @@ ${metaHead}
 <script type="application/ld+json">${JSON.stringify(graph)}</script>
 </head>
 <body>
-${metaNoscript}
 ${header(path)}
 <main id="conteudo">
 ${body}

@@ -1,4 +1,4 @@
-# Brinderoz, conteúdo completo do site (atualizado em 2026-12-29)
+# Brinderoz, conteúdo completo do site (atualizado em 2026-12-31)
 
 Brinderoz é um ERP online para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia, gravação a laser, impressão 3D e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.
 

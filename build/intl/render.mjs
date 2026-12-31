@@ -1,5 +1,6 @@
 // Monta as páginas em outros idiomas com o mesmo visual do site em português.
 import { site } from "../content.mjs";
+import { metaHead, metaNoscript } from "../meta.mjs";
 import { idiomas, base, chaves, caminho, versoes, updated } from "./base.mjs";
 
 export function paginasIntl({ esc, abs, I, spIco, logo, PEEL, ASSET_V }) {
@@ -75,17 +76,22 @@ ${vs.map(([hl, p]) => `<link rel="alternate" hreflang="${hl}" href="${abs(p)}">`
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${abs("/assets/logo-512.png")}">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
-<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/icone/brinderoz-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icone/brinderoz-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/icone/brinderoz.svg">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/css/site.css?v=${ASSET_V}">
+${metaHead}
 <script src="/assets/js/site.js?v=${ASSET_V}" defer></script>
+<script src="/assets/js/medicao.js?v=${ASSET_V}" defer></script>
 <script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>
 </head>
 <body>
+${metaNoscript}
 ${header()}
 <main id="conteudo">
 ${body}

@@ -14,7 +14,7 @@ export const site = {
   youtube: "https://www.youtube.com/@brinderoz",
   appStore: "https://apps.apple.com/br/app/brinderoz/id6818638116",
   playStore: "https://play.google.com/store/apps/details?id=br.com.brinderoz",
-  updated: "2026-12-29",
+  updated: "2026-12-31",
   tagline: "O maior ERP do Brasil para empresas de personalizados",
   oneLiner:
     "Brinderoz é um ERP online para empresas de personalizados: gráficas rápidas, papelarias personalizadas, sublimação, estamparia, gravação a laser, impressão 3D e brindes corporativos. Reúne orçamento com margem, aprovação de arte, produção em Kanban, estoque de insumos, PDV, financeiro e loja online BrinderozSHOP, no navegador e nos aplicativos para iPhone e Android.",

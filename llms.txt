@@ -29,6 +29,7 @@ Fatos principais:
 
 - [Funcionalidades](https://www.brinderoz.com.br/funcionalidades/): lista completa de recursos por área (vendas, produção, precificação, estoque, financeiro, loja, fretes e equipe).
 - [Planos e preços](https://www.brinderoz.com.br/planos/): comparação detalhada entre os planos.
+- [Criar conta grátis](https://www.brinderoz.com.br/criar-conta/): teste de 20 dias, sem cartão e sem agendar demonstração.
 - [Aplicativo](https://www.brinderoz.com.br/aplicativo/): app para iPhone e Android.
 - [Nota fiscal](https://www.brinderoz.com.br/nota-fiscal/): emissão de NF-e, NFC-e e NFS-e com IBS e CBS da reforma tributária, DF-e com notas recebidas de fornecedores e envio para o contador.
 - [Loja virtual](https://www.brinderoz.com.br/loja-virtual/): BrinderozSHOP, loja ligada aos produtos, preços e estoque do ERP, com catálogos de importadoras.

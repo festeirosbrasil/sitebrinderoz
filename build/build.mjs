@@ -9,11 +9,12 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { versoesDoBr } from "./intl/base.mjs";
 import { paginasIntl } from "./intl/render.mjs";
+import { metaHead, metaNoscript } from "./meta.mjs";
 import { site, plans, compare, integrations, featureGroups, highlights, segments, faqs, fiscal, shopee } from "./content.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 // Versão dos assets = hash do CSS+JS: qualquer mudança neles invalida o cache do navegador.
-const ASSET_V = createHash("sha1").update(readFileSync(join(ROOT, "assets/css/site.css"))).update(readFileSync(join(ROOT, "assets/js/site.js"))).digest("hex").slice(0, 8);
+const ASSET_V = createHash("sha1").update(readFileSync(join(ROOT, "assets/css/site.css"))).update(readFileSync(join(ROOT, "assets/js/site.js"))).update(readFileSync(join(ROOT, "assets/js/medicao.js"))).digest("hex").slice(0, 8);
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -80,7 +81,7 @@ function header(path) {
     </ul>
     <div class="nav-cta">
       <a class="btn btn-quiet" href="${site.login}">Entrar</a>
-      <a class="btn btn-primary" href="${site.signup}">Testar grátis</a>
+      <a class="btn btn-primary" href="${site.signup}">Criar conta grátis</a>
     </div>
   </nav>
 </header>`;
@@ -99,7 +100,7 @@ function footer() {
       ${col("Produto", [...produto.map(([h, t]) => [h, t]), ["/planos/", "Planos e preços"], [CHAT, "BrinderozCHAT"]])}
       ${col("Segmentos", segments.map((s) => [`/${s.slug}/`, s.nav]))}
       ${col("Conteúdo", [["/blog/", "Blog"], [AJUDA, "Central de ajuda"], [site.youtube, "YouTube"], ["/llms.txt", "Resumo para IAs"]])}
-      ${col("Contato", [[site.whatsapp, "WhatsApp"], [site.login, "Entrar no sistema"], [site.signup, "Criar conta grátis"]])}
+      ${col("Contato", [[site.whatsapp, "WhatsApp"], [site.login, "Entrar no sistema"], ["/criar-conta/", "Criar conta grátis"]])}
     </div>
     <div class="footer-base">
       <span>© 2027 Brinderoz. Todos os direitos reservados.</span>
@@ -107,7 +108,7 @@ function footer() {
     </div>
   </div>
 </footer>
-<div class="cta-dock" data-dock><a class="btn btn-primary" href="${site.signup}">Testar grátis por 20 dias</a><a class="btn btn-ghost dock-wa" href="${site.whatsapp}" aria-label="Falar no WhatsApp">${I.wa}</a></div>`;
+<div class="cta-dock" data-dock><a class="btn btn-primary" href="${site.signup}">Criar conta grátis</a><a class="btn btn-ghost dock-wa" href="${site.whatsapp}" aria-label="Falar no WhatsApp">${I.wa}</a></div>`;
 }
 
 /* ---------------- JSON-LD ---------------- */
@@ -199,17 +200,22 @@ ${(versoesDoBr(path) || [["pt-BR", path]]).map(([l, p]) => `<link rel="alternate
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${abs("/assets/og/brinderoz-og.png")}">
 <meta name="apple-itunes-app" content="app-id=6818638116">
-<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
-<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/icone/brinderoz-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icone/brinderoz-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/icone/brinderoz.svg">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/css/site.css?v=${ASSET_V}">
+${metaHead}
 <script src="/assets/js/site.js?v=${ASSET_V}" defer></script>
+<script src="/assets/js/medicao.js?v=${ASSET_V}" defer></script>
 <script type="application/ld+json">${JSON.stringify(graph)}</script>
 </head>
 <body>
+${metaNoscript}
 ${header(path)}
 <main id="conteudo">
 ${body}
@@ -656,7 +662,7 @@ function plansBlock() {
 <div><dt>Notas/mês</dt><dd>${p.invoices ? p.invoices.toLocaleString("pt-BR") : "—"}</dd></div>
 </dl>
 <details class="plan-more" open><summary>O que inclui</summary>${checks(p.highlights)}</details>
-<a class="btn ${p.featured ? "btn-primary" : "btn-ghost"}" href="${site.signup}">Testar o ${p.name}</a>
+<a class="btn ${p.featured ? "btn-primary" : "btn-ghost"}" href="${site.signup}" data-plano-id="${p.id}" data-plano-nome="${esc(p.name)}" data-plano-valor="${p.priceNum}">Testar o ${p.name}</a>
 </article>`).join("")}</div>
 <p class="muted" style="margin-top:24px;font-size:.93rem">${esc(planNote)}</p>`;
 }
@@ -771,6 +777,36 @@ ${ctaBlock()}`;
     ld: [pageLd(path, title, description), crumbLd(trail), SOFTWARE, faqLd(planFaqs, path)] }) };
 }
 
+/** Página de entrada para quem procura "criar conta" no Google; o cadastro em si fica no ERP. */
+function contaPage() {
+  const path = "/criar-conta/";
+  const title = "Criar conta grátis no Brinderoz: 20 dias de teste";
+  const description = "Crie sua conta no Brinderoz e teste por 20 dias grátis, sem cartão e sem agendar demonstração. Para gráficas, papelarias, sublimação e brindes.";
+  const trail = [["Início", "/"], ["Criar conta", path]];
+  const passos = [
+    ["Crie o seu acesso", "Informe e-mail e senha e confirme o código que chega no seu e-mail."],
+    ["Conte sobre a empresa", "Preencha os dados do seu negócio para o sistema ficar com a sua cara."],
+    ["Faça o primeiro pedido", "Cadastre um produto, monte o orçamento e acompanhe a produção."],
+  ];
+  const duvidas = [
+    ["O teste é grátis de verdade?", "Sim. São 20 dias grátis, sem cadastrar cartão e sem agendar demonstração."],
+    ["O que acontece quando os 20 dias terminam?", "Você escolhe um plano para continuar usando e segue na mesma conta, com o que já cadastrou. Nada é cobrado automaticamente."],
+    ["Já tenho conta. Por onde entro?", "Use o botão Entrar, no topo do site, ou o aplicativo para iPhone e Android com o mesmo e-mail e senha."],
+  ];
+  const body = `<section class="hero hero-plain" aria-labelledby="hero-t"><div class="wrap">${crumbs(trail)}
+<h1 id="hero-t">Crie sua conta grátis</h1>
+<p class="lead">Teste o Brinderoz por 20 dias com os seus produtos e pedidos.</p>
+<div class="btn-row"><a class="btn btn-primary" href="${site.signup}">Criar conta grátis</a><a class="btn btn-ghost" href="${site.login}">Já tenho conta</a></div>
+${heroNote()}</div></section>
+<section class="section section-mist" aria-labelledby="passos-t"><div class="wrap"><h2 id="passos-t">Comece em três passos</h2>
+<ol class="conta-passos">${passos.map(([t, d], i) => `<li><b aria-hidden="true">${i + 1}</b><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("")}</ol>
+<p class="conta-planos">Depois do teste, os planos começam em R$ ${plans[0].price} por mês. <a href="/planos/">Ver planos e preços</a></p></div></section>
+${faqBlock(duvidas, "Dúvidas sobre o teste")}
+${ctaBlock("Seu próximo pedido já pode entrar no sistema")}`;
+  return { path, html: layout({ path, title, description, keywords: ["criar conta Brinderoz", "Brinderoz teste grátis", "cadastro Brinderoz"], body,
+    ld: [pageLd(path, title, description), crumbLd(trail), faqLd(duvidas, path)] }) };
+}
+
 const appFaqs = [
   ["O aplicativo do Brinderoz é gratuito?", "O download é gratuito na App Store e no Google Play. Para usar, basta entrar com a mesma conta do seu plano."],
   ["O app tem as mesmas informações do computador?", "Sim. Pedidos, produção, vendas e clientes ficam na nuvem e aparecem iguais no navegador e no aplicativo."],
@@ -826,6 +862,7 @@ ${segs}
 
 - [Funcionalidades](${abs("/funcionalidades/")}): lista completa de recursos por área (vendas, produção, precificação, estoque, financeiro, loja, fretes e equipe).
 - [Planos e preços](${abs("/planos/")}): comparação detalhada entre os planos.
+- [Criar conta grátis](${abs("/criar-conta/")}): teste de 20 dias, sem cartão e sem agendar demonstração.
 - [Aplicativo](${abs("/aplicativo/")}): app para iPhone e Android.
 - [Nota fiscal](${abs("/nota-fiscal/")}): emissão de NF-e, NFC-e e NFS-e com IBS e CBS da reforma tributária, DF-e com notas recebidas de fornecedores e envio para o contador.
 - [Loja virtual](${abs("/loja-virtual/")}): BrinderozSHOP, loja ligada aos produtos, preços e estoque do ERP, com catálogos de importadoras.
@@ -1182,7 +1219,7 @@ ${ctaBlock()}
     ld: [crumbLd(trail), { "@type": "BlogPosting", headline: h1, description, datePublished: a.date, dateModified: site.updated, inLanguage: "pt-BR", mainEntityOfPage: abs(path), image: abs("/assets/og/brinderoz-og.png"), author: { "@id": abs("/#organization") }, publisher: { "@id": abs("/#organization") } }] }) };
 }
 
-const pages = [home(), ...segments.map(segmentPage), featuresPage(), plansPage(), lojaPage(), fiscalPage(), integrationsPage(), shopeePage(), appPage()];
+const pages = [home(), ...segments.map(segmentPage), featuresPage(), plansPage(), contaPage(), lojaPage(), fiscalPage(), integrationsPage(), shopeePage(), appPage()];
 mkdirSync(join(ROOT, "blog"), { recursive: true });
 for (const { file, html } of [blogIndex(), ...artigos.map(blogPost)]) writeFileSync(join(ROOT, file), html);
 const intl = paginasIntl({ esc, abs, I, SP, spIco, logo, PEEL, ASSET_V });

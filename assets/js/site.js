@@ -5,7 +5,10 @@
   var doc = document.documentElement;
   doc.classList.add("js");
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+  // Páginas internacionais informam idioma, moeda e textos no <html>; sem isso, vale o pt-BR.
+  var lang = doc.lang || "pt-BR";
+  var txt = function (k, padrao) { return doc.getAttribute("data-" + k) || padrao; };
+  var brl = new Intl.NumberFormat(lang, { style: "currency", currency: txt("moeda", "BRL") });
 
   /* ---------- Cabeçalho ---------- */
   var header = document.querySelector(".site-header");
@@ -20,7 +23,7 @@
       toggle.setAttribute("aria-expanded", String(open));
       header.classList.toggle("menu-open", open);
       doc.classList.toggle("no-scroll", open);
-      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+      toggle.setAttribute("aria-label", open ? txt("fechar", "Fechar menu") : txt("abrir", "Abrir menu"));
     });
 
     header.querySelectorAll(".nav-trigger").forEach(function (btn) {
@@ -51,7 +54,7 @@
   function countUp(el) {
     var to = parseFloat(el.getAttribute("data-count-to"));
     var isMoney = el.getAttribute("data-format") === "brl";
-    var fmt = function (v) { return isMoney ? brl.format(v) : Math.round(v).toLocaleString("pt-BR"); };
+    var fmt = function (v) { return isMoney ? brl.format(v) : Math.round(v).toLocaleString(lang); };
     if (reduced) { el.textContent = fmt(to); return; }
     var start = null, dur = 1100;
     var step = function (ts) {
@@ -300,7 +303,7 @@
       var margin = total ? (total - cost) / total : 0;
       out.textContent = Math.round(mk * 100) + "%";
       totalEl.textContent = brl.format(total);
-      marginEl.textContent = (margin * 100).toFixed(1).replace(".", ",") + "%";
+      marginEl.textContent = (margin * 100).toLocaleString(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "%";
       var box = marginEl.parentElement;
       box.classList.toggle("is-good", margin >= 0.3);
       box.classList.toggle("is-low", margin < 0.2);
@@ -461,7 +464,7 @@
         bump(cursor, -1); bump(cursor + 1, 1);
         if (cursor + 1 === last) {
           var tag = card.querySelector(".k-tag");
-          if (tag) { tag.className = "k-tag ok"; tag.innerHTML = "<span>STATUS</span><span>Entregue</span>"; }
+          if (tag) { tag.className = "k-tag ok"; tag.innerHTML = "<span>" + txt("status", "STATUS") + "</span><span>" + txt("entregue", "Entregue") + "</span>"; }
           var extra = to.querySelectorAll(".k-card");
           if (extra.length > 3) extra[extra.length - 1].remove();
         }
@@ -469,9 +472,9 @@
           var src = lists[last].querySelector(".k-card:last-child") || card;
           var fresh = src.cloneNode(true);
           var num = fresh.querySelector(".k-top span");
-          if (num) num.textContent = "Nº" + (nextNum++);
+          if (num) num.textContent = txt("no", "Nº") + (nextNum++);
           var t = fresh.querySelector(".k-tag");
-          if (t) { t.className = "k-tag"; t.innerHTML = "<span>URGENTE</span><span>3 dias restantes</span>"; }
+          if (t) { t.className = "k-tag"; t.innerHTML = "<span>" + txt("urgente", "URGENTE") + "</span><span>" + txt("dias", "3 dias restantes") + "</span>"; }
           lists[0].appendChild(fresh);
           bump(0, 1);
         }

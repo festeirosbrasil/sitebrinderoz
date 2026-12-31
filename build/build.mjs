@@ -7,6 +7,8 @@ import { join, dirname } from "node:path";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { versoesDoBr } from "./intl/base.mjs";
+import { paginasIntl } from "./intl/render.mjs";
 import { site, plans, compare, integrations, featureGroups, highlights, segments, faqs, fiscal, shopee } from "./content.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -180,7 +182,7 @@ function layout({ path, title, description, keywords = [], body, ld = [], type =
 <meta name="description" content="${esc(description)}">
 ${keywords.length ? `<meta name="keywords" content="${esc(keywords.join(", "))}">\n` : ""}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="${abs(path)}">
-<link rel="alternate" hreflang="pt-BR" href="${abs(path)}">
+${(versoesDoBr(path) || [["pt-BR", path]]).map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${abs(p)}">`).join("\n")}
 <link rel="alternate" type="text/plain" title="Resumo para IAs" href="${abs("/llms.txt")}">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="${type}">
@@ -882,12 +884,13 @@ Sitemap: ${abs("/sitemap.xml")}
 `;
 }
 
-function sitemap(paths) {
+function sitemap(paths, intl) {
   const blog = existsSync(join(ROOT, "blog")) ? readdirSync(join(ROOT, "blog")).filter((f) => f.endsWith(".html")).map((f) => f === "index.html" ? "/blog/" : `/blog/${f}`) : [];
   const pr = (p) => p === "/" ? "1.0" : p.startsWith("/sistema-para") ? "0.9" : p.startsWith("/blog/") && p !== "/blog/" ? "0.6" : "0.8";
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${[...paths, ...blog].map((p) => `  <url><loc>${abs(p)}</loc><lastmod>${site.updated}</lastmod><priority>${pr(p)}</priority></url>`).join("\n")}
+${intl.map((p) => `  <url><loc>${abs(p.path)}</loc><lastmod>${p.updated}</lastmod><priority>0.8</priority></url>`).join("\n")}
 </urlset>
 `;
 }
@@ -1182,7 +1185,8 @@ ${ctaBlock()}
 const pages = [home(), ...segments.map(segmentPage), featuresPage(), plansPage(), lojaPage(), fiscalPage(), integrationsPage(), shopeePage(), appPage()];
 mkdirSync(join(ROOT, "blog"), { recursive: true });
 for (const { file, html } of [blogIndex(), ...artigos.map(blogPost)]) writeFileSync(join(ROOT, file), html);
-for (const { path, html } of pages) {
+const intl = paginasIntl({ esc, abs, I, SP, spIco, logo, PEEL, ASSET_V });
+for (const { path, html } of [...pages, ...intl]) {
   const file = path === "/" ? join(ROOT, "index.html") : join(ROOT, path, "index.html");
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, html);
@@ -1190,6 +1194,6 @@ for (const { path, html } of pages) {
 writeFileSync(join(ROOT, "llms.txt"), llms());
 writeFileSync(join(ROOT, "llms-full.txt"), llmsFull());
 writeFileSync(join(ROOT, "robots.txt"), robots());
-writeFileSync(join(ROOT, "sitemap.xml"), sitemap(pages.map((p) => p.path)));
-console.log(`OK: ${pages.length} páginas, sitemap, robots.txt, llms.txt, llms-full.txt`);
+writeFileSync(join(ROOT, "sitemap.xml"), sitemap(pages.map((p) => p.path), intl));
+console.log(`OK: ${pages.length} páginas em português, ${intl.length} internacionais, sitemap, robots.txt, llms.txt, llms-full.txt`);
 

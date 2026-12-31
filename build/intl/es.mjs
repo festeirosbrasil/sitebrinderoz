@@ -1,10 +1,10 @@
 export default {
   dir: "es", lang: "es", og: "es_LA", currency: "USD", nome: "Español",
-  wa: "¡Hola! Encontré Brinderoz en internet y quiero saber más. Mi negocio es: ",
+  wa: "¡Hola! Quiero probar Brinderoz gratis por 20 días. Mi negocio es: ",
   ui: {
     skip: "Ir al contenido", homeAria: "Brinderoz, página de inicio", open: "Abrir menú", close: "Cerrar menú", main: "Principal", crumb: "Estás en", home: "Inicio",
-    trades: "Sectores", features: "Funciones", faq: "Preguntas", cta: "Pedir acceso anticipado", ctaShort: "Pedir acceso", talk: "Hablar por WhatsApp", languages: "Idiomas", contact: "Contacto", product: "Producto",
-    note: ["Sin tarjeta", "Hablas con una persona", "Funciona en el navegador"],
+    trades: "Sectores", features: "Funciones", faq: "Preguntas", cta: "Probar gratis 20 días", ctaShort: "Probar gratis", talk: "Hablar por WhatsApp", languages: "Idiomas", contact: "Contacto", product: "Producto",
+    note: ["Sin tarjeta", "Te ayudamos a empezar", "Funciona en el navegador"],
     footer: "Software de gestión para negocios de productos personalizados.", rights: "Todos los derechos reservados.", terms: "Términos de uso", privacy: "Privacidad", inPt: "en portugués",
     prod: "Producción", ktabs: ["Tablero", "Calendario", "Terminados"], search: "Buscar pedido o cliente", status: "ESTADO", delivered: "Entregado", waiting: "EN ESPERA", art: "Diseño del cliente", urgent: "FALTAN", day: "1 día", days: "{n} días", pickup: "Retiro", ship: "Envío", msg: "Escribir al cliente",
     clients: ["Café Central", "Colegio San Martín", "Gimnasio Pulso", "Clínica Sonrisa", "Eventos Girasol", "Constructora Andes", "Mascotas Felices"],
@@ -29,13 +29,13 @@ export default {
     flowH: "Cómo avanza un pedido en Brinderoz", flowP: "Del presupuesto al dinero en caja, sin volver a escribir nada.",
     segH: "Elige tu tipo de negocio", segP: "Si produces por encargo, Brinderoz se adapta a tus etapas, productos e insumos.",
     featH: "Todo lo que necesita tu taller",
-    statusH: "En qué punto estamos", statusP: ["Brinderoz nació en Brasil, donde ya se usa todos los días en negocios de personalizados. Ahora lo estamos abriendo a negocios de México, Argentina, Colombia, Uruguay, Chile, Perú, Paraguay y España.", "Las pantallas del sistema todavía están en portugués. Cuéntanos qué produces y en qué país estás: los primeros pedidos deciden qué traducimos primero."],
+    statusH: "Lo que conviene saber antes de empezar", statusP: ["Brinderoz nació en Brasil, donde negocios de personalizados lo usan todos los días. Atendemos por WhatsApp a talleres de México, Argentina, Colombia, Uruguay, Chile, Perú, Paraguay y España.", "Las pantallas del sistema están en portugués y los valores pueden estar en dólares, euros o reales. Escríbenos y te ayudamos a preparar tu prueba gratis."],
     faqs: [
       ["¿Qué es Brinderoz?", "Es un software de gestión (ERP) para negocios que fabrican productos personalizados: imprentas, estampado de camisetas, sublimación, grabado láser, impresión 3D y artículos promocionales. Une presupuestos, aprobación de diseños, producción, stock, punto de venta y finanzas."],
-      ["¿Brinderoz está disponible en español?", "Todavía no. Las pantallas del sistema están en portugués. Este sitio está en español para que los negocios de otros países conozcan el producto y pidan acceso anticipado."],
+      ["¿Brinderoz está disponible en español?", "Todavía no. Las pantallas del sistema están en portugués. Nuestro equipo te ayuda por WhatsApp a preparar la prueba, para que veas si te sirve."],
       ["¿Hay que instalar algo?", "No. Funciona en el navegador, en la computadora o en el celular."],
       ["¿Emite facturas fiscales en mi país?", "No. La factura electrónica integrada es solo para Brasil. Seguirías con tu sistema de facturación actual y usarías Brinderoz para presupuestos, diseños, producción, stock y ganancias."],
-      ["¿Cómo pido acceso?", "Escríbenos por WhatsApp y cuéntanos qué produces, en qué país estás y cuántas personas trabajan contigo. Te responderemos con los próximos pasos."],
+      ["¿Cómo funciona la prueba gratis?", "Son 20 días, sin tarjeta. Toca el botón, cuéntanos por WhatsApp qué produces y en qué país estás, y te ayudamos a crear la cuenta."],
     ],
   },
   modules: [
@@ -48,8 +48,8 @@ export default {
   ],
   seg: {
     painH: "Los problemas de siempre, resueltos en el sistema", painP: "Lo que suele frenar al taller y cómo lo resuelve Brinderoz.", dayH: "Un día dentro de Brinderoz", dayP: "Pantallas recreadas con ejemplos de tu sector.", prodH: "Productos que puedes gestionar", prodP: "Regístralos con variantes, insumos y precio por cantidad.", otherH: "Otros sectores", faqH: "Preguntas frecuentes", faqP: "¿No encontraste tu duda? Habla con nuestro equipo.",
-    ctaH: "Sé de los primeros fuera de Brasil", ctaP: "Cuéntanos qué produces y dónde estás. Tu pedido nos ayuda a decidir qué idioma y qué funciones llegan primero.",
-    langQ: ["¿El sistema está en español?", "Todavía no. Las pantallas están en portugués. Escríbenos por WhatsApp para pedir acceso anticipado y contarnos qué necesitas."],
+    ctaH: "Mira tus propios pedidos en Brinderoz", ctaP: "Pruébalo gratis por 20 días. Cuéntanos qué produces y te ayudamos a armar tu primer presupuesto y tu tablero de producción.",
+    langQ: ["¿El sistema está en español?", "Todavía no. Las pantallas están en portugués. Nuestro equipo te ayuda por WhatsApp a preparar tu prueba gratis."],
   },
   segs: {
     print: {

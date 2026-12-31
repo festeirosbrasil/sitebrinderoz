@@ -1,10 +1,10 @@
 export default {
   dir: "fr", lang: "fr", og: "fr_FR", currency: "EUR", nome: "Français",
-  wa: "Bonjour ! J'ai découvert Brinderoz en ligne et j'aimerais en savoir plus. Mon activité : ",
+  wa: "Bonjour ! J'aimerais essayer Brinderoz gratuitement pendant 20 jours. Mon activité : ",
   ui: {
     skip: "Aller au contenu", homeAria: "Brinderoz, page d'accueil", open: "Ouvrir le menu", close: "Fermer le menu", main: "Principal", crumb: "Vous êtes ici", home: "Accueil",
-    trades: "Métiers", features: "Fonctions", faq: "Questions", cta: "Demander un accès anticipé", ctaShort: "Demander l'accès", talk: "Écrire sur WhatsApp", languages: "Langues", contact: "Contact", product: "Produit",
-    note: ["Sans carte bancaire", "Une vraie personne vous répond", "Dans votre navigateur"],
+    trades: "Métiers", features: "Fonctions", faq: "Questions", cta: "Essayer 20 jours gratuits", ctaShort: "Essai gratuit", talk: "Écrire sur WhatsApp", languages: "Langues", contact: "Contact", product: "Produit",
+    note: ["Sans carte bancaire", "Nous vous aidons à démarrer", "Dans votre navigateur"],
     footer: "Logiciel de gestion pour les ateliers de produits personnalisés.", rights: "Tous droits réservés.", terms: "Conditions d'utilisation", privacy: "Confidentialité", inPt: "en portugais",
     prod: "Production", ktabs: ["Tableau", "Calendrier", "Terminées"], search: "Commande ou client", status: "STATUT", delivered: "Livrée", waiting: "EN ATTENTE", art: "Visuel du client", urgent: "RESTE", day: "1 jour", days: "{n} jours", pickup: "Retrait", ship: "Livraison", msg: "Écrire au client",
     clients: ["Café des Arts", "École Jules Verne", "Club Pulse", "Cabinet Dentaire Vial", "Soleil Événements", "Bâtir Ouest", "Animalerie Patte"],
@@ -29,13 +29,13 @@ export default {
     flowH: "Le parcours d'une commande dans Brinderoz", flowP: "Du devis à l'encaissement, sans rien ressaisir.",
     segH: "Choisissez votre métier", segP: "Si vous produisez à la demande, Brinderoz s'adapte à vos étapes, vos produits et vos matières.",
     featH: "Tout ce dont un atelier a besoin",
-    statusH: "Où nous en sommes", statusP: ["Brinderoz est né au Brésil, où il sert chaque jour à des entreprises de produits personnalisés. Nous l'ouvrons maintenant à d'autres pays.", "Les écrans du logiciel sont encore en portugais. Dites-nous ce que vous fabriquez et où vous travaillez : les premières demandes décident de ce que nous traduirons d'abord."],
+    statusH: "Bon à savoir avant de commencer", statusP: ["Brinderoz est né au Brésil, où des ateliers de personnalisation l'utilisent chaque jour. Il fonctionne dans le navigateur et gère les montants en euros.", "Les écrans du logiciel sont en portugais. Écrivez-nous sur WhatsApp et nous vous aiderons à préparer votre essai gratuit."],
     faqs: [
       ["Qu'est-ce que Brinderoz ?", "Un logiciel de gestion (ERP) pour les entreprises qui fabriquent des produits personnalisés : imprimerie, marquage textile, sublimation, gravure laser, impression 3D et objets publicitaires. Il relie devis, BAT, production, stock, vente au comptoir et finances."],
-      ["Brinderoz est-il disponible en français ?", "Pas encore. Les écrans du logiciel sont en portugais. Ce site est en français pour que les ateliers d'autres pays découvrent le produit et demandent un accès anticipé."],
+      ["Brinderoz est-il disponible en français ?", "Pas encore. Les écrans du logiciel sont en portugais. Notre équipe vous aide sur WhatsApp à préparer l'essai, pour que vous puissiez juger s'il vous convient."],
       ["Faut-il installer quelque chose ?", "Non. Brinderoz fonctionne dans le navigateur, sur ordinateur ou sur téléphone."],
       ["Peut-il émettre des factures conformes dans mon pays ?", "Non. La facturation fiscale intégrée ne concerne que le Brésil. Vous gardez votre logiciel de facturation et utilisez Brinderoz pour les devis, les BAT, la production, le stock et les marges."],
-      ["Comment demander un accès ?", "Écrivez-nous sur WhatsApp en précisant ce que vous fabriquez, votre pays et la taille de votre équipe. Nous vous répondrons avec la suite."],
+      ["Comment fonctionne l'essai gratuit ?", "Vous avez 20 jours, sans carte bancaire. Touchez le bouton, dites-nous sur WhatsApp ce que vous fabriquez et dans quel pays, et nous vous aiderons à créer votre compte."],
     ],
   },
   modules: [
@@ -48,8 +48,8 @@ export default {
   ],
   seg: {
     painH: "Les problèmes habituels, réglés dans le logiciel", painP: "Ce qui ralentit l'atelier, et la réponse de Brinderoz.", dayH: "Une journée dans Brinderoz", dayP: "Écrans recréés avec des exemples de votre métier.", prodH: "Les produits que vous pouvez gérer", prodP: "Avec variantes, matières et prix par quantité.", otherH: "Autres métiers", faqH: "Questions fréquentes", faqP: "Une autre question ? Parlez à notre équipe.",
-    ctaH: "Soyez parmi les premiers hors du Brésil", ctaP: "Dites-nous ce que vous fabriquez et où vous êtes. Votre demande nous aide à choisir la langue et les fonctions à livrer en premier.",
-    langQ: ["Le logiciel est-il en français ?", "Pas encore. Les écrans sont en portugais. Écrivez-nous sur WhatsApp pour demander un accès anticipé et nous dire ce qu'il vous faut."],
+    ctaH: "Voyez vos propres commandes dans Brinderoz", ctaP: "Essayez gratuitement pendant 20 jours. Dites-nous ce que vous fabriquez et nous vous aiderons à créer votre premier devis et votre tableau de production.",
+    langQ: ["Le logiciel est-il en français ?", "Pas encore. Les écrans sont en portugais. Notre équipe vous aide sur WhatsApp à préparer votre essai gratuit."],
   },
   segs: {
     print: {

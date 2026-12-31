@@ -1,11 +1,11 @@
 // Portugal: o sistema já está em português; o botão abre o WhatsApp, como nos outros países.
 export default {
   dir: "pt", lang: "pt-PT", og: "pt_PT", currency: "EUR", nome: "Português (Portugal)",
-  wa: "Olá! Tenho um negócio em Portugal e gostava de conhecer o Brinderoz. ",
+  wa: "Olá! Quero experimentar o Brinderoz grátis durante 20 dias. O meu negócio em Portugal é: ",
   ui: {
     skip: "Saltar para o conteúdo", homeAria: "Brinderoz, página inicial", open: "Abrir menu", close: "Fechar menu", main: "Principal", crumb: "Está em", home: "Início",
-    trades: "Setores", features: "Funcionalidades", faq: "Perguntas", cta: "Falar no WhatsApp", ctaShort: "WhatsApp", talk: "Falar no WhatsApp", languages: "Idiomas", contact: "Contacto", product: "Produto",
-    note: ["20 dias grátis", "Sem cartão", "Funciona no browser"],
+    trades: "Setores", features: "Funcionalidades", faq: "Perguntas", cta: "Experimentar grátis 20 dias", ctaShort: "Experimentar grátis", talk: "Falar no WhatsApp", languages: "Idiomas", contact: "Contacto", product: "Produto",
+    note: ["Sem cartão", "Ajudamos a começar", "Funciona no browser"],
     footer: "Software de gestão para quem trabalha com produtos personalizados.", rights: "Todos os direitos reservados.", terms: "Termos de utilização", privacy: "Privacidade", inPt: "",
     prod: "Produção", ktabs: ["Quadro", "Calendário", "Concluídos"], search: "Procurar", status: "ESTADO", delivered: "Entregue", waiting: "EM ESPERA", art: "Arte do cliente", urgent: "FALTAM", day: "1 dia", days: "{n} dias", pickup: "Levantamento", ship: "Envio", msg: "Contactar cliente",
     clients: ["Café Central", "Escola do Bairro"], quote: "Orçamento inteligente", valid: "Válido por 7 dias", th: ["Artigo", "Qtd.", "Unid.", "Total"], markup: "Margem sobre o custo", total: "Total do orçamento", profit: "Margem de lucro", send: "Enviar PDF ao cliente",

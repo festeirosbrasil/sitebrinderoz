@@ -1,10 +1,10 @@
 export default {
   dir: "en", lang: "en", og: "en_US", currency: "USD", nome: "English",
-  wa: "Hi! I found Brinderoz online and I'd like to know more. My business is: ",
+  wa: "Hi! I'd like to try Brinderoz free for 20 days. My business is: ",
   ui: {
     skip: "Skip to content", homeAria: "Brinderoz, home page", open: "Open menu", close: "Close menu", main: "Main", crumb: "You are here", home: "Home",
-    trades: "Industries", features: "Features", faq: "FAQ", cta: "Request early access", ctaShort: "Early access", talk: "Chat on WhatsApp", languages: "Languages", contact: "Contact", product: "Product",
-    note: ["No credit card", "Talk to a real person", "Works in your browser"],
+    trades: "Industries", features: "Features", faq: "FAQ", cta: "Try it free for 20 days", ctaShort: "Try it free", talk: "Chat on WhatsApp", languages: "Languages", contact: "Contact", product: "Product",
+    note: ["No credit card", "We help you get started", "Works in your browser"],
     footer: "Shop management software for businesses that make custom products.", rights: "All rights reserved.", terms: "Terms of use", privacy: "Privacy", inPt: "in Portuguese",
     prod: "Production", ktabs: ["Board", "Calendar", "Done"], search: "Search order or customer", status: "STATUS", delivered: "Delivered", waiting: "WAITING", art: "Customer artwork", urgent: "DUE IN", day: "1 day", days: "{n} days", pickup: "Pickup", ship: "Shipping", msg: "Message customer",
     clients: ["Riverside Cafe", "Oakwood School", "Pulse Gym", "Bright Dental", "Sunny Events", "Harbor Builders", "Paws Pet Shop"],
@@ -29,13 +29,13 @@ export default {
     flowH: "How an order moves through Brinderoz", flowP: "From the quote to the money in, without retyping anything between steps.",
     segH: "Choose your type of business", segP: "If you make to order, Brinderoz adapts to your stages, products and materials.",
     featH: "Everything a custom shop needs",
-    statusH: "Where we are today", statusP: ["Brinderoz was built in Brazil, where it already runs custom product businesses every day. We are now opening it to other countries.", "The system's screens are still in Portuguese. Tell us what you make and which language you need: early requests decide what we translate first."],
+    statusH: "Good to know before you start", statusP: ["Brinderoz was built in Brazil, where custom product businesses use it every day. It runs in your browser and works with US dollars, euros or Brazilian reais.", "The system's screens are in Portuguese. Message us on WhatsApp and we will help you set up your free trial."],
     faqs: [
       ["What is Brinderoz?", "Brinderoz is shop management software (ERP) for businesses that make custom products: print shops, custom apparel, sublimation, laser engraving, 3D printing and promotional products. It connects quotes, artwork approval, production, materials stock, point of sale and finances."],
-      ["Is Brinderoz available in English?", "Not yet. The system's screens are currently in Portuguese. This website is in English so that shops abroad can get to know the product and request early access."],
+      ["Is Brinderoz available in English?", "Not yet. The system's screens are in Portuguese. Our team helps you set up the trial on WhatsApp, so you can judge whether it works for you."],
       ["Do I need to install anything?", "No. Brinderoz runs in your browser, on a computer or a phone."],
       ["Does it issue tax invoices in my country?", "No. The tax invoicing features only cover Brazil. You would keep your current invoicing or accounting tool and use Brinderoz for quotes, artwork, production, stock and profit."],
-      ["How do I request access?", "Message us on WhatsApp and tell us what you produce, your country and how many people work with you. We will reply with the next steps."],
+      ["How does the free trial work?", "You get 20 days, with no credit card. Tap the button, tell us on WhatsApp what you make and where you are, and we will help you create your account."],
     ],
   },
   modules: [
@@ -48,8 +48,8 @@ export default {
   ],
   seg: {
     painH: "The usual problems, solved in the system", painP: "What slows shops down, and how Brinderoz handles it.", dayH: "A day inside Brinderoz", dayP: "Screens recreated with examples from your industry.", prodH: "Products you can manage", prodP: "Set them up with variations, materials and quantity pricing.", otherH: "Other industries", faqH: "Frequently asked questions", faqP: "Can't find your answer? Talk to our team.",
-    ctaH: "Be one of the first shops outside Brazil", ctaP: "Tell us what you make and where you are. Your request helps us decide which language and features come first.",
-    langQ: ["Is the system available in English?", "Not yet. The screens are currently in Portuguese. Message us on WhatsApp to request early access and tell us what you need."],
+    ctaH: "See your own orders in Brinderoz", ctaP: "Try it free for 20 days. Tell us what you make and we will help you set up your first quote and your production board.",
+    langQ: ["Is the system available in English?", "Not yet. The screens are in Portuguese. Our team helps you set up your free trial on WhatsApp."],
   },
   segs: {
     print: {

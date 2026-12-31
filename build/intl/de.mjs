@@ -1,10 +1,10 @@
 export default {
   dir: "de", lang: "de", og: "de_DE", currency: "EUR", nome: "Deutsch",
-  wa: "Hallo! Ich habe Brinderoz im Internet gefunden und möchte mehr erfahren. Mein Betrieb: ",
+  wa: "Hallo! Ich möchte Brinderoz 20 Tage kostenlos testen. Mein Betrieb: ",
   ui: {
     skip: "Zum Inhalt springen", homeAria: "Brinderoz, Startseite", open: "Menü öffnen", close: "Menü schließen", main: "Hauptmenü", crumb: "Sie sind hier", home: "Start",
-    trades: "Branchen", features: "Funktionen", faq: "Fragen", cta: "Frühen Zugang anfragen", ctaShort: "Zugang anfragen", talk: "Per WhatsApp schreiben", languages: "Sprachen", contact: "Kontakt", product: "Produkt",
-    note: ["Keine Kreditkarte", "Persönliche Antwort", "Läuft im Browser"],
+    trades: "Branchen", features: "Funktionen", faq: "Fragen", cta: "20 Tage kostenlos testen", ctaShort: "Kostenlos testen", talk: "Per WhatsApp schreiben", languages: "Sprachen", contact: "Kontakt", product: "Produkt",
+    note: ["Keine Kreditkarte", "Wir helfen beim Start", "Läuft im Browser"],
     footer: "Betriebssoftware für Hersteller personalisierter Produkte.", rights: "Alle Rechte vorbehalten.", terms: "Nutzungsbedingungen", privacy: "Datenschutz", inPt: "auf Portugiesisch",
     prod: "Produktion", ktabs: ["Board", "Kalender", "Fertig"], search: "Auftrag oder Kunde suchen", status: "STATUS", delivered: "Geliefert", waiting: "WARTET AUF", art: "Druckdaten", urgent: "NOCH", day: "1 Tag", days: "{n} Tage", pickup: "Abholung", ship: "Versand", msg: "Kunden schreiben",
     clients: ["Café Linde", "Grundschule am Park", "Studio Puls", "Praxis Dr. Vogel", "Sonnen Events", "Nordbau", "Tierladen Pfote"],
@@ -29,13 +29,13 @@ export default {
     flowH: "So läuft ein Auftrag durch Brinderoz", flowP: "Vom Angebot bis zum Zahlungseingang, ohne doppelte Eingaben.",
     segH: "Wählen Sie Ihre Branche", segP: "Wer auf Bestellung fertigt, passt Brinderoz an die eigenen Schritte, Produkte und Materialien an.",
     featH: "Alles, was Ihr Betrieb braucht",
-    statusH: "Der aktuelle Stand", statusP: ["Brinderoz kommt aus Brasilien und ist dort täglich in Betrieben für personalisierte Produkte im Einsatz. Jetzt öffnen wir es für weitere Länder.", "Die Oberfläche ist noch auf Portugiesisch. Sagen Sie uns, was Sie herstellen und wo Sie arbeiten: Die ersten Anfragen entscheiden, was wir zuerst übersetzen."],
+    statusH: "Gut zu wissen vor dem Start", statusP: ["Brinderoz kommt aus Brasilien und ist dort täglich in Betrieben für personalisierte Produkte im Einsatz. Es läuft im Browser und rechnet auch in Euro.", "Die Oberfläche ist auf Portugiesisch. Schreiben Sie uns per WhatsApp, wir helfen Ihnen beim Einrichten des kostenlosen Tests."],
     faqs: [
       ["Was ist Brinderoz?", "Eine Betriebssoftware (ERP) für Hersteller personalisierter Produkte: Druckereien, Textildruck, Sublimation, Lasergravur, 3D-Druck und Werbeartikel. Sie verbindet Angebote, Druckfreigabe, Produktion, Material, Kasse und Finanzen."],
-      ["Gibt es Brinderoz auf Deutsch?", "Noch nicht. Die Oberfläche ist derzeit auf Portugiesisch. Diese Website ist auf Deutsch, damit Betriebe in anderen Ländern das Produkt kennenlernen und frühen Zugang anfragen können."],
+      ["Gibt es Brinderoz auf Deutsch?", "Noch nicht. Die Oberfläche ist auf Portugiesisch. Unser Team hilft Ihnen per WhatsApp beim Einrichten, damit Sie prüfen können, ob es zu Ihnen passt."],
       ["Muss ich etwas installieren?", "Nein. Brinderoz läuft im Browser, am Computer oder am Handy."],
       ["Erstellt es gesetzeskonforme Rechnungen in meinem Land?", "Nein. Die integrierte Fakturierung gilt nur für Brasilien. Sie behalten Ihr Rechnungs- und Kassenprogramm und nutzen Brinderoz für Angebote, Freigaben, Produktion, Material und Marge."],
-      ["Wie frage ich Zugang an?", "Schreiben Sie uns per WhatsApp, was Sie herstellen, in welchem Land Sie arbeiten und wie groß Ihr Team ist. Wir melden uns mit den nächsten Schritten."],
+      ["Wie funktioniert der kostenlose Test?", "Sie testen 20 Tage ohne Kreditkarte. Tippen Sie auf den Button, schreiben Sie uns per WhatsApp, was Sie herstellen und wo Sie arbeiten, und wir helfen Ihnen beim Anlegen des Kontos."],
     ],
   },
   modules: [
@@ -48,8 +48,8 @@ export default {
   ],
   seg: {
     painH: "Typische Probleme, im System gelöst", painP: "Was Betriebe bremst und wie Brinderoz damit umgeht.", dayH: "Ein Tag mit Brinderoz", dayP: "Nachgebaute Ansichten mit Beispielen aus Ihrer Branche.", prodH: "Produkte, die Sie verwalten können", prodP: "Mit Varianten, Materialliste und Staffelpreisen.", otherH: "Weitere Branchen", faqH: "Häufige Fragen", faqP: "Ihre Frage ist nicht dabei? Schreiben Sie uns.",
-    ctaH: "Gehören Sie zu den Ersten außerhalb Brasiliens", ctaP: "Sagen Sie uns, was Sie herstellen und wo Sie sind. Ihre Anfrage hilft uns zu entscheiden, welche Sprache und Funktionen zuerst kommen.",
-    langQ: ["Gibt es die Software auf Deutsch?", "Noch nicht. Die Oberfläche ist auf Portugiesisch. Schreiben Sie uns per WhatsApp, um frühen Zugang anzufragen und Ihren Bedarf zu nennen."],
+    ctaH: "Sehen Sie Ihre eigenen Aufträge in Brinderoz", ctaP: "Testen Sie 20 Tage kostenlos. Sagen Sie uns, was Sie herstellen, und wir helfen beim ersten Angebot und beim Produktionsboard.",
+    langQ: ["Gibt es die Software auf Deutsch?", "Noch nicht. Die Oberfläche ist auf Portugiesisch. Unser Team hilft Ihnen per WhatsApp beim Einrichten des kostenlosen Tests."],
   },
   segs: {
     print: {
